@@ -151,7 +151,7 @@
       }
     },
     {
-      id: 'denko2', category: 'study', icon: true, manual: false,
+      id: 'denko2', category: 'study', icon: true, manual: true,
       shots: [['1', 'ホーム', 'Home'], ['2', '問題', 'Question'], ['3', '解説', 'Explanation'], ['5', '学習範囲', 'Study range']], enShots: true,
       name: { ja: '電工二種 過去問ドリル', en: 'Denko2 Drill' },
       desc: {
