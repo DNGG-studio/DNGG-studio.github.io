@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dngg-studio.com/sitemap.xml
