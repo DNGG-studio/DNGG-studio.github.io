@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - 電工二種 過去問ドリル</title>
+<meta name="description" content="電工二種 過去問ドリルの使い方。画面の画像つきで、年度別・分野別の問題の選び方、出題設定、問題の解き方と解説、技能試験（複線図）の問題、結果と見直し、解説ライブラリ、設定を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:228px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+@media (max-width:520px){figure{width:100%;max-width:300px}}
+</style>
+</head>
+<body>
+<p><a href="./">電工二種 過去問ドリルの紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>電工二種 過去問ドリルの使い方</h1>
+<p>電工二種 過去問ドリルは、第二種電気工事士の学科試験（一般問題・配線図）の過去問と、技能試験の候補問題を複線図にする問題を解いて学ぶアプリです。アカウントの登録はいりません。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 1.0.4 の画面に合わせています（2026年11月29日）。画面はこれから変わることがあります。画像の成績は見本です。</p>
+<div class="warn">このアプリは個人が開発した非公式の学習アプリです。政府機関・一般財団法人 電気技術者試験センターとは関係がありません。試験や法令の正確な情報は、公式の情報源で確かめてください。</div>
+
+<ol class="toc">
+<li><a href="#home">はじめに：ホーム画面</a></li>
+<li><a href="#range">学習範囲を選ぶ（年度別・分野別）</a></li>
+<li><a href="#setup">出題設定</a></li>
+<li><a href="#quiz">問題を解く</a></li>
+<li><a href="#answer">答え合わせと解説</a></li>
+<li><a href="#skill">技能試験（複線図）の問題</a></li>
+<li><a href="#result">結果と見直し</a></li>
+<li><a href="#library">解説ライブラリ</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#about">情報源と免責事項</a></li>
+<li><a href="#ads">広告について</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="home">1. はじめに：ホーム画面</h2>
+<div class="figs">
+<figure><img src="images/manual/home.jpg" width="540" height="1200" loading="lazy" alt="ホーム画面"><figcaption><span class="n">1</span>収録問題・習得済み・要復習の数 <span class="n">2</span>年度別に解く <span class="n">3</span>分野別に解く</figcaption></figure>
+<figure><img src="images/manual/home-menu.jpg" width="540" height="1200" loading="lazy" alt="ホーム画面の下の部分"><figcaption>下へ動かすと、<span class="n">1</span>解説ライブラリ <span class="n">2</span>情報源と免責事項 <span class="n">3</span>設定</figcaption></figure>
+</div>
+<ul>
+<li><strong>習得済み</strong>は、2 回続けて正解した問題です。<strong>要復習</strong>は、まちがえたことがあって、まだ習得していない問題です</li>
+<li>まずは「年度別に解く」で 1 回分を通して解き、苦手な分野を「分野別に解く」でくり返すのがおすすめです</li>
+</ul>
+
+<h2 id="range">2. 学習範囲を選ぶ（年度別・分野別）</h2>
+<div class="figs">
+<figure><img src="images/manual/groups.jpg" width="540" height="1200" loading="lazy" alt="年度別の学習範囲を選ぶ画面"><figcaption><strong>年度別</strong>：<span class="n">1</span>解きたい試験回を押して選びます（いくつでも選べます） <span class="n">2</span>すべて選択 <span class="n">3</span>出題設定へ進む</figcaption></figure>
+<figure><img src="images/manual/fields.jpg" width="540" height="1200" loading="lazy" alt="分野別の学習範囲を選ぶ画面"><figcaption><strong>分野別</strong>：<span class="n">1</span>基礎理論・配電理論・機器と材料・施工方法・検査方法・法令・配線図・技能試験（複線図）から選びます</figcaption></figure>
+</div>
+<ul>
+<li>年度別には、令和5〜8年度の学科試験 8 回分、技能試験の候補問題（年度ごと）、オリジナルの配線図演習 A・B があります</li>
+<li>それぞれの行に、問題の数と、どれだけ習得したか（%）が出ます</li>
+</ul>
+
+<h2 id="setup">3. 出題設定</h2>
+<div class="figs">
+<figure><img src="images/manual/setup.jpg" width="540" height="1200" loading="lazy" alt="出題設定の画面"><figcaption><span class="n">1</span>問題数（10問・20問・全部） <span class="n">2</span>出題順（ランダム・問題番号順） <span class="n">3</span>出題する問題（すべて・未習得のみ・間違えた問題） <span class="n">4</span>スタート</figcaption></figure>
+</div>
+<ul>
+<li>本番の練習なら「全部」「問題番号順」、すきま時間なら「10問」「ランダム」がおすすめです</li>
+<li>「間違えた問題」は、要復習の問題だけを出します。「未習得のみ」は、まだ 2 回続けて正解していない問題を出します</li>
+<li>本番は 50 問中 30 問以上の正解（60%）が合格の目安です</li>
+</ul>
+
+<h2 id="quiz">4. 問題を解く</h2>
+<div class="figs">
+<figure><img src="images/manual/quiz.jpg" width="540" height="1200" loading="lazy" alt="問題の画面"><figcaption><span class="n">1</span>何問目か（と正解の数） <span class="n">2</span>問題文 <span class="n">3</span>図・写真。配線図はタップで拡大・縮小でき、拡大中は左右に動かせます</figcaption></figure>
+<figure><img src="images/manual/quiz-choices.jpg" width="540" height="1200" loading="lazy" alt="選択肢"><figcaption>下へ動かすと<span class="n">1</span>イ・ロ・ハ・ニの選択肢があります。答えだと思うものを押します</figcaption></figure>
+</div>
+<ul>
+<li>図や写真の問題には、出典（一般財団法人 電気技術者試験センター）を書いています</li>
+<li>左上の「←」かスマホの戻るボタンを押すと、「演習をやめますか？」と確認が出ます。「やめる」を押しても、答えた問題の記録は残ります</li>
+</ul>
+<div class="figs">
+<figure><img src="images/manual/quit.jpg" width="540" height="1200" loading="lazy" alt="演習をやめますかの確認"><figcaption><span class="n">1</span>やめる（出題設定に戻ります） <span class="n">2</span>続ける</figcaption></figure>
+</div>
+
+<h2 id="answer">5. 答え合わせと解説</h2>
+<p>選択肢を押すと、すぐに正解・不正解と解説が出ます。</p>
+<div class="figs">
+<figure><img src="images/manual/answer.jpg" width="540" height="1200" loading="lazy" alt="答え合わせと解説"><figcaption><span class="n">1</span>選んだ答え（まちがいは赤） <span class="n">2</span>正解（緑） <span class="n">3</span>正解・不正解 <span class="n">4</span>色の付いた言葉は、解説ライブラリのページへのリンク <span class="n">5</span>配線図の問題は、その部分の複線図も出ます</figcaption></figure>
+<figure><img src="images/manual/answer-end.jpg" width="540" height="1200" loading="lazy" alt="解説の下の部分"><figcaption><span class="n">1</span>複線図の全体を見る <span class="n">2</span>詳しく学ぶ（解説ライブラリ） <span class="n">3</span>次の問題へ（最後の問題では「結果を見る」）</figcaption></figure>
+<figure><img src="images/manual/library-page.jpg" width="540" height="1200" loading="lazy" alt="解説ライブラリのページ"><figcaption>リンクを押すと、解説ライブラリのページが開きます。<span class="n">1</span>「←」で問題に戻ります</figcaption></figure>
+</div>
+<ul>
+<li>複線図では、点線の円がジョイントボックス、● が電線の接続点、赤い文字がリングスリーブの刻印です。電線のそばの B・W・R は被覆の色（黒・白・赤）で、黄色が問題の箇所です</li>
+</ul>
+
+<h2 id="skill">6. 技能試験（複線図）の問題</h2>
+<p>技能試験の候補問題 No.1〜13 の配線図を読んで、頭の中で（または紙に）複線図を描き、ジョイントボックスの中の接続（差込形コネクタ・リングスリーブの数と刻印など）を答えます。年度別の「技能試験」か、分野別の「技能試験（複線図）」で選びます。</p>
+<div class="figs">
+<figure><img src="images/manual/skill.jpg" width="540" height="1200" loading="lazy" alt="技能試験の問題"><figcaption><span class="n">1</span>施工条件と問い <span class="n">2</span>候補問題の配線図（タップで拡大・縮小）</figcaption></figure>
+<figure><img src="images/manual/skill-answer.jpg" width="540" height="1200" loading="lazy" alt="技能試験の公式解答と解説"><figcaption>答えると、<span class="n">1</span>試験センターが公表した解答（複線図と完成作品の概念図）と、<span class="n">2</span>接続点ごとの電線の本数と太さの数え方が出ます</figcaption></figure>
+</div>
+
+<h2 id="result">7. 結果と見直し</h2>
+<div class="figs">
+<figure><img src="images/manual/result.jpg" width="540" height="1200" loading="lazy" alt="結果の画面"><figcaption><span class="n">1</span>正解の数と正答率 <span class="n">2</span>間違えた問題だけをもう一度解く <span class="n">3</span>同じ問題をもう一度 <span class="n">4</span>解いた問題（押すと解説を見直せます）</figcaption></figure>
+</div>
+<ul>
+<li>正答率が合格ライン（60%）に届いたかも出ます</li>
+<li>結果の画面から解説を見直しても、解き直しにはなりません（記録は変わりません）</li>
+</ul>
+
+<h2 id="library">8. 解説ライブラリ</h2>
+<p>問題の解説に出てくる公式・用語（オームの法則、許容電流、接地工事など 38 ページ）を、分野ごとにまとめています。ホームの「解説ライブラリ」か、解説の中のリンクで開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/library.jpg" width="540" height="1200" loading="lazy" alt="解説ライブラリの一覧"><figcaption><span class="n">1</span>分野 <span class="n">2</span>読みたいページを押します</figcaption></figure>
+</div>
+
+<h2 id="settings">9. 設定</h2>
+<p>ホームのいちばん下の「設定」で開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/settings.jpg" width="540" height="1200" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span>ダークモード <span class="n">2</span>学習記録のリセット <span class="n">3</span>情報源と免責事項 <span class="n">4</span>プライバシーポリシー・お問い合わせ先 <span class="n">5</span>DNGG-studio のほかのアプリ</figcaption></figure>
+<figure><img src="images/manual/reset.jpg" width="540" height="1200" loading="lazy" alt="学習記録のリセットの確認"><figcaption>「リセット」を押すと<span class="n">1</span>「本当に消す」に変わり、<span class="n">2</span>の説明が出ます。もう一度押すと記録が消えます。やめるときは前の画面に戻ります</figcaption></figure>
+</div>
+<ul>
+<li>学習記録のリセットでは、習得済み・要復習の記録がすべて消え、元に戻せません</li>
+<li>次の更新から、設定に「詳しい使い方（Web ページ）」が加わり、このページを開けるようになります</li>
+<li>広告の同意が必要な地域では、「広告のデータ利用」も出ます</li>
+<li>プライバシーポリシーとほかのアプリは、ブラウザで開きます</li>
+</ul>
+
+<h2 id="about">10. 情報源と免責事項</h2>
+<div class="figs">
+<figure><img src="images/manual/about.jpg" width="540" height="1200" loading="lazy" alt="情報源と免責事項の画面"><figcaption><span class="n">1</span>免責事項 <span class="n">2</span>公式の情報源（e-Gov 法令検索の法令、電気技術者試験センター）。リンクはブラウザで開きます</figcaption></figure>
+</div>
+
+<h2 id="ads">11. 広告について</h2>
+<p>無料で使えるかわりに、解説の下の「次の問題へ」「結果を見る」を押したときに、全画面の広告が出ることがあります。問題を解いている途中や、解説を読んでいる途中には出ません。</p>
+<ul>
+<li>前の広告から 30 問以上解いたとき</li>
+<li>前の広告からアプリを開いていた時間が 20 分以上になったとき（「次の問題へ」のときだけ）</li>
+</ul>
+
+<h2 id="faq">12. よくある質問</h2>
+<h3>学習記録はどこに保存されますか？</h3>
+<p>この端末の中だけです。運営者のサーバーには送りません。アプリを消すと記録も消えます。ほかの端末へ移すことはできません。</p>
+<h3>「習得済み」にならない問題があります</h3>
+<p>習得済みは、2 回続けて正解した問題です。一度まちがえると数え直しになります。</p>
+<h3>図が小さくて読めません</h3>
+<p>配線図や技能試験の図は、タップすると拡大できます。拡大中は左右に動かして見られます。もう一度タップすると元に戻ります。</p>
+<h3>データの扱いを詳しく知りたい</h3>
+<p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p class="note">画像に写っている学科試験・技能試験の問題・図・写真・解答は、一般財団法人 電気技術者試験センターが公表したものにもとづきます（アプリの中で一部改変）。配線図演習 A・B はオリジナル問題です。</p>
+<p><a href="./">紹介ページへ戻る</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="denko2" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
