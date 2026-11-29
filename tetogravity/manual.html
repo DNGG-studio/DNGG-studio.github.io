@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - TETOGRAVITY（テトグラビティ）</title>
+<meta name="description" content="TETOGRAVITY（テトグラビティ）の遊び方。画面の画像つきで、ブロックの動かし方、とことんテトグラ・お城防衛・木を育てようの 3 つのモードの決まり、ベスト記録、設定を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:228px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+@media (max-width:520px){figure{width:100%;max-width:300px}}
+</style>
+</head>
+<body>
+<p><a href="./">TETOGRAVITY の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>TETOGRAVITY（テトグラビティ）の遊び方</h1>
+<p>TETOGRAVITY は、上から落ちてくるブロックを、空に浮かぶ島の上に積み上げるゲームです。置いたブロックには重力がはたらくので、重心がずれると傾いて落ちてしまいます。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.5 の画面に合わせています（2026年11月29日）。画面はこれから変わることがあります。画像の記録は見本です。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに：タイトルとモードをえらぶ</a></li>
+<li><a href="#control">ブロックの動かし方</a></li>
+<li><a href="#tower">とことんテトグラ</a></li>
+<li><a href="#castle">お城防衛</a></li>
+<li><a href="#tree">木を育てよう</a></li>
+<li><a href="#pause">一時停止</a></li>
+<li><a href="#records">ベスト記録と友達への共有</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#ads">広告について</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに：タイトルとモードをえらぶ</h2>
+<div class="figs">
+<figure><img src="images/manual/title.jpg" width="540" height="1200" loading="lazy" alt="タイトル画面"><figcaption><span class="n">1</span>ゲームスタート <span class="n">2</span>ベスト記録 <span class="n">3</span>設定</figcaption></figure>
+<figure><img src="images/manual/mode.jpg" width="540" height="1200" loading="lazy" alt="モードをえらぶ画面"><figcaption>「▶ ゲームスタート」で開きます。<span class="n">1</span>とことんテトグラ <span class="n">3</span>お城防衛 <span class="n">4</span>木を育てよう（下へ動かすと全部見えます）。カードの絵や名前を押すと始まります。<span class="n">2</span>「❓ 遊び方」でそのモードの短い説明</figcaption></figure>
+<figure><img src="images/manual/howto.jpg" width="540" height="1200" loading="lazy" alt="アプリの中の遊び方"><figcaption>アプリの中の「遊び方」。いちばん下の<span class="n">1</span>「詳しい遊び方（Web ページ）」で、このページが開きます（次の更新から）</figcaption></figure>
+</div>
+<p>カードには、そのモードのベスト記録も出ます。「とじる」でタイトルに戻ります。</p>
+
+<h2 id="control">2. ブロックの動かし方</h2>
+<p>3 つのモードとも、操作は同じです。ブロックは上から自動で落ちてきます。</p>
+<table>
+<tr><th>したいこと</th><th>やり方</th></tr>
+<tr><td>左右に動かす</td><td>画面を左右になぞる（指を動かした分だけ動きます。1/8 ブロックずつ細かく動きます）</td></tr>
+<tr><td>回す</td><td>画面をタップ（右へ 90 度）</td></tr>
+<tr><td>すぐ落とす</td><td>右下の大きな ⤓ ボタン</td></tr>
+<tr><td>入れかえる（ホールド）</td><td>黄色い HOLD ボタン。今のブロックをしまい、しまってあったブロックと入れかえます（1 つ落とすまでに 1 回）</td></tr>
+</table>
+<div class="figs">
+<figure><img src="images/manual/tower-screen.jpg" width="540" height="1200" loading="lazy" alt="とことんテトグラのゲーム画面"><figcaption><span class="n">1</span>レベル <span class="n">2</span>ライフ <span class="n">3</span>今の高さとベスト <span class="n">4</span>一時停止 <span class="n">5</span>着地する場所の点線 <span class="n">6</span>次のレベルの線（ライフ +1） <span class="n">7</span>ホールドしたブロック <span class="n">8</span>NEXT（次に落ちてくる 3 つ） <span class="n">9</span>HOLD ボタン <span class="n">10</span>すぐ落とす</figcaption></figure>
+</div>
+<ul>
+<li>下へなぞっても、速く落ちることはありません。すぐ落としたいときは ⤓ ボタンを押します</li>
+<li>NEXT は、左から「次・その次・そのまた次」です</li>
+<li>左利きの方は、<a href="#settings">設定</a>の「ボタンの左右を反転」で ⤓ ボタンを左下にできます</li>
+<li>はじめのうちは、画面のまん中に操作の短い説明が出ます。一度した操作には線が引かれます</li>
+</ul>
+
+<h2 id="tower">3. とことんテトグラ</h2>
+<p>浮島の上に、ブロックをどこまでも高く積み上げます。記録は、いちばん高く積めた高さ（m）です。</p>
+<div class="figs">
+<figure><img src="images/manual/tower-play.jpg" width="540" height="1200" loading="lazy" alt="ブロックを積んでいるところ"><figcaption><span class="n">1</span>今のブロックが着地する場所 <span class="n">2</span>重心がずれて傾いたブロック <span class="n">3</span>浮島から落ちていくブロック（ライフが 1 減ります）</figcaption></figure>
+<figure><img src="images/manual/tower-over.jpg" width="540" height="1200" loading="lazy" alt="とことんテトグラのゲームオーバー"><figcaption>ライフが 0 でゲームオーバー。<span class="n">1</span>ベストを更新したとき <span class="n">2</span>友達に送る <span class="n">3</span>もう一度 <span class="n">4</span>タイトルへ</figcaption></figure>
+</div>
+<ul>
+<li>ブロックを浮島から落とすと、ライフが 1 減ります。ライフは最初 3 つ（最大 5 つ）で、0 になるとゲームオーバーです</li>
+<li>10m 積むごとにレベルが上がり、ブロックが落ちる速さが上がります。ライフも 1 つ回復します</li>
+<li>新しいブロックが出てくる横の位置は、毎回少しずつずれます。落ちてくる間に置く場所を決めて動かしましょう</li>
+<li>となりのブロックが支えになると、はみ出していても落ちないことがあります</li>
+</ul>
+<h3>固定ブロック（金色のブロック）</h3>
+<p>レベルが上がると、次の 1 個が金色の固定ブロックになります（光って上で ★ がはねます）。ほかのブロックや浮島にふれると、落ちてきた形のまま、その場で動かなくなります。はみ出して置けるので、平らな足場を作るのに使えます。どこにもふれずに下まで落ちたときは、ふつうのブロックになります。</p>
+<h3>石化</h3>
+<p>レベルが上がったあと、前のレベルまでに置いたブロックがしばらく止まっていると、灰色の石になって固定されます（もう崩れません）。そのぶん画面が上へ進みます。石になったあとは、石の塔より下のほうへ落ちていくブロックでもライフが減ります。</p>
+
+<h2 id="castle">4. お城防衛</h2>
+<p>奥の浮島のお城に砲弾が飛んできます。照準の場所を、手前の浮島に積んだブロックで隠して、お城を守ります。記録は防いだ数です。</p>
+<div class="figs">
+<figure><img src="images/manual/castle-screen.jpg" width="540" height="1200" loading="lazy" alt="お城防衛のゲーム画面"><figcaption><span class="n">1</span>第何波か <span class="n">2</span>お城の残り（5 つ） <span class="n">3</span>防いだ数とベスト <span class="n">4</span>照準と残りの秒数 <span class="n">5</span>すすめる <span class="n">6</span>ゆらす</figcaption></figure>
+<figure><img src="images/manual/castle-shot.jpg" width="540" height="1200" loading="lazy" alt="砲弾が飛んでくるところ"><figcaption>残り 1 秒ほどで、<span class="n">2</span>砲弾が手前から<span class="n">1</span>照準へ飛んでいきます</figcaption></figure>
+<figure><img src="images/manual/castle-hit.jpg" width="540" height="1200" loading="lazy" alt="お城に命中したところ"><figcaption>照準の中心がブロックで隠れていないと<span class="n">1</span>「お城に命中！」。<span class="n">2</span>お城が 1 つ減ります</figcaption></figure>
+</div>
+<ol>
+<li>照準（赤い円と十字）と残りの秒数が出ます。残り 3 秒からは赤く点滅し、音が鳴ります</li>
+<li>時間までに、照準の中心にブロックが重なるように、手前の浮島にブロックを積みます。奥のお城の前に、手前のブロックが重なって見えればよいのです</li>
+<li>時間になったとき、照準の中心が積んだブロックのどれかに入っていれば「防いだ！」。積んだブロックは吹き飛び、次の波へ進みます</li>
+<li>入っていなければお城に命中し、お城が 1 段くずれます。積んだブロックはそのまま残ります</li>
+</ol>
+<ul>
+<li>お城は 5 回当たるとくずれて、ゲームオーバーです</li>
+<li>3 回防ぐごとに、耐久が減っていれば大工さんが補修に来て、お城が 1 つ戻ります</li>
+<li>波が進むほど、照準は高くなり、数も増えます（「2 か所から砲撃！」など）。防ぐたびに時間は 3 秒ずつ長くなり、照準が多いときも時間が長くなります</li>
+<li>このモードでは、ブロックを浮島から落としても何も失いません。ライフ・レベルはありません</li>
+</ul>
+<h3>ゆらす・すすめる</h3>
+<div class="figs">
+<figure><img src="images/manual/castle-shake.jpg" width="540" height="1200" loading="lazy" alt="ゆらすで浮島が傾いたところ"><figcaption><span class="n">1</span>「ゆらす」を押すと、<span class="n">2</span>手前の浮島が 2 秒ほど大きく揺れ、積んだブロックがすべり落ちます</figcaption></figure>
+<figure><img src="images/manual/castle-over.jpg" width="540" height="1200" loading="lazy" alt="お城防衛のゲームオーバー"><figcaption>お城がくずれたら終わりです。<span class="n">1</span>防いだ数・第何波まで進んだか・ベスト</figcaption></figure>
+</div>
+<ul>
+<li><strong>ゆらす</strong>：残ったブロックがじゃまで照準を隠せないときに使います。1 回でおよそ半分、2 回でほぼ全部が落ちます。何回でも使えます</li>
+<li><strong>すすめる</strong>：積み終わって待つだけのときに押すと、残り時間を飛ばしてすぐに砲弾が飛びます</li>
+<li>どちらも、押せないとき（砲弾が飛んでいる間など）はボタンがうすくなります</li>
+</ul>
+
+<h2 id="tree">5. 木を育てよう</h2>
+<p>雨をブロックでためて水路で流し、目的の浮島の苗まで届けて木を育てます。面（ステージ）を 1 つずつ解きます。記録は育てた木の数です。</p>
+<div class="figs">
+<figure><img src="images/manual/tree-screen.jpg" width="540" height="1200" loading="lazy" alt="木を育てようのゲーム画面"><figcaption><span class="n">1</span>第何面か・やり直しの残り <span class="n">2</span>届いた水の量と目標 <span class="n">3</span>使えるブロックの残り・残り時間 <span class="n">4</span>苗の囲い（ここへ水を届ける） <span class="n">5</span>雨をよぶ</figcaption></figure>
+<figure><img src="images/manual/tree-rain.jpg" width="540" height="1200" loading="lazy" alt="雨をよんだところ"><figcaption>「雨をよぶ」を押すと、<span class="n">1</span>雲から雨が数秒降り、<span class="n">2</span>浮島やブロックの上にたまります。<span class="n">3</span>の 💧 は、あと出せる雨粒の数です</figcaption></figure>
+<figure><img src="images/manual/tree-water.jpg" width="540" height="1200" loading="lazy" alt="ブロックで水をためたところ"><figcaption><span class="n">1</span>ブロックで囲むと水がたまります。<span class="n">2</span>のように浮島からはみ出したブロックを水路にして、苗の囲いのほうへ水を流しましょう</figcaption></figure>
+</div>
+<ul>
+<li>このモードのブロックは金色で、ふれた所でそのまま固まります（重力で傾きません）。落ちながら横に動かしてほかのブロックにふれさせると、その高さで止まるので、宙に浮いた水路も作れます</li>
+<li>雨は「雨をよぶ」を押したときだけ降ります。降っている間に押すと、降る時間がのびます。何度でも押せます</li>
+<li>一度に出せる雨粒には上限があります。💧 が 0 になると雨が止まり、水が苗に届くか画面の外へ落ちると、また出せます</li>
+<li>苗の囲いに水が入るたびに木が伸び、目標の量で大きく育って次の面へ進みます</li>
+<li>1 面の制限時間は 2 分です（浮島が多い面は少し長くなります）。間に合わないと木がかれます</li>
+<li>使えるブロックの数には限りがあります。すき間が広いと水が漏れます</li>
+<li>面が進むほど、浮島どうしが遠くなり、間の浮島で中継しながら流す面も出てきます</li>
+</ul>
+<h3>やり直しと終了</h3>
+<div class="figs">
+<figure><img src="images/manual/tree-pause.jpg" width="540" height="1200" loading="lazy" alt="木を育てようの一時停止"><figcaption>右上の一時停止から、<span class="n">1</span>この面をやり直す（残りの回数） <span class="n">2</span>ゲームを終了する</figcaption></figure>
+</div>
+<ul>
+<li>木がかれても、1 回のゲームで 3 回まで、同じ面をはじめからやり直せます。残りがないまま時間切れになるとゲームオーバーです</li>
+<li>「ゲームを終了する」を押すと、その場で結果になります。育てた本数は記録に残ります</li>
+</ul>
+
+<h2 id="pause">6. 一時停止</h2>
+<div class="figs">
+<figure><img src="images/manual/pause.jpg" width="540" height="1200" loading="lazy" alt="一時停止の画面"><figcaption>右上の ⏸ で止まります。<span class="n">1</span>つづける <span class="n">2</span>はじめからもう一度 <span class="n">3</span>タイトルへ</figcaption></figure>
+</div>
+<p>「もう一度」「タイトルへ」を押すと、「いま積んでいる途中の記録は消えます。よろしいですか？」と確認が出ます。「やめる」で終わり、「つづける」でゲームに戻ります。スマホの戻るボタンでも一時停止できます。</p>
+
+<h2 id="records">7. ベスト記録と友達への共有</h2>
+<p>モードごとに、ベストを更新してゲームが終わると、記録とそのときの画面の画像を保存します。</p>
+<div class="figs">
+<figure><img src="images/manual/records.jpg" width="540" height="1200" loading="lazy" alt="ベスト記録の一覧"><figcaption>タイトルの「🏆 ベスト記録」で開きます。<span class="n">1</span>記録のあるモードを押します</figcaption></figure>
+<figure><img src="images/manual/record.jpg" width="540" height="1200" loading="lazy" alt="ベスト記録の画像"><figcaption>記録の画像。<span class="n">1</span>「友達に送る」を押し、LINE やメッセージなど送るアプリを選びます</figcaption></figure>
+</div>
+<ul>
+<li>保存するのは、モードごとに最新の 1 件だけです</li>
+<li>「次にベストを更新すると保存されます」と出ているモードには、まだ記録がありません</li>
+<li>ベストを更新したときのゲームオーバーの画面にある「友達に送る」からも送れます</li>
+<li>プレイ時間は、ゲームを操作できる画面で一時停止していない間だけ数えます</li>
+</ul>
+
+<h2 id="settings">8. 設定</h2>
+<div class="figs">
+<figure><img src="images/manual/settings.jpg" width="540" height="1200" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span>音楽・効果音・振動の ON／OFF <span class="n">2</span>ボタンの左右を反転 <span class="n">3</span>言語 <span class="n">4</span>プライバシーポリシー <span class="n">5</span>DNGG-studio のほかのアプリ <span class="n">6</span>ベスト記録を消す</figcaption></figure>
+</div>
+<ul>
+<li>タイトルの「⚙ 設定」で開きます</li>
+<li>言語は 12 の言語から選べます。「自動（端末の言語）」にすると、スマホの言語に合わせます</li>
+<li>「ベスト記録を消す」を押すと確認が出ます。「消す」を押すと、すべてのモードのベスト記録（スコアと画像）が消え、元に戻せません</li>
+<li>広告の同意が必要な地域では、「広告のプライバシー設定」も出ます</li>
+<li>プライバシーポリシーとほかのアプリは、ブラウザで開きます</li>
+</ul>
+
+<h2 id="ads">9. 広告について</h2>
+<p>無料で遊べるかわりに、ゲームオーバーのときに全画面の広告が出ることがあります。前の広告から 10 分たっていないときは出ません。遊んでいる途中や、木を育てようの「やり直し」のときには出ません。</p>
+
+<h2 id="faq">10. よくある質問</h2>
+<h3>インターネットにつながなくても遊べますか？</h3>
+<p>遊べます。つながっていないときは広告が出ません。</p>
+<h3>ブロックがすぐ崩れてしまいます</h3>
+<p>ブロックの重心が下の支えから外れると傾きます。下が平らになるように置き、はみ出すときはとなりのブロックで支えましょう。とことんテトグラでは、金色の固定ブロックで平らな足場を作れます。</p>
+<h3>記録はどこに保存されますか？</h3>
+<p>この端末の中だけです。運営者のサーバーには送りません。アプリを消すと記録も消えます。ほかの端末へ移すことはできません。</p>
+<h3>音が出ません</h3>
+<p>スマホの音量（メディアの音量）と、設定の「音楽」「効果音」が ON になっているかを確かめてください。音楽は、最初に画面にふれてから鳴り始めます。</p>
+<h3>データの扱いを詳しく知りたい</h3>
+<p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p class="note">物理演算に planck.js（MIT ライセンス）、英数字に Fredoka（SIL Open Font License）を使っています。</p>
+<p><a href="./">紹介ページへ戻る</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="tetogravity" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
