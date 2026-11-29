@@ -97,6 +97,15 @@
       }
     },
     {
+      id: 'biribiri-course', category: 'game', icon: true, manual: true,
+      shots: [['1', '鉄に触れずに運べ', 'Don\'t touch the metal'], ['2', '道が下をくぐる立体交差', 'Paths that pass under themselves'], ['3', '動く仕掛け', 'Moving traps'], ['4', '2 つの遊び方', 'Two ways to play']], enShots: true,
+      name: { ja: '電流ハラハラ棒', en: 'Buzz Path' },
+      desc: {
+        ja: '指でつまんだ輪を、電気の流れる鉄に触れないように運ぶコースゲーム。全 60 ステージ。',
+        en: 'Guide the ring through 60 electrified courses without touching the metal.'
+      }
+    },
+    {
       id: 'tetogravity', category: 'game', icon: true, manual: false,
       shots: [['1', 'とことんテトグラ', 'Endless mode'], ['2', 'お城防衛', 'Castle defense'], ['3', '木を育てよう', 'Grow a tree'], ['4', '3 つのモード', '3 modes']], enShots: true,
       name: { ja: 'TETOGRAVITY（テトグラビティ）', en: 'TETOGRAVITY' },
