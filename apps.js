@@ -115,7 +115,7 @@
       }
     },
     {
-      id: 'tetogravity', category: 'game', icon: true, manual: false,
+      id: 'tetogravity', category: 'game', icon: true, manual: true,
       shots: [['1', 'とことんテトグラ', 'Endless mode'], ['2', 'お城防衛', 'Castle defense'], ['3', '木を育てよう', 'Grow a tree'], ['4', '3 つのモード', '3 modes']], enShots: true,
       name: { ja: 'TETOGRAVITY（テトグラビティ）', en: 'TETOGRAVITY' },
       desc: {
