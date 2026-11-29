@@ -106,6 +106,15 @@
       }
     },
     {
+      id: 'yubi-racket', category: 'game', icon: true, manual: true,
+      shots: [['1', '指でなぞってスマッシュ', 'Swipe to smash'], ['2', 'かわいい動物たちとテニス', 'Tennis with cute animals'], ['3', '5 つの大会・30 ぴきのライバル', '5 tournaments, 30 rivals'], ['6', '練習コートで腕みがき', 'Practice court']], enShots: true,
+      name: { ja: 'スワイプスマッシュ', en: 'Swipe Smash' },
+      desc: {
+        ja: '指でなぞって打ち返す動物テニス。30 ぴきのライバルと勝ち抜き戦、的あて・壁打ちも。',
+        en: 'Swipe to smash in animal tennis. Beat 30 rivals, plus target and wall practice.'
+      }
+    },
+    {
       id: 'tetogravity', category: 'game', icon: true, manual: false,
       shots: [['1', 'とことんテトグラ', 'Endless mode'], ['2', 'お城防衛', 'Castle defense'], ['3', '木を育てよう', 'Grow a tree'], ['4', '3 つのモード', '3 modes']], enShots: true,
       name: { ja: 'TETOGRAVITY（テトグラビティ）', en: 'TETOGRAVITY' },
