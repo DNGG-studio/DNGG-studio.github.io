@@ -133,7 +133,7 @@
       }
     },
     {
-      id: 'reversi', category: 'game', icon: true, manual: false,
+      id: 'reversi', category: 'game', icon: true, manual: true,
       shots: [['1', 'ホーム', 'Home'], ['2', 'ヒント', 'Hints'], ['3', '振り返り', 'Game review'], ['4', '定石レッスン', 'Opening lessons']], enShots: true,
       name: { ja: 'リバーシ先生', en: 'Reversi Sensei' },
       desc: {

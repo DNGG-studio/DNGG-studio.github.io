@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - リバーシ先生</title>
+<meta name="description" content="リバーシ先生の遊び方。画面の画像つきで、打ち方、CPU のレベルの選び方、定石ヒントと最強AIヒント、対局の振り返りと全手解析、定石の学び方とテスト・クイズ、上達の記録、ベスト記録、設定を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:228px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+@media (max-width:520px){figure{width:100%;max-width:300px}}
+</style>
+</head>
+<body>
+<p><a href="./">リバーシ先生の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>リバーシ先生の遊び方</h1>
+<p>リバーシ先生は、CPU との対局・ヒント・振り返り・定石の学習で、リバーシ（オセロ）が上達するのを手伝うアプリです。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.5 の画面に合わせています（2026年11月29日）。画面はこれから変わることがあります。画像の成績や記録は見本です。</p>
+
+<ol class="toc">
+<li><a href="#home">はじめに：ホーム画面</a></li>
+<li><a href="#rules">打ち方</a></li>
+<li><a href="#solo">一人で対局（レベルと石の色を選ぶ）</a></li>
+<li><a href="#game">対局画面の見かた</a></li>
+<li><a href="#hint">定石ヒントと最強AIヒント</a></li>
+<li><a href="#mark">手のマーク（👍・🤔）</a></li>
+<li><a href="#end">対局の終わり</a></li>
+<li><a href="#resume">対局の中断と続きから再開</a></li>
+<li><a href="#two">二人で対局</a></li>
+<li><a href="#review">対局の振り返り</a></li>
+<li><a href="#joseki">定石を学ぶ</a></li>
+<li><a href="#test">手順テストとクイズ</a></li>
+<li><a href="#glossary">用語と数字の見方</a></li>
+<li><a href="#progress">上達の記録</a></li>
+<li><a href="#records">ベスト記録と友達への共有</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#ads">広告について</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="home">1. はじめに：ホーム画面</h2>
+<p>アプリを開くとホーム画面になります。はじめての方は、<span class="n">2</span>の「おすすめのレベル ○ ですぐ対局」を押すと、すぐに対局を始められます。</p>
+<div class="figs">
+<figure><img src="images/manual/home.jpg" width="540" height="1200" loading="lazy" alt="ホーム画面の上の部分"><figcaption><span class="n">1</span>設定 <span class="n">2</span>今日のおすすめのレベルですぐ対局 <span class="n">3</span>一人で対局（CPU と） <span class="n">4</span>二人で対局 <span class="n">5</span>対局の振り返り</figcaption></figure>
+<figure><img src="images/manual/home-menu.jpg" width="540" height="1200" loading="lazy" alt="ホーム画面を下へ動かしたところ"><figcaption>下へ動かすと続きがあります。<span class="n">1</span>定石を学ぶ <span class="n">2</span>上達の記録 <span class="n">3</span>ベスト記録 <span class="n">4</span>遊び方 <span class="n">5</span>定石情報の出典元</figcaption></figure>
+</div>
+<ul>
+<li>「今日のおすすめ」は、リバーシ先生が最近の成績を見て、次に打つとよいレベルと練習を教えてくれます。対局の記録がまだないときは、レベル 3 から始めるのがおすすめと出ます</li>
+<li><span class="n">4</span>「遊び方」はアプリの中の短い説明です。いちばん上の「詳しい遊び方（Web ページ）」を押すと、このページがブラウザで開きます（次の更新から）</li>
+</ul>
+<div class="figs">
+<figure><img src="images/manual/help.jpg" width="540" height="1200" loading="lazy" alt="アプリの中の遊び方の画面"><figcaption>アプリの中の「遊び方」。<span class="n">1</span>を押すと、このページが開きます</figcaption></figure>
+</div>
+
+<h2 id="rules">2. 打ち方</h2>
+<ul>
+<li>8×8 の盤に、黒と白が交代で石を置きます。黒が先です</li>
+<li>相手の石を自分の石ではさむように置くと、はさんだ石が裏返って自分の色になります（縦・横・斜めのどの向きでも）</li>
+<li>打てるマスには、うすい丸の印が出ます。印のマスを押すと石を置けます</li>
+<li>打てるマスがないときはパスになり、相手の番になります（アプリが自動でパスします）</li>
+<li>どちらも打てなくなったら終わりです。石の数が多いほうの勝ちです</li>
+</ul>
+
+<h2 id="solo">3. 一人で対局（レベルと石の色を選ぶ）</h2>
+<p>ホームの「一人で対局」を押すと、CPU の強さと自分の石の色を選ぶ画面になります。</p>
+<div class="figs">
+<figure><img src="images/manual/solo-setup.jpg" width="540" height="1200" loading="lazy" alt="一人で対局の設定の画面"><figcaption><span class="n">1</span>先生のおすすめのレベルにする <span class="n">2</span>つまみを左右に動かしてレベルを選ぶ <span class="n">3</span>自分の石（黒・白・おまかせ） <span class="n">4</span>対局を始める</figcaption></figure>
+<figure><img src="images/manual/solo-kids.jpg" width="540" height="1200" loading="lazy" alt="子ども向けのレベル K1 を選んだところ"><figcaption><span class="n">1</span>つまみをいちばん左へ動かすと、子ども向けのやさしいレベル「K1 ひよこ」になります</figcaption></figure>
+</div>
+<ul>
+<li>レベルは全部で 20 段階です。子ども向けの K1〜K5（ひよこ・うさぎ・こねこ・こいぬ・こぐま）と、レベル 1〜15 があります。右へ行くほど強くなります</li>
+<li>K1〜K5 の CPU はあまり考えずに打ちます。K1〜K4 は隅をねらいません</li>
+<li>「考える深さ」「終盤の正確さ」の 5 つの点で、そのレベルの強さの目安が分かります。下にはそのレベルでの自分の成績が出ます</li>
+<li>黒は先に打ちます。「おまかせ」にすると、黒か白かをアプリが決めます</li>
+<li>レベルが高いと、CPU が 1 手に数秒かかることがあります</li>
+</ul>
+
+<h2 id="game">4. 対局画面の見かた</h2>
+<div class="figs">
+<figure><img src="images/manual/game.jpg" width="540" height="1200" loading="lazy" alt="対局画面"><figcaption><span class="n">1</span>勝敗ゲージ <span class="n">2</span>今の石の数 <span class="n">3</span>どちらの番か <span class="n">4</span>盤（うすい丸が打てるマス） <span class="n">5</span>定石ヒント <span class="n">6</span>最強AIヒント</figcaption></figure>
+</div>
+<ul>
+<li><span class="n">1</span>勝敗ゲージは、今の盤面から黒と白のどちらが勝ちそうかをパーセントで出します。終盤で最後まで読み切れたときは「読み切り：最善なら黒の勝ち」のように出ます（そのあと間違えると逆転することもあります）</li>
+<li>相手が最後に打った石には、赤い点が付きます</li>
+<li>盤の下の「定石：」には、今の盤面が定石の手順に乗っているときに、その名前が出ます</li>
+<li>CPU が考えている間は「CPU が考え中」と出ます</li>
+</ul>
+
+<h2 id="hint">5. 定石ヒントと最強AIヒント</h2>
+<p>迷ったときは、ヒントを押すと先生が次の手と理由を教えてくれます。ヒントは何回でも使えますが、使った回数は結果に出ます。</p>
+<div class="figs">
+<figure><img src="images/manual/joseki-hint.jpg" width="540" height="1200" loading="lazy" alt="定石ヒントを押したところ"><figcaption><strong>定石ヒント</strong>：<span class="n">1</span>黄色の枠が定石の次の手 <span class="n">2</span>今の定石の名前 <span class="n">3</span>定石の名前・重要度・解説</figcaption></figure>
+<figure><img src="images/manual/ai-hint.jpg" width="540" height="1200" loading="lazy" alt="最強AIヒントを押したところ"><figcaption><strong>最強AIヒント</strong>：<span class="n">1</span>黄色の枠が AI の考える最善手 <span class="n">2</span>何手先まで読んだか、なぜその手がよいかの説明</figcaption></figure>
+</div>
+<ul>
+<li>定石ヒントは、序盤のよく知られた打ち方（定石）から次の手を出します。定石の手順から外れたときは、「相手の打てる場所を減らす・外側の石を増やさない・隅を渡さない」という考え方で選んだ手を出します（このときは最善とは限りません）</li>
+<li>最強AIヒントは、打てるマスすべてに数字を出します。そこに打ったあと、お互いが最善を続けたときの最後の石差の予想です（+ は勝ち越し）。数字の色は、<strong>金色</strong>が最善、白が最善との差 2 以内、橙が 3〜6、赤が 7 以上です</li>
+<li>AI が読む間は「AI が読んでいます（最大 ○ 秒）…」と出ます。少し待ってください</li>
+<li>数字は次の手を打つと消えます</li>
+</ul>
+<div class="warn">ヒントを 1 回でも使った対局は、ベスト記録に残りません。3 回以上使って勝った対局は、「今日のおすすめ」では勝ちに数えません。</div>
+
+<h2 id="mark">6. 手のマーク（👍・🤔）</h2>
+<p>対局中、自分が打った手が AI の考える最善手だと 👍、大きく損をする悪手だと 🤔 のマークが、石の右上に少しの間だけ出ます。</p>
+<div class="figs">
+<figure><img src="images/manual/move-mark.jpg" width="540" height="1200" loading="lazy" alt="打った石に👍のマークが出たところ"><figcaption><span class="n">1</span>最善手を打ったので、石が金色の輪で囲まれ 👍 が出ました</figcaption></figure>
+</div>
+<p>マークがいらないときは、<a href="#settings">設定</a>の「手のマーク」を OFF にします。打てる手が 1 つしかないときは出ません。</p>
+
+<h2 id="end">7. 対局の終わり</h2>
+<div class="figs">
+<figure><img src="images/manual/result.jpg" width="540" height="1200" loading="lazy" alt="対局が終わったときの結果"><figcaption><span class="n">1</span>結果（石の数・時間・定石・ヒントを使った回数） <span class="n">2</span>振り返る <span class="n">3</span>同じ条件でもう一度 <span class="n">4</span>ホームへ</figcaption></figure>
+<figure><img src="images/manual/result-best.jpg" width="540" height="1200" loading="lazy" alt="ベスト記録を更新したときの結果"><figcaption>ヒントを使わずに、そのレベルでいちばん大きな石差で勝つと <span class="n">1</span>「ベスト記録を更新しました！」と出ます。<span class="n">2</span>「友達に送る」で記録の画像を送れます</figcaption></figure>
+</div>
+<p>結果は盤の下に出ます。見えないときは、画面を上へ動かしてください。</p>
+
+<h2 id="resume">8. 対局の中断と続きから再開</h2>
+<p>対局の途中で「‹ 戻る」かスマホの戻るボタンを押すと、確認が出ます。</p>
+<div class="figs">
+<figure><img src="images/manual/quit.jpg" width="540" height="1200" loading="lazy" alt="対局を中断しますかの確認"><figcaption><span class="n">1</span>「中断する」でホームへ戻ります <span class="n">2</span>「続ける」で対局に戻ります</figcaption></figure>
+<figure><img src="images/manual/resume.jpg" width="540" height="1200" loading="lazy" alt="ホームに続きから再開が出たところ"><figcaption>中断した対局があると、ホームに<span class="n">1</span>「続きから再開」が出ます。押すと、中断した局面から続けられます</figcaption></figure>
+</div>
+
+<h2 id="two">9. 二人で対局</h2>
+<p>1 台のスマホを交代で使って、二人で打ちます。ホームの「二人で対局」を押すとすぐに始まります。</p>
+<div class="figs">
+<figure><img src="images/manual/two-player.jpg" width="540" height="1200" loading="lazy" alt="二人で対局の画面"><figcaption><span class="n">1</span>どちらの番か <span class="n">2</span>盤。番の人が打てるマスを押します</figcaption></figure>
+</div>
+<ul>
+<li>二人で対局では、ヒントは使えません。勝敗ゲージは出ます</li>
+<li>二人で対局は、ベスト記録には残りません。振り返りはできます</li>
+</ul>
+
+<h2 id="review">10. 対局の振り返り</h2>
+<p>終わった対局をもう一度見て、どこで差がついたかを先生といっしょに確かめます。ホームの「対局の振り返り」か、結果の「振り返る」で開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/history.jpg" width="540" height="1200" loading="lazy" alt="対局の一覧"><figcaption>対局の一覧。<span class="n">1</span>見直したい対局を押します。<span class="n">2</span>「解析ずみ」は、全手の解析が終わった対局です</figcaption></figure>
+<figure><img src="images/manual/review-analysis.jpg" width="540" height="1200" loading="lazy" alt="振り返りの画面と解析の結果"><figcaption><span class="n">1</span>最初・1 手前・1 手先・最後へ <span class="n">2</span>つまみで好きな手へ <span class="n">3</span>黒の勝率の推移 <span class="n">4</span>見直したい手（押すとその局面へ）</figcaption></figure>
+</div>
+<ol>
+<li>はじめて開いたときは、画面のいちばん下の「全手を解析する（約 ○ 秒）」を押します。解析が終わるまで少し待ちます</li>
+<li>「解析の結果」に、1 手あたりの平均の損と、見直したい手（悪手・疑問手・緩手）が並びます</li>
+<li>見直したい手を押すと、その手の前の局面に移ります</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/review-move.jpg" width="540" height="1200" loading="lazy" alt="見直したい手の局面"><figcaption><span class="n">1</span>半透明の石が、次に実際に打った手 <span class="n">2</span>黄色の枠が、最善手</figcaption></figure>
+<figure><img src="images/manual/review-comment.jpg" width="540" height="1200" loading="lazy" alt="先生の解説"><figcaption>下へ動かすと、<span class="n">2</span>先生がその手の評価と理由を教えてくれます。<span class="n">1</span>「この盤面から対局する」で打ち直せます</figcaption></figure>
+<figure><img src="images/manual/review-from-here.jpg" width="540" height="1200" loading="lazy" alt="この盤面から対局するの選択"><figcaption><span class="n">1</span>CPU のレベル <span class="n">2</span>黒か白を選ぶと CPU と対局 <span class="n">3</span>二人で続ける</figcaption></figure>
+</div>
+<ul>
+<li>評価の言葉：最善・好手・緩手（石 2 個分以上の損）・疑問手（5 個分以上）・悪手（10 個分以上）</li>
+<li>先生の顔は、最善の手ではにっこり、悪手では泣き顔になります</li>
+<li>途中の盤面から始めた対局は、ベスト記録には残りません</li>
+</ul>
+
+<h2 id="joseki">11. 定石を学ぶ</h2>
+<p>序盤のよく知られた打ち方（定石）80 個を、一手ずつ解説つきで覚えます。ホームの「定石を学ぶ」で開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/joseki-list.jpg" width="540" height="1200" loading="lazy" alt="定石の一覧"><figcaption><span class="n">1</span>次の一手クイズ・定石名クイズ <span class="n">2</span>並べ方（重要度順・名前順・覚えやすい順） <span class="n">3</span>系統で絞り込み（基本・兎・虎・牛・猫・羊・鼠） <span class="n">4</span>学びたい定石を押す</figcaption></figure>
+<figure><img src="images/manual/joseki-detail.jpg" width="540" height="1200" loading="lazy" alt="定石の解説の画面"><figcaption><span class="n">1</span>枠のマスが次の手 <span class="n">2</span>最初へ・前へ・次の手へ <span class="n">3</span>その手の解説と、盤面から分かること</figcaption></figure>
+<figure><img src="images/manual/joseki-end.jpg" width="540" height="1200" loading="lazy" alt="定石の手順の最後"><figcaption>手順の最後まで進んだところ。<span class="n">1</span>用語を押すと説明が開きます <span class="n">2</span>手順テスト <span class="n">3</span>この局面から CPU と対局 <span class="n">4</span>この定石の進み具合</figcaption></figure>
+</div>
+<ul>
+<li>「次の手 ›」か、枠のマスを押すと 1 手進みます</li>
+<li>はじめは、重要度の★が多い定石から順に覚えるのがおすすめです。迷ったら「兎定石」から「ローズ」へ進んでみてください</li>
+<li>一覧の右上の札は進み具合です（未学習・学習済み・テスト中・覚えた・復習時期）</li>
+<li>定石の手順と評価は、2 つ以上のサイトで確かめています。確かめたサイトは、ホームのいちばん下の「定石情報の出典元」にまとめています</li>
+</ul>
+
+<h2 id="test">12. 手順テストとクイズ</h2>
+<h3>手順テスト</h3>
+<p>覚えた定石の手順を、黒も白も自分で打って確かめます。定石の手順の最後で「✏️ 手順テストをする」を押します。</p>
+<div class="figs">
+<figure><img src="images/manual/joseki-test.jpg" width="540" height="1200" loading="lazy" alt="手順テストの画面"><figcaption><span class="n">1</span>何手目のどちらの番か <span class="n">2</span>正しいマスを押す <span class="n">3</span>分からないときは答えを見る</figcaption></figure>
+<figure><img src="images/manual/joseki-test-done.jpg" width="540" height="1200" loading="lazy" alt="手順テストの結果"><figcaption><span class="n">1</span>結果と、次に復習する日</figcaption></figure>
+</div>
+<ul>
+<li>満点を 3 回続けると「覚えた」になります。間違えると 1 段階戻ります</li>
+<li>次に復習する日は、満点が続くほど長くなります（今日・1 日後・3 日後・7 日後・14 日後・30 日後）。復習の時期になった定石は、定石の一覧の上で先生が教えてくれます</li>
+</ul>
+<h3>次の一手クイズ・定石名クイズ</h3>
+<p>定石の一覧の上のボタンで始めます。どちらも 10 問です。</p>
+<div class="figs">
+<figure><img src="images/manual/quiz-next.jpg" width="540" height="1200" loading="lazy" alt="次の一手クイズ"><figcaption><strong>次の一手クイズ</strong>：<span class="n">1</span>問題 <span class="n">2</span>次の手だと思うマスを押します</figcaption></figure>
+<figure><img src="images/manual/quiz-answer.jpg" width="540" height="1200" loading="lazy" alt="クイズの答え"><figcaption><span class="n">1</span>正解か不正解かと解説。<span class="n">2</span>「次へ」で次の問題へ</figcaption></figure>
+<figure><img src="images/manual/quiz-name.jpg" width="540" height="1200" loading="lazy" alt="定石名クイズ"><figcaption><strong>定石名クイズ</strong>：<span class="n">1</span>盤面を見て <span class="n">2</span>定石の名前を 4 つから選びます</figcaption></figure>
+</div>
+
+<h2 id="glossary">13. 用語と数字の見方</h2>
+<p>解説やヒントに出てくる言葉（開放度・中割り・評価値など）と、AI の数字の基準をまとめた画面です。定石の解説の用語を押すか、アプリの中の「遊び方」の下のボタンで開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/glossary.jpg" width="540" height="1200" loading="lazy" alt="用語と数字の見方の画面"><figcaption><span class="n">1</span>押した用語がいちばん上に出ます <span class="n">2</span>もっと詳しく書かれたページ（ブラウザで開きます）</figcaption></figure>
+</div>
+
+<h2 id="progress">14. 上達の記録</h2>
+<p>毎日の練習の量と、対局・定石の成績を確かめられます。ホームの「上達の記録」で開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/progress.jpg" width="540" height="1200" loading="lazy" alt="上達の記録の上の部分"><figcaption><span class="n">1</span>今日の対局・勝ち・定石学習・テスト・クイズの数 <span class="n">2</span>14 日間の学習量（今日はオレンジ） <span class="n">3</span>対局の成績と実力の目安</figcaption></figure>
+<figure><img src="images/manual/progress-2.jpg" width="540" height="1200" loading="lazy" alt="上達の記録の下の部分"><figcaption><span class="n">1</span>レベルごとの成績と、序盤・中盤・終盤の平均の損 <span class="n">2</span>定石の覚え具合（系統ごと）とクイズの正解率</figcaption></figure>
+</div>
+<ul>
+<li>実力の目安は、同じレベルで 3 局以上打つと出ます</li>
+<li>序盤・中盤・終盤の平均の損は、振り返りで解析した対局から計算します</li>
+</ul>
+
+<h2 id="records">15. ベスト記録と友達への共有</h2>
+<p>CPU との対局で、ヒントを使わずに勝ったとき、レベルごとにいちばん大きな石差の対局を残します。ホームの「ベスト記録」で開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/records.jpg" width="540" height="1200" loading="lazy" alt="ベスト記録の画面"><figcaption><span class="n">1</span>レベルごとの記録（メダル・石差・最後の盤面） <span class="n">2</span>友達に送る</figcaption></figure>
+<figure><img src="images/manual/share.jpg" width="540" height="1200" loading="lazy" alt="共有のメニュー"><figcaption>記録の画像と文が付いた共有のメニューが開きます。LINE やメッセージなど、送るアプリを選びます</figcaption></figure>
+</div>
+<ul>
+<li>記録に残るのは、最初から打って勝った対局だけです。二人で対局・途中の盤面から始めた対局・ヒントを使った対局は残りません</li>
+<li>プレイ時間は、対局の画面を開いている間だけ数えます</li>
+</ul>
+
+<h2 id="settings">16. 設定</h2>
+<p>ホームの右上の歯車で開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/settings.jpg" width="540" height="1200" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span>ダークモード <span class="n">2</span>BGM の音量 <span class="n">3</span>手のマーク <span class="n">4</span>遊び方 <span class="n">5</span>プライバシーポリシー <span class="n">6</span>DNGG-studio のほかのアプリ <span class="n">7</span>言語</figcaption></figure>
+</div>
+<ul>
+<li>ダークモード：画面を暗い配色にします。盤と石の色は変わりません。スマホの設定には合わせず、ここで決めます</li>
+<li>BGM の音量：つまみを左右に動かします（0〜100）。0 にすると曲が鳴りません。画面ごとに曲が変わります</li>
+<li>言語：12 の言語から選べます。「自動（端末の言語）」にすると、スマホの言語に合わせます</li>
+<li>広告の同意が必要な地域では、「広告のプライバシー設定」も出ます</li>
+<li>プライバシーポリシーとほかのアプリは、ブラウザで開きます</li>
+</ul>
+
+<h2 id="ads">17. 広告について</h2>
+<p>無料で遊べるかわりに、次のときに全画面の広告が出ることがあります。対局の途中には出ません。</p>
+<ul>
+<li>終わった対局の画面を閉じるとき（前の対局の終わりから 10 分以上たっているとき）</li>
+<li>定石・テスト・クイズ・振り返りの画面を出るとき（前の広告から 20 分以上たっているとき）</li>
+</ul>
+
+<h2 id="faq">18. よくある質問</h2>
+<h3>インターネットにつながなくても遊べますか？</h3>
+<p>遊べます。CPU もヒントも解析も、スマホの中だけで動きます。つながっていないときは広告が出ません。</p>
+<h3>CPU が強すぎます／弱すぎます</h3>
+<p>「一人で対局」の画面で、つまみを動かしてレベルを変えてください。「今日のおすすめ」は、直近 5 局の勝率が 70% 以上ならレベルを上げ、25% 以下なら下げるように勧めます。</p>
+<h3>記録はどこに保存されますか？</h3>
+<p>この端末の中だけです。運営者のサーバーには送りません。アプリを消すと、対局の記録・定石の進み具合・ベスト記録も消えます。ほかの端末へ移すことはできません。</p>
+<h3>記録を全部消したい</h3>
+<p>スマホの「設定」→「アプリ」→「リバーシ先生」→「ストレージ」で、データを消してください（機種によって名前がちがうことがあります）。設定も消え、元に戻せません。</p>
+<h3>音が出ません</h3>
+<p>スマホの音量（メディアの音量）と、設定の「BGM の音量」が 0 になっていないかを確かめてください。</p>
+<h3>データの扱いを詳しく知りたい</h3>
+<p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p><a href="./">紹介ページへ戻る</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="reversi" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
