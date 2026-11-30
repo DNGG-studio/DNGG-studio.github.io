@@ -43,6 +43,15 @@
       }
     },
     {
+      id: 'photoframe-clock', category: 'tool', icon: true, manual: true,
+      shots: [['1', '写真の上に時計と 1 週間の天気', 'Clock and weekly weather over your photos'], ['2', '写真・動画の場所と再生の設定', 'Photo locations and playback settings'], ['3', '時計と天気の配置を自由に変える', 'Move and resize the clock and weather'], ['4', '決めた時刻に自動で始めるスケジュール', 'Schedule to start automatically']], enShots: true,
+      name: { ja: 'フォトフレーム時計', en: 'Photo Frame Clock' },
+      desc: {
+        ja: 'NAS やクラウドの写真・動画を流すフォトフレーム。時計と 1 週間の天気も表示。',
+        en: 'A photo frame for NAS and cloud photos and videos, with a clock and weekly weather.'
+      }
+    },
+    {
       id: 'food-tag', category: 'tool', icon: true, manual: true,
       shots: [['1', '経過日数と期限の色が並ぶ一覧', 'Days stored and expiry colors'], ['2', '番号を打つだけで入れる', 'Just type the number'], ['3', '写真と名前の付いた食品', 'Food with a photo and name'], ['4', '使用中と空きの番号', 'Numbers in use and free']], enShots: true,
       name: { ja: 'たべもの番号帳', en: 'Food Tag Log' },

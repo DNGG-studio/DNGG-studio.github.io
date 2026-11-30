@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - フォトフレーム時計（Photo Frame Clock）</title>
+<meta name="description" content="フォトフレーム時計の使い方。写真・動画の場所（端末・NAS・WebDAV）の足し方、再生、時計と天気、配置、スケジュール。">
+<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.2em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.5em}img{max-width:100%;height:auto}.shot{display:block;max-width:240px;border-radius:8px;margin:12px 0;border:1px solid #ddd}.shots{display:flex;flex-wrap:wrap;gap:12px}.toc{background:#f3f5f9;border-radius:8px;padding:12px 16px 12px 36px}.note{font-size:.9em;color:#555}.tip{background:#eef3fb;border-left:4px solid #3d6bd9;padding:8px 12px;margin:12px 0}ol li,ul li{margin:.2em 0}code{word-break:break-all}</style>
+</head>
+<body>
+<p><a href="./">フォトフレーム時計 の紹介ページへ戻る</a></p>
+<h1>フォトフレーム時計 の使い方</h1>
+<p>フォトフレーム時計（Photo Frame Clock）は、写真・動画を流し、その上に時計と 1 週間の天気を重ねるアプリです。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年11月30日）。画面はこれから変わることがあります。画像の赤い枠と番号は、説明の番号と同じところです。画像の下の帯は、テスト用の版の広告の枠です（公開する版では広告が出ます）。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに（写真・動画の場所を足す）</a></li>
+<li><a href="#nas">NAS（SMB）を足す</a></li>
+<li><a href="#webdav">WebDAV を足す</a></li>
+<li><a href="#frame">フォトフレームの画面</a></li>
+<li><a href="#arrange">時計と天気の配置を変える</a></li>
+<li><a href="#playback">再生の設定</a></li>
+<li><a href="#clock">時計と天気の設定</a></li>
+<li><a href="#schedule">スケジュール（決めた時刻に自動で始める）</a></li>
+<li><a href="#other">その他の設定</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに（写真・動画の場所を足す）</h2>
+<img class="shot" src="images/manual/start.jpg" width="540" height="1200" loading="lazy" alt="写真・動画の場所がまだない最初の画面">
+<p>アプリを開くと設定の画面が出ます。まず、写真・動画がある場所を足します。</p>
+<ol>
+<li><strong>「端末・クラウドのフォルダ」</strong>：スマホの中のフォルダや、フォルダの選択に対応したクラウドのアプリ（OneDrive など）のフォルダ</li>
+<li><strong>「NAS（SMB）」</strong>：家の NAS や Windows の共有フォルダ（<a href="#nas">2.</a>）</li>
+<li><strong>「WebDAV」</strong>：Nextcloud や NAS の WebDAV（<a href="#webdav">3.</a>）</li>
+</ol>
+<p>場所はいくつでも足せます。全部の場所の写真・動画を、決めた順序で流します。</p>
+
+<h3>端末・クラウドのフォルダ</h3>
+<div class="shots">
+<img class="shot" src="images/manual/folder.jpg" width="540" height="1200" loading="lazy" alt="フォルダを選ぶ画面">
+<img class="shot" src="images/manual/added.jpg" width="540" height="1200" loading="lazy" alt="フォルダを足したあとの設定の画面">
+</div>
+<ol>
+<li>「端末・クラウドのフォルダ」を押すと、フォルダを選ぶ画面（左）が出ます。上の場所の表示を見ながら、写真のあるフォルダまで進みます。左上の <strong>≡</strong> から、ほかの場所（クラウドのアプリなど）にも切り替えられます</li>
+<li><strong>「このフォルダを使用」</strong>を押し、次の確認で<strong>「許可」</strong>を押します</li>
+</ol>
+<p>足したフォルダが一覧に出ます（右の 1）。<strong>「今すぐ始める」</strong>（右の 2）で、フォトフレームが始まります。</p>
+<ul>
+<li>「下のフォルダの写真・動画も流す」をオンにすると、選んだフォルダの中のフォルダも全部流します</li>
+<li>「削除」で一覧から外せます。写真・動画そのものは消えません</li>
+<li>端末の一番上のフォルダや「Download」そのものは、Android の決まりで選べません。その中のフォルダを選んでください</li>
+</ul>
+
+<h2 id="nas">2. NAS（SMB）を足す</h2>
+<img class="shot" src="images/manual/smb.jpg" width="540" height="1200" loading="lazy" alt="NAS の入力の画面">
+<ol>
+<li><strong>NAS の名前か IP アドレス</strong>：例 <code>192.168.1.10</code>。NAS の設定画面やルーターで確かめられます</li>
+<li><strong>共有フォルダ</strong>：例 <code>photo</code>（パソコンから <code>\\192.168.1.10\photo</code> で開くフォルダの名前）</li>
+<li><strong>その中のフォルダ</strong>：写真のあるフォルダ。例 <code>family/2025</code>。空なら共有フォルダ全部</li>
+<li><strong>ユーザー名</strong>とパスワード：NAS にログインするもの。空にするとゲストでつなぎます</li>
+<li><strong>「接続を確かめる」</strong>：つないでみて、そのフォルダの写真・動画の数を出します</li>
+<li><strong>「保存」</strong>を押します</li>
+</ol>
+<ul>
+<li>SMB 2 以降に対応しています。古い NAS で SMB 1 しか使えないときは、NAS の設定で SMB 2 以上を有効にしてください</li>
+<li>パスワードはスマホの中で暗号にして保存します。保存したあとで直すときは「直す」を押します（パスワードを空のままにすると、前のパスワードを使います）</li>
+<li>ドメインは、会社などのネットワークでないかぎり空のままで大丈夫です</li>
+</ul>
+
+<h2 id="webdav">3. WebDAV を足す</h2>
+<p>「WebDAV」を押し、フォルダの URL・ユーザー名・パスワードを入れて「保存」します。入れ方は NAS と同じで、「接続を確かめる」も使えます。</p>
+<ul>
+<li>Nextcloud の例：<code>https://（サーバー）/remote.php/dav/files/（ユーザー名）/Photos</code></li>
+<li>Synology の例：DSM で「WebDAV Server」を入れ、<code>https://（NAS のアドレス）:5006/photo</code></li>
+<li>パスワードをそのまま送るので、<strong>https</strong> の URL をおすすめします</li>
+</ul>
+
+<h2 id="frame">4. フォトフレームの画面</h2>
+<div class="shots">
+<img class="shot" src="images/manual/frame.jpg" width="540" height="1200" loading="lazy" alt="フォトフレームの画面">
+<img class="shot" src="images/manual/controls.jpg" width="540" height="1200" loading="lazy" alt="画面を押すと出る操作のボタン">
+</div>
+<p>写真・動画を順に流し、時計と天気を重ねます（左）。</p>
+<ol>
+<li><strong>天気</strong>：今日から 1 週間の天気・最高と最低の気温・降水確率（世界の都市は降水量）</li>
+<li><strong>時計</strong>：時刻と日付。<strong>時計を押すと、時刻を読み上げます</strong></li>
+</ol>
+<p>画面を押すと、操作のボタン（右）が出ます。5 秒ほどで消えます。</p>
+<ol>
+<li><strong>◀</strong>：前の写真・動画に戻ります</li>
+<li><strong>▶</strong>：次の写真・動画に進みます</li>
+<li><strong>「配置」</strong>：時計と天気の場所・大きさを変えます（<a href="#arrange">5.</a>）</li>
+<li><strong>「設定」</strong>：設定の画面を開きます（ロック画面のときは、ロックを外してから開きます）</li>
+<li><strong>「閉じる」</strong>：フォトフレームを止めます</li>
+</ol>
+<ul>
+<li>動いているあいだは画面を消しません。端末の画面の向き（縦・横）に合わせて表示します</li>
+<li>NAS・WebDAV につながらないときは、つながった場所の写真・動画だけを流します。画面を押すと、つながらなかった場所の名前が出ます</li>
+</ul>
+
+<h2 id="arrange">5. 時計と天気の配置を変える</h2>
+<img class="shot" src="images/manual/arrange.jpg" width="540" height="1200" loading="lazy" alt="配置を変える画面">
+<p>フォトフレームの画面で時計か天気を<strong>長押し</strong>するか、操作のボタンの「配置」を押すと、黄色い枠が出ます。</p>
+<ol>
+<li><strong>枠の中をなぞる</strong>と、動きます</li>
+<li><strong>A−・A＋</strong>：文字とアイコンの大きさを変えます</li>
+<li><strong>右下のつまみ（↘）</strong>をなぞると、枠の大きさを変えます。中身は枠に収まるように縮みます</li>
+<li><strong>「完了」</strong>で保存します。「元に戻す」で最初の配置、「やめる」で変える前に戻ります</li>
+</ol>
+<p>縦の画面と横の画面で、別々に覚えます。設定の画面の「配置」からも変えられます。</p>
+
+<h2 id="playback">6. 再生の設定</h2>
+<div class="shots">
+<img class="shot" src="images/manual/playback.jpg" width="540" height="1200" loading="lazy" alt="再生の設定">
+<img class="shot" src="images/manual/sort.jpg" width="540" height="1200" loading="lazy" alt="順序の選択肢">
+</div>
+<ol>
+<li><strong>「順序」</strong>（右）：
+  <ul>
+  <li><strong>撮影日時の順</strong>：写真の Exif の撮影日時、なければファイル名の日時（<code>IMG_20250101_123456.jpg</code> など）、それもなければファイルの日時。初めてのときは撮影日時を読むので時間がかかります（2 回目からは速くなります）</li>
+  <li><strong>ファイルの作成日時の順</strong>：NAS・WebDAV は作成日時、端末のフォルダは更新日時</li>
+  <li><strong>フォルダ格納順</strong>：フォルダの名前の順に、フォルダの中は並んでいる順</li>
+  <li><strong>名前の順</strong>：数字は数の大きさで並べます（IMG_2 は IMG_10 より前）</li>
+  <li><strong>ばらばら</strong>：1 周するたびに並べ直します</li>
+  </ul>
+  「新しい順・逆の順にする」で逆にできます</li>
+<li><strong>「写真の送り時間」</strong>：写真 1 枚を出す時間（5 秒〜5 分）</li>
+<li><strong>「動画 1 つの再生時間」</strong>：動画 1 つを流す時間（10 秒〜5 分、または最後まで）。短い動画は最後まで流して次に進みます</li>
+<li><strong>「写真の表示」</strong>：全体を表示（余白が出ます）か、画面いっぱい（はみ出したところは切ります）</li>
+</ol>
+<p>「流すもの」で写真だけ・動画だけにもでき、「動画の音を出す」で動画の音を出せます（最初は音を出しません）。</p>
+
+<h2 id="clock">7. 時計と天気の設定</h2>
+<div class="shots">
+<img class="shot" src="images/manual/clock-weather.jpg" width="540" height="1200" loading="lazy" alt="時計と天気の設定">
+<img class="shot" src="images/manual/city.jpg" width="540" height="1200" loading="lazy" alt="世界の都市を探す画面">
+</div>
+<p>時計を出すか、24 時間表示、秒、日付を選べます。</p>
+<ol>
+<li><strong>「時刻の読み上げ」</strong>：1 時間ごと・30 分ごと・15 分ごとに、時刻を読み上げます（フォトフレームが動いているあいだだけ）。音量は端末のメディアの音量です</li>
+<li><strong>「日本の地域（気象庁）」</strong>：日本の天気は、一覧から地域を選びます（気象庁の予報。1 日 3 回新しくなります）</li>
+<li><strong>「世界の都市（met.no）」</strong>：世界の天気は、都市の名前で探して選びます（右）。名前を入れて「探す」を押し、出てきた都市を押します</li>
+</ol>
+<p>選んだ方の天気を出します。天気を出さないときは「天気を出す」をオフにします。</p>
+
+<h2 id="schedule">8. スケジュール（決めた時刻に自動で始める）</h2>
+<img class="shot" src="images/manual/schedule.jpg" width="540" height="1200" loading="lazy" alt="スケジュールの設定">
+<ol>
+<li><strong>「決めた時間に自動で動かす」</strong>をオンにします</li>
+<li><strong>「開始の時刻」「終わりの時刻」</strong>を押して、時刻を選びます。終わりが開始より前の時刻なら、次の日のその時刻まで動きます（夜から朝まで）</li>
+<li>動かす<strong>曜日</strong>を押して選びます（色の付いた曜日に始めます）</li>
+<li>赤い案内が出たら<strong>「許可する」</strong>を押し、開いた画面で許可します</li>
+</ol>
+<p>開始の時刻になると、画面が点いて、<strong>ロック画面のまま</strong>フォトフレームが始まります（ロックは外れません）。終わりの時刻になると止まり、画面は端末の設定の時間で消えます。</p>
+<ul>
+<li><strong>ほかのアプリの上に重ねて表示</strong>：画面が消えているときやほかのアプリを使っているときに、自動で始めるために必要です。許可しないときは、開始の時刻に通知が出て、押すと始まります</li>
+<li><strong>アラームとリマインダー</strong>：時刻ちょうどに始めるための許可です。許可しないと、数分遅れることがあります</li>
+<li><strong>通知</strong>：自動で始められなかったときのお知らせに使います</li>
+<li><strong>Xiaomi（Redmi・POCO）などの端末</strong>では、端末の設定の「アプリ」→「フォトフレーム時計」→「その他の権限」で、「バックグラウンドで実行中に新しいウィンドウを開く」と「ロック画面に表示」も許可してください</li>
+<li>電池の持ちをよくする機能（省電力・バッテリーセーバー）が強いと、始まらないことがあります。そのときは、このアプリを省電力の対象から外してください</li>
+<li>充電しながら使うことをおすすめします</li>
+</ul>
+
+<h2 id="other">9. その他の設定</h2>
+<ul>
+<li><strong>「言語」</strong>：12 言語から選べます。最初は「自動（端末の言語）」です</li>
+<li><strong>「詳しい使い方（Web ページ）」</strong>：このページを開きます</li>
+<li><strong>「プライバシーポリシー」</strong>・<strong>「DNGG-studio のほかのアプリ」</strong>：ブラウザで開きます</li>
+<li><strong>「広告のプライバシー設定」</strong>：広告の同意が必要な地域でだけ出ます。広告の同意を変えられます</li>
+</ul>
+
+<h2 id="faq">10. よくある質問</h2>
+<h3>写真・動画が出ません</h3>
+<ul>
+<li>対応している形式は、写真が JPEG・PNG・WebP・GIF・BMP・HEIC、動画が MP4・MOV・3GP・MKV・WebM です</li>
+<li>NAS・WebDAV は、「直す」→「接続を確かめる」でつながるか確かめてください。スマホと NAS が同じネットワーク（Wi-Fi）にあるかも確かめてください</li>
+<li>「.」で始まるファイルやフォルダ、NAS のごみ箱（<code>#recycle</code>・<code>@</code> で始まるフォルダ）は流しません</li>
+</ul>
+<h3>決めた時刻に始まりません</h3>
+<p><a href="#schedule">8.</a> の許可がすべて済んでいるか確かめてください。端末を再起動したあとも、予約は自動でし直します。</p>
+<h3>Google フォトの写真は使えますか</h3>
+<p>いまは使えません。Google フォトの写真をスマホに保存するか、NAS などに置いてから使ってください。</p>
+<h3>データはどこに保存されますか。消すには</h3>
+<p>設定と、NAS・WebDAV のパスワード（暗号にしたもの）は、スマホの中だけに保存します。運営者に送ることはありません。アプリを削除すると消えます。写真・動画そのものは、元の場所から読むだけで、コピーや変更はしません（NAS・WebDAV の写真は、表示のために一時的に最大 30 枚をスマホに置き、古いものから消します）。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p class="note">天気予報は、日本は気象庁ホームページ（加工して作成）、それ以外は MET Norway（CC BY 4.0）のデータを使っています。Google フォト・OneDrive・Dropbox・Nextcloud・Synology・Xiaomi は、それぞれの会社の商標です。</p>
+
+<section class="dngg-apps" data-mode="others" data-current="photoframe-clock" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
