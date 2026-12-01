@@ -151,6 +151,15 @@
       }
     },
     {
+      id: 'colonia', category: 'game', icon: true, manual: true,
+      shots: [['1', '行列と餌', 'Trails and food'], ['2', '巣の断面', 'Nest cross-section'], ['3', '庭のマップ', 'Garden map'], ['4', 'タイトル', 'Title']], enShots: true,
+      name: { ja: 'コロニア', en: 'Colonia' },
+      desc: {
+        ja: '庭の片隅でクロオオアリのコロニーを育て、アカヤマアリと縄張りを争うアリ・シミュレーション。',
+        en: 'Raise an ant colony in the backyard and fight rival red ants for territory.'
+      }
+    },
+    {
       id: 'eiken', category: 'study', icon: true, manual: true,
       shots: [['1', 'ホーム', 'Home'], ['2', '単語', 'Vocabulary'], ['3', '筆記と解説', 'Reading and explanations'], ['4', 'リスニング', 'Listening']], enShots: true,
       name: { ja: '英検トレーナー', en: 'Eiken Trainer' },
