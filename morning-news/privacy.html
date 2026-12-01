@@ -9,7 +9,7 @@
 <body>
 <p><a href="./">おはようニュースタイマー</a></p>
 <h1>おはようニュースタイマー プライバシーポリシー</h1>
-<p>制定日：2026年11月25日<br>改定日：2026年12月1日（広告を出す画面に、ホームと情報源の画面を足した）</p>
+<p>制定日：2026年11月25日<br>改定日：2026年12月1日（広告を出す画面に、ホームと情報源の画面を足した。日本の場所の時間別の天気に MET Norway を使うことを書き足した）</p>
 <p>DNGG-studio（以下「運営者」）は、Android アプリ「おはようニュースタイマー」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。本アプリは、決めた時刻に、利用者が選んだニュースのページ・動画・音声の再生を始めるアプリです。<strong>運営者はサーバーを持たず、利用者の情報を運営者のもとに集めることはありません。</strong>広告（バージョン 1.1.0 から）による情報の扱いは 4. のとおりです。</p>
 
 <h2>1. 端末の中に保存する情報</h2>
@@ -43,8 +43,8 @@
 <tr><th>送信先</th><th>送る情報</th><th>目的</th></tr>
 <tr><td>利用者が選んだ情報源のサイト（日テレNEWS NNN、TBS NEWS DIG、YouTube、利用者が足した URL など）</td><td>ページや動画を開くための要求。ページの中の Cookie、アクセス解析、広告などは、各サイトとその提携先が扱います</td><td>ニュースなどの再生。各サイトでの扱いは、それぞれのプライバシーポリシーに従います（YouTube は <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>）</td></tr>
 <tr><td>利用者が指定した NAS</td><td>ユーザー名・パスワードによる認証と、ファイルを読む要求</td><td>共有フォルダの一覧とフォルダの中の表示、最新のファイルの再生</td></tr>
-<tr><td><a href="https://www.jma.go.jp/">気象庁</a></td><td>日本の場所のとき、その地域の予報のデータを取る要求（場所の緯度・経度は送りません）</td><td>天気予報の取得（天気を使うときだけ）</td></tr>
-<tr><td><a href="https://api.met.no/doc/TermsOfService">MET Norway</a>（ノルウェー気象研究所）</td><td>日本以外の場所のとき、利用者が選んだ場所の緯度・経度（小数 2 桁に丸めたもの）と、本アプリの名前</td><td>天気予報の取得（天気を使うときだけ）</td></tr>
+<tr><td><a href="https://www.jma.go.jp/">気象庁</a></td><td>日本の場所のとき、その地域の予報のデータを取る要求（場所の緯度・経度は送りません。「今日（時間別）」は MET Norway を使います）</td><td>天気予報の取得（天気を使うときだけ）</td></tr>
+<tr><td><a href="https://api.met.no/doc/TermsOfService">MET Norway</a>（ノルウェー気象研究所）</td><td>日本以外の場所のときと、日本の場所で「今日（時間別）」を選んだとき（バージョン 1.3.0 から）、利用者が選んだ場所の緯度・経度（小数 2 桁に丸めたもの）と、本アプリの名前</td><td>天気予報の取得（天気を使うときだけ）</td></tr>
 <tr><td><a href="https://photon.komoot.io/">Photon</a>（komoot）</td><td>端末の検索で場所が見つからないとき、入力した場所の名前と言語</td><td>場所の検索（「探す」を押したときだけ）</td></tr>
 <tr><td>端末の地名検索（多くの端末では Google）</td><td>入力した場所の名前と言語</td><td>場所の検索（「探す」を押したときだけ）</td></tr>
 <tr><td>利用者が指定した DLNA サーバー</td><td>フォルダの中を見る要求と、動画・音声を読む要求</td><td>フォルダの中の表示、最新の動画・音声の再生</td></tr>
@@ -77,7 +77,7 @@
 <hr>
 <div lang="en">
 <h1>Good Morning News Timer Privacy Policy</h1>
-<p>Effective: November 25, 2026<br>Updated: December 1, 2026 (added the home and sources screens to where ads appear)</p>
+<p>Effective: November 25, 2026<br>Updated: December 1, 2026 (added the home and sources screens to where ads appear, and noted that hourly weather for places in Japan uses MET Norway)</p>
 <p>This policy explains how DNGG-studio ("we") handles your information in the Android app "Good Morning News Timer" ("the app"). The app starts playing news pages, video or audio you choose at the time you set. <strong>We run no servers, and we never collect your information.</strong> For ads (from version 1.1.0), see section 4.</p>
 
 <h2>1. Information stored on your device</h2>
@@ -110,8 +110,8 @@
 <tr><th>Recipient</th><th>Data</th><th>Purpose</th></tr>
 <tr><td>Sites of the sources you choose (NTV News NNN, TBS NEWS DIG, YouTube, URLs you add, etc.)</td><td>Requests to open pages and video. Cookies, analytics and ads in the pages are handled by each site and its partners</td><td>Playing news and other content, under each site's privacy policy (for YouTube, the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>)</td></tr>
 <tr><td>The NAS you specify</td><td>Sign-in with the user name and password, and requests to read files</td><td>Listing shared folders and their contents, and playing the newest file</td></tr>
-<tr><td><a href="https://www.jma.go.jp/">Japan Meteorological Agency</a></td><td>For places in Japan, a request for that region's forecast file (the coordinates are not sent)</td><td>Weather forecasts (only when you use the weather). The app does not use your device's location</td></tr>
-<tr><td><a href="https://api.met.no/doc/TermsOfService">MET Norway</a> (Norwegian Meteorological Institute)</td><td>For places outside Japan, the coordinates of the place you chose, rounded to two decimals, and the app's name</td><td>Weather forecasts (only when you use the weather)</td></tr>
+<tr><td><a href="https://www.jma.go.jp/">Japan Meteorological Agency</a></td><td>For places in Japan, a request for that region's forecast file (the coordinates are not sent; "Today (hourly)" uses MET Norway)</td><td>Weather forecasts (only when you use the weather). The app does not use your device's location</td></tr>
+<tr><td><a href="https://api.met.no/doc/TermsOfService">MET Norway</a> (Norwegian Meteorological Institute)</td><td>For places outside Japan, and for places in Japan when you choose "Today (hourly)" (from version 1.3.0), the coordinates of the place you chose, rounded to two decimals, and the app's name</td><td>Weather forecasts (only when you use the weather)</td></tr>
 <tr><td><a href="https://photon.komoot.io/">Photon</a> (komoot)</td><td>If the device's place search finds nothing, the place name you typed and the language</td><td>Place search (only when you press Search)</td></tr>
 <tr><td>The device's place search (Google on most devices)</td><td>The place name you typed and the language</td><td>Place search (only when you press Search)</td></tr>
 <tr><td>The DLNA server you specify</td><td>Requests to list folders and to read audio and video</td><td>Listing folders and playing the newest audio or video</td></tr>
