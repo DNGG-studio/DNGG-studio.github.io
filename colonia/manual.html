@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - コロニア</title>
+<meta name="description" content="コロニアの遊び方。画面の画像つきで、標識アリの動かし方、餌と成長、巣の掘り方、季節、アカヤマアリとの戦い、庭のマップを説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+figure{margin:12px 0}
+figure img{display:block;width:100%;max-width:540px;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+</style>
+</head>
+<body>
+<p><a href="./">コロニアの紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>コロニアの遊び方</h1>
+<p>コロニアは、庭の片隅でクロオオアリのコロニーを育てるゲームです。あなたは背中に青い印を付けられた 1 匹の働きアリ「標識アリ」になって、仲間を率い、巣を広げ、となりのアカヤマアリと庭を取り合います。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月2日）。画面はこれから変わることがあります。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに：タイトル</a></li>
+<li><a href="#screen">地上の画面の見方</a></li>
+<li><a href="#marker">標識アリを動かす・仲間を集める</a></li>
+<li><a href="#food">餌と成長</a></li>
+<li><a href="#nest">巣を掘る</a></li>
+<li><a href="#season">季節と天気・災害</a></li>
+<li><a href="#battle">アカヤマアリとの戦い</a></li>
+<li><a href="#map">庭のマップ</a></li>
+</ol>
+
+<h2 id="start">1. はじめに：タイトル</h2>
+<figure><img src="images/manual/title.jpg" width="540" height="270" alt="タイトル画面"><figcaption>タイトル画面。後ろでは本物のようにアリが動いています。</figcaption></figure>
+<ol>
+<li><span class="n">1</span> 「はじめる」（2 回目からは「つづきから」）で始めます。はじめてのときは、最初の区画で「はじめての巣」の案内が出ます。</li>
+<li><span class="n">2</span> 「詳しい遊び方（Web ページ）」でこのページを開きます。「DNGG-studio のほかのアプリ」「プライバシーポリシー」もここにあります。</li>
+</ol>
+
+<h2 id="screen">2. 地上の画面の見方</h2>
+<figure><img src="images/manual/play.jpg" width="540" height="270" alt="地上の画面"><figcaption>地上の画面。左に自分の巣、右にアカヤマアリの巣があります。青緑の光は、仲間が残した匂いの道です。</figcaption></figure>
+<ol>
+<li><span class="n">1</span> 自分のコロニー：アリの数（働きアリ・育児・兵隊・羽アリ）、卵・幼虫・蛹、糖とタンパク質、女王の体力。</li>
+<li><span class="n">2</span> 区画の名前・年と季節・時刻・天気と気温・速さ。左の「メニュー」から、庭のマップに戻れます。</li>
+<li><span class="n">3</span> アカヤマアリ：数と女王の体力、襲撃中かどうか。</li>
+<li><span class="n">4</span> 標識アリ（あなた）：体力と、率いている仲間の数。</li>
+<li><span class="n">5</span> ボタン：集合・解散・巣・方針・匂い（道の表示）・雨・速さ（1× / 2× / 4×）。</li>
+</ol>
+
+<h2 id="marker">3. 標識アリを動かす・仲間を集める</h2>
+<ul>
+<li>地面をタップすると、標識アリがそこへ歩きます。</li>
+<li>「集合」で、標識アリのまわり 5 cm の仲間を、最大 50 匹まで後ろに従えます。率いる数が多いほど、仲間の攻撃が強くなります。</li>
+<li>「解散」で、仲間を仕事（採餌・見張り）に戻します。</li>
+<li>標識アリは弱いので、敵の真ん中に一人で行くと倒されます。倒れても 30 秒後に巣で復活します。</li>
+</ul>
+
+<h2 id="food">4. 餌と成長</h2>
+<p>働きアリは自分で餌を探し、見つけると巣へ帰りながら匂いを残します。その匂いを仲間がたどって行列ができます。</p>
+<table>
+<tr><th>餌</th><th>栄養</th><th>とくちょう</th></tr>
+<tr><td>アブラムシの甘露</td><td>糖</td><td>草の茎のアブラムシ。甘露はまた出る</td></tr>
+<tr><td>シロツメクサの蜜</td><td>糖</td><td>少しずつたまる。3 日でしおれる</td></tr>
+<tr><td>クッキーのかけら</td><td>糖</td><td>人の食べこぼし。デッキや家の区画に多い</td></tr>
+<tr><td>ハエの死がい</td><td>タンパク質</td><td>大きく、長く運べる</td></tr>
+<tr><td>スミレの種</td><td>タンパク質</td><td>種に付いたエライオソームだけが栄養</td></tr>
+<tr><td>死んだアリ</td><td>タンパク質</td><td>戦いのあとに残る</td></tr>
+</table>
+<ul>
+<li><b>タンパク質</b>で女王が卵を産み、卵 → 幼虫 → 蛹 → 成虫と育ちます。</li>
+<li><b>糖</b>は成虫が毎日食べます。なくなるとアリが死んでいきます。</li>
+<li>「方針」で、女王が産むアリ（働きアリ・兵隊アリ・羽アリ）の割合と、働きアリの仕事（育児・掘削）の割合を 5% ずつ変えられます。</li>
+</ul>
+
+<h2 id="nest">5. 巣を掘る</h2>
+<figure><img src="images/manual/nest.jpg" width="540" height="270" alt="巣の断面"><figcaption>「巣」で巣の断面を見られます。</figcaption></figure>
+<ol>
+<li><span class="n">1</span> 部屋の名前と温度。「浅い」と出ている部屋は、雨で水が入ります。</li>
+<li><span class="n">2</span> 掘る深さ（浅い・中くらい・深い）を選び、「育児室を掘る」か「食料庫を掘る」を押します。掘るのは方針の「掘削」の働きアリです。</li>
+<li><span class="n">3</span> 「地上に戻る」で地上の画面に戻ります。</li>
+</ol>
+<div class="tip">育児室は 25℃くらいがいちばん早く育ちます。夏は深いほうが涼しく、冬は深いほうが暖かくなります。最初の育児室は浅いので、まず中くらいの深さに育児室を掘るのがおすすめです。</div>
+<div class="warn">食料庫がないと、糖とタンパク質は 300 mg ずつしか貯められません。冬は地上に出られないので、秋までに食料庫を掘って糖を貯めましょう。</div>
+
+<h2 id="season">6. 季節と天気・災害</h2>
+<ul>
+<li>1 年は春・夏・秋・冬の 4 つ、それぞれ 15 日です（1 日は 1 倍速で約 2 分）。</li>
+<li>気温が 10℃ より低いと、アリは地上に出ず巣にこもります。冬は女王も卵を産みません。</li>
+<li>雨や庭の散水で、匂いの道が流れます。標識アリで仲間を餌場へ連れて行き、道を引き直しましょう。</li>
+<li>初夏の雨上がりに羽アリが 4 匹以上いると、結婚飛行が起きます。うまくいけば、となりの区画に新しい巣ができます。</li>
+<li>災害：芝生には芝刈り機（前日にエンジンの音で知らせます）、デッキや通り道には人の足（影が近づいてから踏まれます）、家には殺虫スプレー。地上にいるアリだけが被害を受けます。</li>
+</ul>
+
+<h2 id="battle">7. アカヤマアリとの戦い</h2>
+<ul>
+<li>アカヤマアリは、3 日目ごろから兵隊を集めて自分の巣を襲い、育児室の蛹を奪っていきます。兵隊アリを増やして巣を守りましょう。</li>
+<li>採餌中の働きアリ同士は、出会っても戦わずに避け合います。戦うのは兵隊アリや、標識アリが率いる仲間です。</li>
+<li>2 匹以上で 1 匹を囲むと強くなります。仲間を集めてアカヤマアリの巣に攻め込み、女王を倒すと区画を占領できます。</li>
+<li>自分の女王が倒れると負けです。</li>
+</ul>
+
+<h2 id="map">8. 庭のマップ</h2>
+<figure><img src="images/manual/map.jpg" width="540" height="270" alt="庭のマップ"><figcaption>庭は 8 × 6 = 48 区画。上の列が家です。</figcaption></figure>
+<ol>
+<li><span class="n">1</span> 黄色の枠の区画は、自分の区画のとなりなので攻められます。区画をタップして選びます。</li>
+<li><span class="n">2</span> 選んだ区画の地形と、アカヤマアリの強さ。「この区画で戦う」で戦いが始まります。</li>
+</ol>
+<ul>
+<li>地形によって、出る餌と災害が変わります（花壇は蜜とアブラムシ、デッキはクッキーと人の足、芝生は虫と芝刈り機）。</li>
+<li>勝つたびに、アカヤマアリも強くなります。家の区画を取ると、エンディングです。</li>
+<li>進み具合は端末に自動で保存されます。戦いの途中でアプリを閉じると、その区画はやり直しになります。</li>
+</ul>
+
+<section class="dngg-apps" data-mode="others" data-current="colonia" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
