@@ -3,6 +3,7 @@
  * トップページ（index.html）と、各アプリの紹介ページ・使い方のページの「ほかのアプリ」の欄は、ここから作る。
  * shots：トップページの札に並べる画面の画像 [名前, 日本語の説明, 英語の説明]（4 枚まで）。画像は <フォルダ>/images/thumbs/<ja か en>/<名前>.jpg（幅 240px の JPEG）。
  * enShots：英語の画像（thumbs/en/）があれば true。
+ * play：Google Play で配信を始めたら、パッケージ名を書く（トップページの札が「配信中」とストアへのリンクになる）。
  * アプリを足すときは、下の APPS に 1 件足すだけでよい（テンプレート template-android の docs/public-pages-guide.md「アプリの一覧」）。
  *
  * 使い方（ページの側）：
@@ -97,7 +98,7 @@
       }
     },
     {
-      id: 'kumiki', category: 'game', icon: true, manual: true,
+      id: 'kumiki', category: 'game', icon: true, manual: true, play: 'jp.dngg.kumiki.puzzle',
       shots: [['1', 'タイトル画面', 'Title screen'], ['2', 'プレイ画面', 'Gameplay'], ['karakuri', 'からくり屋敷のステージ', 'Karakuri house stage'], ['4', '銀河のステージ', 'Galaxy stage']], enShots: true,
       name: { ja: 'Block KUMIKI', en: 'Block KUMIKI' },
       desc: {
@@ -188,11 +189,11 @@
   var TEXT = {
     ja: {
       others: 'DNGG-studio のほかのアプリ', all: 'すべてのアプリを見る', about: '紹介', manual: '使い方',
-      privacy: 'プライバシーポリシー', status: 'Google Play で配信準備中'
+      privacy: 'プライバシーポリシー', status: 'Google Play で配信準備中', onPlay: 'Google Play で配信中'
     },
     en: {
       others: 'More apps from DNGG-studio', all: 'See all apps', about: 'About', manual: 'User guide (Japanese)',
-      privacy: 'Privacy Policy', status: 'Coming soon to Google Play'
+      privacy: 'Privacy Policy', status: 'Coming soon to Google Play', onPlay: 'Get it on Google Play'
     }
   };
 
@@ -211,6 +212,8 @@
     '.dngg-app-links{display:block;font-size:.85em;margin-top:6px}' +
     '.dngg-app-links a{margin-right:.8em}' +
     '.dngg-app-status{display:block;font-size:.8em;color:#888;margin-top:4px}' +
+    'a.dngg-app-play{display:inline-block;font-size:.85em;font-weight:bold;color:#fff;background:#01875f;padding:3px 12px;border-radius:999px;text-decoration:none;margin-top:6px}' +
+    'a.dngg-app-play:hover{background:#016e4d}' +
     '.dngg-apps-more{margin-top:1em}' +
     '.dngg-apps[data-mode=all] .dngg-apps-list{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}' +
     '.dngg-app-full{display:block;padding:12px;border:1px solid #e3e3e3;border-radius:12px;background:#fff}' +
@@ -265,7 +268,15 @@
         links.appendChild(a);
       });
       body.appendChild(links);
-      body.appendChild(el('span', 'dngg-app-status', t.status));
+      if (app.play) {
+        var store = el('a', 'dngg-app-status dngg-app-play', t.onPlay);
+        store.href = 'https://play.google.com/store/apps/details?id=' + app.play + '&hl=' + lang;
+        store.target = '_blank';
+        store.rel = 'noopener';
+        body.appendChild(store);
+      } else {
+        body.appendChild(el('span', 'dngg-app-status', t.status));
+      }
     }
     box.appendChild(body);
     var li = el('li');
