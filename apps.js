@@ -46,7 +46,7 @@
     {
       id: 'photoframe-clock', category: 'tool', icon: true, manual: true,
       shots: [['1', '写真の上に時計と 1 週間の天気', 'Clock and weekly weather over your photos'], ['2', '写真・動画の場所と再生の設定', 'Photo locations and playback settings'], ['3', '時計と天気の配置を自由に変える', 'Move and resize the clock and weather'], ['4', '決めた時刻に自動で始めるスケジュール', 'Schedule to start automatically']], enShots: true,
-      name: { ja: 'フォトフレーム時計', en: 'Photo Frame Clock' },
+      name: { ja: 'SOLMADO フォトフレーム', en: 'SOLMADO Photo Frame' },
       desc: {
         ja: 'NAS やクラウドの写真・動画を流すフォトフレーム。時計と 1 週間の天気も表示。',
         en: 'A photo frame for NAS and cloud photos and videos, with a clock and weekly weather.'
