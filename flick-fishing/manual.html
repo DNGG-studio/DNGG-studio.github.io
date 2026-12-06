@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - フリックつり</title>
+<meta name="description" content="フリックつりの遊び方。画面の画像つきで、投げ方・合わせ・魚との対決・フリックの打ち方・大会・道具屋・図鑑・記録・設定を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:228px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+@media (max-width:520px){figure{width:100%;max-width:300px}}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">フリックつりの紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>フリックつりの遊び方</h1>
+<p>フリックつりは、スマホのフリック入力で言葉を打ってリールを巻き、魚を釣るゲームです。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月6日）。画面はこれから変わることがあります。画像の記録は見本です。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに：タイトルと釣り場えらび</a></li>
+<li><a href="#cast">投げる・アタリを待つ・合わせる</a></li>
+<li><a href="#fight">魚との対決</a></li>
+<li><a href="#keys">フリックの打ち方</a></li>
+<li><a href="#catch">釣れたとき・結果</a></li>
+<li><a href="#contest">大会とメダル</a></li>
+<li><a href="#shop">道具屋</a></li>
+<li><a href="#book">図鑑と記録</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに：タイトルと釣り場えらび</h2>
+<div class="figs">
+<figure><img src="images/manual/title.jpg" width="540" height="1024" loading="lazy" alt="タイトル画面"><figcaption><span class="n">1</span>釣りに行く <span class="n">2</span>図鑑 <span class="n">3</span>道具屋 <span class="n">4</span>記録 <span class="n">5</span>遊び方 <span class="n">6</span>設定。右上は持っているお金です</figcaption></figure>
+<figure><img src="images/manual/spots.jpg" width="540" height="1024" loading="lazy" alt="釣り場をえらぶ画面"><figcaption>「釣りに行く」で開きます。釣り場ごとに<span class="n">1</span>のんびり釣り <span class="n">2</span>大会：数で勝負 <span class="n">3</span>大会：重さで勝負 を選びます</figcaption></figure>
+</div>
+<ul>
+<li>釣り場は、せせらぎの小川・しずかな沼・山の湖・夕焼けの港・夜の沖の 5 つです。はじめは小川だけ行けます</li>
+<li>大会で金メダルをとると、次の釣り場が開きます（鍵のマークが外れます）</li>
+<li>大会のボタンには、とったメダルと金メダルの線（何匹・何 kg）が出ます</li>
+</ul>
+
+<h2 id="cast">2. 投げる・アタリを待つ・合わせる</h2>
+<div class="figs">
+<figure><img src="images/manual/cast.jpg" width="540" height="1024" loading="lazy" alt="投げる前の画面"><figcaption><span class="n">1</span>水面を押すと仕掛けを投げます。<span class="n">2</span>の帯に、いまやることが出ます</figcaption></figure>
+<figure><img src="images/manual/wait.jpg" width="540" height="1024" loading="lazy" alt="アタリを待つところ"><figcaption>「アタリを待つ…」。<span class="n">1</span>の浮きが「つんつん」と動くのは、まだ様子見です。ここで打つと逃げられます（「まだ…がまん」）</figcaption></figure>
+<figure><img src="images/manual/bite.jpg" width="540" height="1024" loading="lazy" alt="食った！の画面"><figcaption>浮きが沈むと<span class="n">1</span>「食った！この字を打て」と 1 文字が出ます。すぐにその字を打つと合わせ成功です。<span class="n">2</span>のように打つキーが光ります</figcaption></figure>
+</div>
+<ul>
+<li>えさを強くすると（<a href="#shop">道具屋</a>）、早く食いつき、めずらしい魚が来やすくなります</li>
+</ul>
+
+<h2 id="fight">3. 魚との対決</h2>
+<p>合わせが決まると対決です。下に出る言葉をフリックで打つと、1 文字ごとにリールが巻けて、魚が近づきます。</p>
+<div class="figs">
+<figure><img src="images/manual/fight.jpg" width="540" height="1024" loading="lazy" alt="対決の画面"><figcaption><span class="n">1</span>残り時間と釣った数（大会のとき） <span class="n">2</span>魚の体力 <span class="n">3</span>自分の腕の体力 <span class="n">4</span>魚のようす <span class="n">5</span>打つ言葉（打った字は色が変わります） <span class="n">6</span>フリックのキーボード</figcaption></figure>
+</div>
+<h3>魚のようすを見て打つ</h3>
+<p>魚は「休む → 来るぞ！ → 暴れる」をくり返します。<span class="n">4</span>の帯の色で分かります。</p>
+<div class="figs">
+<figure><img src="images/manual/state-rest.jpg" width="540" height="1024" loading="lazy" alt="今だ！巻け！"><figcaption>緑<span class="n">1</span>「今だ！巻け！」：魚が休んでいます。急いで打って一気に巻きましょう。<span class="n">2</span>必殺のキー（下の「必殺巻き」）</figcaption></figure>
+<figure><img src="images/manual/state-warn.jpg" width="540" height="1024" loading="lazy" alt="来るぞ！"><figcaption>オレンジ<span class="n">1</span>「来るぞ！」：魚がもうすぐ暴れます。打つのをやめる準備を</figcaption></figure>
+<figure><img src="images/manual/state-fight.jpg" width="540" height="1024" loading="lazy" alt="暴れてる！手を止めて"><figcaption>赤<span class="n">1</span>「暴れてる！手を止めて」：この間に巻くと糸が張って切れてしまいます。手を止めて、魚に体力を使わせましょう</figcaption></figure>
+</div>
+<ul>
+<li><strong>魚の体力</strong>（赤のゲージ）：暴れると減り、休むと少し戻ります。0 になると魚がへばって、一気に巻けます</li>
+<li><strong>腕の体力</strong>（緑のゲージ）：暴れている魚を巻くと大きく減ります。0 になると、少しの間巻けません</li>
+<li><strong>糸の張り</strong>：言葉の帯の上の細いゲージです。限界まで張ると糸が切れて逃げられます</li>
+<li>魚が逃げて、糸が出切ったとき（距離が糸の長さを超えたとき）も逃げられます。打たなすぎにも気をつけましょう</li>
+<li>ミスなしで言葉を打ち切ると<strong>コンボ</strong>。コンボが続くほど、たくさん巻けます（最大 1.5 倍）</li>
+<li>言葉を打つたびに、右下の<strong>必殺</strong>のキー（稲妻）のゲージがたまります。満タンでオレンジになったら押すと、4 秒間 2 倍で巻け、暴れている魚にも強くなります</li>
+<li>★の多い魚ほど、打つ言葉が長く、力も強くなります。★5 は釣り場の「ぬし」です</li>
+</ul>
+
+<h2 id="keys">4. フリックの打ち方</h2>
+<p>アプリの中のキーボードで打ちます（スマホのキーボードは使いません）。ふだんのスマホのフリック入力と同じです。</p>
+<div class="figs">
+<figure><img src="images/manual/flick.jpg" width="540" height="1024" loading="lazy" alt="遊び方の画面のフリックの絵"><figcaption>アプリの中の「遊び方」。<span class="n">1</span>キーを押して上下左右にすべらせると、その向きの字が打てます（例：「か」を右へで「け」） <span class="n">2</span>「詳しい遊び方（Web ページ）」でこのページが開きます</figcaption></figure>
+<figure><img src="images/manual/how.jpg" width="540" height="1024" loading="lazy" alt="遊び方の手順"><figcaption>アプリの中の「遊び方」には、10 の手順がまとめてあります</figcaption></figure>
+</div>
+<table>
+<tr><th>打ちたい字</th><th>やり方</th></tr>
+<tr><td>あ段（あ・か・さ…）</td><td>キーをそのまま押す</td></tr>
+<tr><td>い・う・え・お段</td><td>キーを押したまま、左（い）・上（う）・右（え）・下（お）へすべらせる</td></tr>
+<tr><td>濁点・半濁点（が・ぱ）</td><td>元の字（か・は）を打ってから、左下の「゛゜小」を押す。は → ば → ぱ と変わります</td></tr>
+<tr><td>小さい字（っ・ゃ）</td><td>元の字（つ・や）を打ってから「゛゜小」を押す。つ → っ → づ</td></tr>
+<tr><td>を・ん・ー</td><td>「わ」のキーを左（を）・上（ん）・右（ー）へ</td></tr>
+</table>
+<ul>
+<li>設定の「キーのガイド」が ON なら、次に打つキーと向きが光ります</li>
+<li>日本語以外の言語では、言葉の下にローマ字の読み方が出ます（設定の「ローマ字を出す」）</li>
+</ul>
+
+<h2 id="catch">5. 釣れたとき・結果</h2>
+<div class="figs">
+<figure><img src="images/manual/catch.jpg" width="540" height="1024" loading="lazy" alt="釣れた！のカード"><figcaption><span class="n">1</span>釣れた魚のカード。名前・★・重さと、もらえるお金が出ます。「はじめて！」「最大記録！」の印も出ます。画面を押すと次へ</figcaption></figure>
+<figure><img src="images/manual/pause.jpg" width="540" height="1024" loading="lazy" alt="一時停止"><figcaption>右上の ⏸ で一時停止。<span class="n">1</span>つづける <span class="n">2</span>やめる</figcaption></figure>
+</div>
+<ul>
+<li>釣った魚はお金になります。はじめて釣った魚は 2 倍です</li>
+<li>のんびり釣りには時間がありません。好きなだけ釣って図鑑を埋められます</li>
+</ul>
+
+<h2 id="contest">6. 大会とメダル</h2>
+<p>大会は 3 分です。「数で勝負」は釣った匹数、「重さで勝負」は釣った魚の重さの合計で競います。</p>
+<div class="figs">
+<figure><img src="images/manual/result.jpg" width="540" height="1024" loading="lazy" alt="大会の結果"><figcaption>時間になると結果が出ます。<span class="n">1</span>メダルと得点（金までの残り・ベスト更新・いちばんの大物・かせいだお金と賞金） <span class="n">2</span>友達に送る <span class="n">3</span>もう一回 <span class="n">4</span>もどる</figcaption></figure>
+</div>
+<ul>
+<li>金・銀・銅のメダルの線は釣り場ごとに決まっています（釣り場えらびのボタンに金の線が出ます）</li>
+<li>メダルをとると賞金がもらえます。先の釣り場ほど賞金が多くなります</li>
+<li>金メダルをとると、次の釣り場が開きます</li>
+</ul>
+
+<h2 id="shop">7. 道具屋</h2>
+<div class="figs">
+<figure><img src="images/manual/shop.jpg" width="540" height="1024" loading="lazy" alt="道具屋"><figcaption><span class="n">1</span>道具の今の段と、強くなるところ <span class="n">2</span>「買う」で 1 段強くなります（右上のお金が減ります）</figcaption></figure>
+</div>
+<table>
+<tr><th>道具</th><th>強くなると</th></tr>
+<tr><td>竿</td><td>暴れる魚を巻いても、糸が張りにくくなる</td></tr>
+<tr><td>リール</td><td>1 文字で巻ける長さがのびる</td></tr>
+<tr><td>糸</td><td>糸が長く、切れにくくなる</td></tr>
+<tr><td>えさ</td><td>早く食いつき、めずらしい魚が来やすくなる</td></tr>
+</table>
+<p>どの道具も 5 段まで強くできます。先の釣り場や★の多い魚には、道具を強くしてから挑みましょう。</p>
+
+<h2 id="book">8. 図鑑と記録</h2>
+<div class="figs">
+<figure><img src="images/manual/book.jpg" width="540" height="1024" loading="lazy" alt="図鑑"><figcaption>タイトルの「図鑑」。<span class="n">1</span>釣った種類の数（全 30 種） <span class="n">2</span>釣り場ごとの魚。釣った数といちばん重い記録が出ます。まだ釣っていない魚は影と「？？？」です</figcaption></figure>
+<figure><img src="images/manual/records.jpg" width="540" height="1024" loading="lazy" alt="記録"><figcaption>タイトルの「記録」。<span class="n">1</span>釣り場と大会ごとのベスト記録（メダル・得点・いちばんの大物・日付）と、そのときの画面の画像。下の「友達に送る」で送れます</figcaption></figure>
+</div>
+<ul>
+<li>記録に残るのは大会だけです（のんびり釣りは図鑑にだけ残ります）</li>
+<li>「友達に送る」を押すと、LINE やメッセージなど、送るアプリを選べます</li>
+</ul>
+
+<h2 id="settings">9. 設定</h2>
+<div class="figs">
+<figure><img src="images/manual/settings.jpg" width="540" height="1024" loading="lazy" alt="設定の言語"><figcaption><span class="n">1</span>言語。12 の言語から選べます。「自動（端末の言語）」にすると、スマホの言語に合わせます</figcaption></figure>
+<figure><img src="images/manual/settings2.jpg" width="540" height="1024" loading="lazy" alt="設定の切り替えとボタン"><figcaption>下へ動かすと、<span class="n">1</span>音楽・効果音・振動・キーのガイド・ローマ字を出す の ON／OFF <span class="n">2</span>詳しい遊び方（このページ） <span class="n">3</span>プライバシーポリシー <span class="n">4</span>DNGG-studio のほかのアプリ</figcaption></figure>
+</div>
+<ul>
+<li>「詳しい遊び方」「プライバシーポリシー」「ほかのアプリ」は、ブラウザで開きます</li>
+</ul>
+
+<h2 id="faq">10. よくある質問</h2>
+<h3>インターネットにつながなくても遊べますか？</h3>
+<p>遊べます。フリックつりは通信をしません。広告もアプリ内課金もありません。</p>
+<h3>すぐ糸が切れてしまいます</h3>
+<p>帯が赤（暴れてる！）のときは打つのをやめましょう。緑（今だ！巻け！）になってから一気に打つのがコツです。竿を強くすると、糸が張りにくくなります。</p>
+<h3>魚が逃げて糸が出切ってしまいます</h3>
+<p>休んでいる間にしっかり打って巻きましょう。リール・糸を強くすると楽になります。</p>
+<h3>記録はどこに保存されますか？</h3>
+<p>この端末の中だけです。運営者のサーバーには送りません。アプリを消すと、お金・道具・図鑑・記録も消えます。ほかの端末へ移すことはできません。</p>
+<h3>音が出ません</h3>
+<p>スマホの音量（メディアの音量）と、設定の「音楽」「効果音」が ON になっているかを確かめてください。</p>
+<h3>データの扱いを詳しく知りたい</h3>
+<p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p class="note">音楽と効果音は、すべてアプリの中で計算して作っています。</p>
+<p><a href="./">紹介ページへ戻る</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="flick-fishing" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
