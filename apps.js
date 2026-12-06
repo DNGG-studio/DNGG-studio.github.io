@@ -89,6 +89,15 @@
       }
     },
     {
+      id: 'phone-watchman', category: 'tool', icon: true, manual: true,
+      shots: [['1', '危険度の点数の高い順の一覧', 'Apps ranked by risk score'], ['2', '入手元と見つかったこと', 'Source and findings'], ['3', '広告の犯人さがし', 'Find the ad source'], ['4', 'VirusTotal で調べる', 'Check on VirusTotal']], enShots: true,
+      name: { ja: 'スマホ見張り番', en: 'Phone Watchman' },
+      desc: {
+        ja: '勝手に入ったアプリ・広告を出すアプリ・危ない許可を持つアプリを見つけて、点数順に。',
+        en: 'Find apps installed without your knowledge, ad sources and risky permissions, ranked.'
+      }
+    },
+    {
       id: 'silhouette-slide', category: 'game', icon: true, manual: true,
       shots: [['1', 'タイトル', 'Title'], ['2', '板を滑らせて影をそろえる', 'Slide boards to match the shadow'], ['3', '影がそろった', 'Shadow complete'], ['4', '面を選ぶ', 'Levels']], enShots: true,
       name: { ja: '影絵スライド', en: 'Shadow Slide' },

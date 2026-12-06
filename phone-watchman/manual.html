@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - スマホ見張り番（Phone Watchman）</title>
+<meta name="description" content="スマホ見張り番（Phone Watchman）の使い方。一覧と点数の見方、絞り込み、詳しい画面、広告の犯人さがし、VirusTotal で調べる、新しく入ったアプリの通知、設定。">
+<link rel="icon" href="images/icon.png">
+<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.2em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.5em}img{max-width:100%;height:auto}.toc{background:#eef4f1;border-radius:8px;padding:12px 16px 12px 36px}.note{font-size:.9em;color:#555}.tip{background:#eef4f1;border-left:4px solid #2e5e4e;padding:8px 12px;margin:12px 0}.warn{background:#fff8e1;border-left:4px solid #f2c14e;padding:8px 12px;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:.95em}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eef4f1}ol li,ul li{margin:.2em 0}.figs{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.figs figure{margin:0;width:250px;max-width:100%}.figs img{display:block;border:1px solid #ddd;border-radius:8px}.figs figcaption{font-size:.85em;color:#555;margin-top:4px}.n{display:inline-block;min-width:1.4em;height:1.4em;line-height:1.4em;border-radius:50%;background:#e53935;color:#fff;text-align:center;font-size:.85em;font-weight:bold;margin-right:2px}</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">スマホ見張り番 の紹介ページへ戻る</a></p>
+<h1>スマホ見張り番 の使い方</h1>
+<p>スマホ見張り番（Phone Watchman）は、スマホに入っているアプリの入手元と、オンになっている許可を調べ、確かめたほうがよいアプリを点数の高い順に並べるアプリです。</p>
+<div class="warn"><strong>ウイルス対策ソフトではありません。</strong>点数は目安で、高くても不正なアプリとは限りません。Google Play プロテクトとあわせてお使いください。</div>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月6日）。画面はこれから変わることがあります。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに</a></li>
+<li><a href="#list">一覧と点数の見方</a></li>
+<li><a href="#filter">絞り込み</a></li>
+<li><a href="#detail">詳しい画面（入手元・見つかったこと）</a></li>
+<li><a href="#uninstall">アンインストール・アプリの設定を開く</a></li>
+<li><a href="#ads">広告の犯人さがし</a></li>
+<li><a href="#usage">使用状況へのアクセスをオンにする</a></li>
+<li><a href="#vt">VirusTotal で調べる</a></li>
+<li><a href="#watch">新しく入ったアプリを知らせる</a></li>
+<li><a href="#settings">設定・このアプリについて</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに</h2>
+<ol>
+<li>アプリを開くと、すぐに端末に入っているアプリを調べ、一覧を出します。アカウントの登録やログインは要りません</li>
+<li>画面に戻るたびに調べ直します。右上の「調べ直す」（くるっと回る矢印）でも調べ直せます</li>
+<li>「広告の犯人さがし」と「新しく入ったアプリを知らせる」を使うときだけ、許可を求めます（<a href="#usage">7.</a>・<a href="#watch">9.</a>）</li>
+</ol>
+<div class="tip">調べた内容は端末の外に送りません。通信するのは「VirusTotal で調べる」を押したときだけで、送るのはファイルのハッシュ値だけです。</div>
+
+<h2 id="list">2. 一覧と点数の見方</h2>
+<div class="figs">
+<figure><img src="images/manual/list.jpg" width="540" height="1140" loading="lazy" alt="一覧の画面"><figcaption><span class="n">1</span>まとめ <span class="n">2</span>絞り込み <span class="n">3</span>広告の犯人さがし</figcaption></figure>
+</div>
+<ol>
+<li><span class="n">1</span> 上の欄に「危険」「注意」のアプリの数と、全部のアプリの数が出ます</li>
+<li>その下に、点数の高い順にアプリが並びます。名前の下に入手元・入った日、目立つ見つかったこと（例：アイコンが隠れている）が出ます</li>
+<li>右の札は段階です。<strong>危険</strong>（赤）・<strong>注意</strong>（だいだい）・<strong>問題なし</strong></li>
+<li>アプリを押すと、詳しい画面が開きます（<a href="#detail">4.</a>）</li>
+</ol>
+<table>
+<tr><th>入手元</th><th>意味</th></tr>
+<tr><td>Play ストア</td><td>Google Play から入れた</td></tr>
+<tr><td>ストア（名前）・ストア・メーカー</td><td>Galaxy Store などのストアや、端末のメーカーが入れた</td></tr>
+<tr><td>ストア以外（APK ファイル）</td><td>ブラウザやファイルの画面から APK を開いて入れた。ストアの審査を通っていない</td></tr>
+<tr><td>アプリ（名前）が入れた・ほかのアプリが入れた</td><td>ストアではないふつうのアプリが入れた。勝手に入った可能性がある</td></tr>
+<tr><td>入手元が不明</td><td>記録がない（パソコンから書き込んだものなど）</td></tr>
+<tr><td>最初から入っている</td><td>端末に最初から入っているアプリ</td></tr>
+</table>
+
+<h2 id="filter">3. 絞り込み</h2>
+<div class="figs">
+<figure><img src="images/manual/filter.jpg" width="540" height="1140" loading="lazy" alt="絞り込みのボタン"><figcaption><span class="n">1</span>絞り込みのボタン <span class="n">2</span>最初から入っているアプリも出す</figcaption></figure>
+</div>
+<ol>
+<li><span class="n">1</span> 一覧の上のボタンで、出すアプリを絞り込みます。横になぞると、ほかのボタンも出ます
+<ul>
+<li>すべて／危険・注意／ストア以外／アイコンなし（ホーム画面にアイコンがない）／最近入った（ここ 7 日）</li>
+</ul></li>
+<li><span class="n">2</span> ふだんは、端末に最初から入っているアプリを出しません。出したいときはオンにします</li>
+</ol>
+
+<h2 id="detail">4. 詳しい画面（入手元・見つかったこと）</h2>
+<div class="figs">
+<figure><img src="images/manual/detail.jpg" width="540" height="1140" loading="lazy" alt="詳しい画面"><figcaption><span class="n">1</span>入手元 <span class="n">2</span>見つかったこと</figcaption></figure>
+</div>
+<ol>
+<li>上に、アプリの名前・点数・段階が出ます</li>
+<li><span class="n">1</span> 入手元・入った日・更新した日・バージョン・パッケージ名が出ます</li>
+<li><span class="n">2</span> 「見つかったこと」に、気になる点と、それぞれの点数・説明が出ます。点数はこの合計です</li>
+</ol>
+<p>見つかることの例：入手元が分からない・ストア以外から入った・ほかのアプリが入れた・アイコンが隠れている・端末管理アプリ・ユーザー補助がオン・ほかのアプリの上に表示できる・通知を読める・アプリをインストールできる・SMS を読む・送る・通話の履歴を読む・最近入った・危ない組み合わせ。</p>
+<div class="tip">点数が高くても、不正なアプリとは限りません。自分で入れたか、その許可が必要なアプリかを確かめてください。</div>
+
+<h2 id="uninstall">5. アンインストール・アプリの設定を開く</h2>
+<div class="figs">
+<figure><img src="images/manual/detail-actions.jpg" width="540" height="1140" loading="lazy" alt="詳しい画面の下のボタン"><figcaption><span class="n">1</span>VirusTotal で調べる <span class="n">2</span>アンインストール <span class="n">3</span>アプリの設定を開く</figcaption></figure>
+</div>
+<ol>
+<li>詳しい画面を下までなぞります</li>
+<li><span class="n">2</span>「アンインストール」を押すと、Android のアンインストールの確認が出ます。「OK」を押すと消えます（このアプリが勝手に消すことはありません）</li>
+<li><span class="n">3</span>「アプリの設定を開く」を押すと、Android のアプリ情報の画面が開きます。許可を取り消したり、通知を止めたりできます</li>
+<li>Play ストアから入れたアプリは「Play ストアで見る」も出ます</li>
+</ol>
+<div class="tip">「端末管理アプリ」になっているアプリは、そのままではアンインストールできません。Android の設定の「端末管理アプリ」（セキュリティの中など）でオフにしてから消してください。</div>
+
+<h2 id="ads">6. 広告の犯人さがし</h2>
+<p>急に広告が出るようになったとき、どのアプリが広告の画面を出したかを調べます。</p>
+<div class="figs">
+<figure><img src="images/manual/ads.jpg" width="540" height="1140" loading="lazy" alt="広告の犯人さがしの画面"><figcaption><span class="n">1</span>クイック設定にボタンを置く <span class="n">2</span>直近 10 分に出た画面 <span class="n">3</span>通知の多いアプリ</figcaption></figure>
+</div>
+<ol>
+<li>一覧の「急に広告が出た？」を押します</li>
+<li><span class="n">1</span>「クイック設定にボタンを置く」を押して「追加」を選ぶと、画面の上から下になぞって出すクイック設定に「広告どこから？」のボタンが置かれます。広告が出たらすぐにこのボタンを押すと、この画面が開きます</li>
+<li><span class="n">2</span>「直近 10 分に出た画面」に、前面に出たアプリが新しい順に並びます。広告の画面を出したアプリには「広告の画面」、ホーム画面の上に出たものには「ホーム画面の上に出た」の印がつきます</li>
+<li>「広告の画面を出した回数（24 時間）」に、広告の画面を出した回数の多いアプリが並びます</li>
+<li>「ほかのアプリの上に表示できるアプリ」に、急に出てくる広告によく使われる許可を持つアプリが並びます</li>
+<li><span class="n">3</span>「通知の多いアプリ（7 日間）」に、通知を多く出したアプリが並びます（通知へのアクセスをオンにしたとき。数えるのは数だけで、中身は読みません）</li>
+<li>並んだアプリを押すと、詳しい画面が開きます。心当たりがなければアンインストールします（<a href="#uninstall">5.</a>）</li>
+</ol>
+
+<h2 id="usage">7. 使用状況へのアクセスをオンにする</h2>
+<p>広告の犯人さがしには、Android の「使用状況へのアクセス」が要ります。はじめて開いたときに、ボタンが出ます。</p>
+<div class="figs">
+<figure><img src="images/manual/usage-need.jpg" width="540" height="1140" loading="lazy" alt="使用状況へのアクセスをオンにするボタン"><figcaption><span class="n">1</span>使用状況へのアクセスをオンにする</figcaption></figure>
+<figure><img src="images/manual/usage-list.jpg" width="540" height="1140" loading="lazy" alt="使用状況へのアクセスのアプリの一覧"><figcaption><span class="n">1</span>スマホ見張り番を選ぶ</figcaption></figure>
+<figure><img src="images/manual/usage-toggle.jpg" width="540" height="1140" loading="lazy" alt="使用状況へのアクセスを許可"><figcaption><span class="n">1</span>オンにする</figcaption></figure>
+</div>
+<ol>
+<li><span class="n">1</span>「使用状況へのアクセスをオンにする」を押します</li>
+<li>Android の設定の「使用状況へのアクセス」が開くので、「スマホ見張り番」を押します</li>
+<li>「使用状況へのアクセスを許可」をオンにして、戻るボタンでこのアプリに戻ります</li>
+<li>通知の多いアプリを見るときは、同じように「通知へのアクセスをオンにする」を押し、「スマホ見張り番」をオンにします</li>
+</ol>
+<div class="tip">ストア以外（APK のファイル）からこのアプリを入れたときは、Android の「制限付き設定」でオンにできないことがあります。そのときは画面の「アプリ情報を開く」を押し、右上の「︙」から「制限付き設定を許可」を選んでから、もう一度オンにしてください。Google Play から入れたときは出ません。</div>
+
+<h2 id="vt">8. VirusTotal で調べる</h2>
+<p>アプリのファイルの指紋（SHA-256 のハッシュ値）を VirusTotal に送り、70 ほどのウイルス対策ソフトの判定を見られます。アプリそのものや個人の情報は送りません。</p>
+<ol>
+<li>詳しい画面の「VirusTotal で調べる」を押します（<a href="#uninstall">5.</a> の画像の <span class="n">1</span>）</li>
+<li><strong>API キーを入れていないとき：</strong>ブラウザで VirusTotal の結果のページが開きます</li>
+<li><strong>API キーを入れているとき：</strong>アプリの中に「○ 個のうち ○ 個のソフトが危険、○ 個が怪しいと判定」と出ます。「ブラウザで詳しく見る」で VirusTotal のページも開けます</li>
+<li>「VirusTotal にこのファイルの記録はありません」と出たときは、まだ誰も調べていないファイルです。危ないという意味ではありません</li>
+</ol>
+<h3>API キーを入れる</h3>
+<div class="figs">
+<figure><img src="images/manual/settings.jpg" width="540" height="1140" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span>新しく入ったアプリを知らせる <span class="n">2</span>API キー <span class="n">3</span>キーを取る</figcaption></figure>
+</div>
+<ol>
+<li>一覧の右上の歯車（設定）を押します</li>
+<li><span class="n">3</span>「キーを取る（virustotal.com）」を押し、VirusTotal に無料で登録して、自分の API キーを写します</li>
+<li><span class="n">2</span>「API キー」の欄に貼り付けて「保存」を押します。キーは端末の中だけに保存します</li>
+</ol>
+<p class="note">無料のキーは、1 分に 4 回までなどの回数の上限があります。「回数の上限です」と出たら、1 分ほど待ってからもう一度押してください。</p>
+
+<h2 id="watch">9. 新しく入ったアプリを知らせる</h2>
+<ol>
+<li>設定の <span class="n">1</span>「新しく入ったアプリを知らせる」をオンにします（Android 13 以降は通知の許可を聞かれるので「許可」を押します）</li>
+<li>オンにした時点で入っているアプリは確かめ済みになり、そのあと 1 時間ごとに確かめます</li>
+<li>新しく入ったアプリがあると「新しく入ったアプリ：（名前）」の通知が届き、入手元と危険度が出ます。通知を押すと、そのアプリの詳しい画面が開きます</li>
+</ol>
+
+<h2 id="settings">10. 設定・このアプリについて</h2>
+<div class="figs">
+<figure><img src="images/manual/about.jpg" width="540" height="1140" loading="lazy" alt="このアプリについて"><figcaption><span class="n">1</span>このアプリについて <span class="n">2</span>詳しい使い方 <span class="n">3</span>プライバシーポリシー <span class="n">4</span>ほかのアプリ</figcaption></figure>
+</div>
+<ul>
+<li><strong>言語：</strong>自動（端末の言語）と、12 の言語から選べます</li>
+<li><span class="n">1</span><strong>このアプリについて：</strong>できること・できないことの説明です</li>
+<li><span class="n">2</span><strong>詳しい使い方（Web ページ）：</strong>このページを開きます</li>
+<li><span class="n">3</span><strong>プライバシーポリシー：</strong>データの扱いのページを開きます</li>
+<li><span class="n">4</span><strong>DNGG-studio のほかのアプリ：</strong>DNGG-studio のアプリの一覧を開きます</li>
+</ul>
+
+<h2 id="faq">11. よくある質問</h2>
+<h3>ウイルスを見つけて消してくれますか？</h3>
+<p>いいえ。このアプリはウイルス対策ソフトではありません。入手元と許可から、確かめたほうがよいアプリを並べるだけです。消すかどうかは、ご自身で判断してください。</p>
+<h3>自分で入れたアプリが「注意」になります</h3>
+<p>ストア以外から入れたアプリや、ユーザー補助・通知の読み取りなど強い許可を使うアプリは、自分で入れたものでも点数が付きます。心当たりがあれば問題ありません。</p>
+<h3>データはどこに送られますか？</h3>
+<p>どこにも送りません。アプリの一覧や許可の情報は、端末の中で点数を付けて表示するためだけに使います。「VirusTotal で調べる」を押したときだけ、そのファイルのハッシュ値を VirusTotal に送ります。</p>
+<h3>設定や記録を消したい</h3>
+<p>アプリを削除すると、設定・API キー・通知の数はすべて消えます。使用状況・通知へのアクセスは、Android の設定でいつでもオフにできます。</p>
+<h3>データの扱いを詳しく知りたい</h3>
+<p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p class="note">VirusTotal は Google の関連会社のサービスです。本アプリは VirusTotal・Google の公式アプリではありません。</p>
+<p><a href="./">紹介ページへ戻る</a></p>
+<section class="dngg-apps" data-mode="others" data-current="phone-watchman" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
