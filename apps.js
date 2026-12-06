@@ -134,6 +134,15 @@
       }
     },
     {
+      id: 'flick-fishing', category: 'game', icon: true, manual: true,
+      shots: [['1', 'フリックで打って巻く', 'Flick-type to reel in'], ['2', '魚が休んだら一気に', 'Reel when the fish rests'], ['3', '30 種類の魚', '30 kinds of fish'], ['4', '5 つの釣り場で大会', 'Contests at 5 spots']], enShots: true,
+      name: { ja: 'フリックつり', en: 'Flick Fishing' },
+      desc: {
+        ja: 'フリック入力で言葉を打ってリールを巻く釣りゲーム。魚が休んだ瞬間に一気に打とう。',
+        en: 'Flick-type words to reel in fish. Wait while it fights, then type fast.'
+      }
+    },
+    {
       id: 'tetogravity', category: 'game', icon: true, manual: true,
       shots: [['1', 'とことんテトグラ', 'Endless mode'], ['2', 'お城防衛', 'Castle defense'], ['3', '木を育てよう', 'Grow a tree'], ['4', '3 つのモード', '3 modes']], enShots: true,
       name: { ja: 'TETOGRAVITY（テトグラビティ）', en: 'TETOGRAVITY' },
