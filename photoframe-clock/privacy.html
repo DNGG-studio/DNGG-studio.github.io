@@ -10,7 +10,7 @@
 <!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
 <p><a href="./">SOLMADO</a></p>
 <h1>SOLMADO プライバシーポリシー</h1>
-<p>制定日：2026年11月30日<br>改定日：2026年11月30日（写真の情報の「撮影した場所」で、写真の位置を端末の地名検索に送ることを書き足した）</p>
+<p>制定日：2026年11月30日<br>改定日：2026年12月6日（「撮影した場所」で施設の名前を出すため、写真の位置を OpenStreetMap に送ることを書き足した）</p>
 <p>DNGG-studio（以下「運営者」）は、Android アプリ「SOLMADO」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。本アプリは、利用者が選んだ場所の写真・動画を流し、時計と天気予報を重ねて表示するアプリです。<strong>運営者はサーバーを持たず、利用者の情報や写真・動画を運営者のもとに集めることはありません。</strong>広告による情報の扱いは 4. のとおりです。</p>
 
 <h2>1. 端末の中に保存する情報</h2>
@@ -20,7 +20,7 @@
 <li>再生・時計・天気・スケジュール・言語の設定と、時計と天気の位置と大きさ</li>
 <li>利用者が選んだ天気の場所（日本の地域、または都市の名前と緯度・経度）と、最後に取得した天気予報</li>
 <li>並べ替えと「写真の情報」のために読んだ写真・動画の撮影日時</li>
-<li>「撮影した場所を出す」をオンにしたとき、調べた場所の名前（約 1 km に丸めた位置ごと。最大 2000 件）</li>
+<li>「撮影した場所を出す」をオンにしたとき、調べた場所の名前（約 1 km に丸めた位置ごと。最大 2000 件）と、施設の名前（約 10 m に丸めた位置ごと。最大 2000 件）</li>
 <li>NAS・WebDAV の写真を表示するための一時ファイル（最大 30 ファイル。古いものから自動で消します）</li>
 </ul>
 <p>写真・動画そのものを、本アプリが端末の外へ送ったり、利用者が選んだ場所以外に保存したりすることはありません。</p>
@@ -49,6 +49,7 @@
 <tr><td><a href="https://api.met.no/doc/TermsOfService">MET Norway</a>（ノルウェー気象研究所）</td><td>世界の都市を選んだとき、その都市の緯度・経度（小数 2 桁に丸めたもの）と、本アプリの名前</td><td>天気予報の取得（天気を出すときだけ）</td></tr>
 <tr><td>端末の地名検索（多くの端末では Google）</td><td>入力した都市の名前と言語</td><td>都市の検索（「探す」を押したときだけ）</td></tr>
 <tr><td>端末の地名検索（多くの端末では Google）</td><td>写真・動画に記録された撮影した位置（小数 2 桁、約 1 km に丸めたもの）と言語</td><td>撮影した場所の名前を出すため（設定の「撮影した場所を出す」がオンのときだけ。最初はオフ。一度調べた場所は送りません）</td></tr>
+<tr><td><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>（Nominatim）</td><td>写真・動画に記録された撮影した位置（小数 4 桁、約 10 m に丸めたもの）と言語、本アプリの名前</td><td>撮影した場所の施設の名前（「金閣寺」など）を出すため（設定の「撮影した場所を出す」がオンのときだけ。最初はオフ。一度調べた場所は送りません）</td></tr>
 </table>
 <p>WebDAV の URL が http:// で始まるとき、パスワードを含む通信は暗号化されません。https:// の URL をおすすめします。</p>
 
@@ -76,7 +77,7 @@
 <!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
 <div lang="en">
 <h1>SOLMADO Privacy Policy</h1>
-<p>Effective: November 30, 2026<br>Updated: November 30, 2026 (added that, for "Show place taken" in Photo info, a photo's location is sent to the device's place search)</p>
+<p>Effective: November 30, 2026<br>Updated: December 6, 2026 (added that, to show facility names for "Place taken", a photo's location is sent to OpenStreetMap)</p>
 <p>This policy explains how DNGG-studio ("we") handles your information in the Android app "SOLMADO" ("the app"). The app plays photos and videos from locations you choose, with a clock and weather forecast on top. <strong>We run no servers, and we never collect your information, photos or videos.</strong> For ads, see section 4.</p>
 
 <h2>1. Information stored on your device</h2>
@@ -86,7 +87,7 @@
 <li>Playback, clock, weather, schedule and language settings, and the position and size of the clock and weather</li>
 <li>The weather place you chose (a region in Japan, or a city name with its coordinates) and the last forecast received</li>
 <li>Dates taken that were read to sort photos and videos and to show Photo info</li>
-<li>When "Show place taken" is on, the place names looked up (for each location rounded to about 1 km; up to 2,000 entries)</li>
+<li>When "Show place taken" is on, the place names looked up (for each location rounded to about 1 km; up to 2,000 entries), and facility names (for each location rounded to about 10 m; up to 2,000 entries)</li>
 <li>Temporary files for showing photos from a NAS or WebDAV (up to 30 files; older ones are deleted automatically)</li>
 </ul>
 <p>The app never sends your photos or videos off your device or saves them anywhere other than the locations you chose.</p>
@@ -115,6 +116,7 @@
 <tr><td><a href="https://api.met.no/doc/TermsOfService">MET Norway</a> (Norwegian Meteorological Institute)</td><td>When you choose a city worldwide, its coordinates rounded to two decimals, and the app's name</td><td>Weather forecasts (only when the weather is shown)</td></tr>
 <tr><td>The device's place search (Google on most devices)</td><td>The city name you typed and the language</td><td>City search (only when you press Search)</td></tr>
 <tr><td>The device's place search (Google on most devices)</td><td>The location recorded in a photo or video, rounded to two decimals (about 1 km), and the language</td><td>To show the place name (only when "Show place taken" is on in settings; off by default. A place already looked up is not sent again)</td></tr>
+<tr><td><a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a> (Nominatim)</td><td>The location recorded in a photo or video, rounded to four decimals (about 10 m), the language, and the app's name</td><td>To show the name of the facility where it was taken (such as a temple or a theme park) (only when "Show place taken" is on in settings; off by default. A place already looked up is not sent again)</td></tr>
 </table>
 <p>If a WebDAV URL starts with http://, the connection, including the password, is not encrypted. An https:// URL is recommended.</p>
 
