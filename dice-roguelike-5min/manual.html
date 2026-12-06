@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - ダイス・ローグ5</title>
+<meta name="description" content="ダイス・ローグ5の遊び方。画面の画像つきで、サイコロの振り方と残し方、役と攻撃・防御、特別な面、道の選び方、面の書き換え、中断と続きから、記録と友達への共有を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:228px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+@media (max-width:520px){figure{width:100%;max-width:300px}}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
+<p><a href="./">ダイス・ローグ5の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>ダイス・ローグ5の遊び方</h1>
+<p>ダイス・ローグ5は、5 つのサイコロを振って役を作り、敵を倒しながら 8 戦を進むゲームです。1 回の冒険は 5 分ほど。アカウントの登録はいりません。インターネットにつながっていなくても遊べます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月6日）。画面はこれから変わることがあります。画像の記録は見本です。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに：タイトル画面</a></li>
+<li><a href="#map">次の敵を選ぶ（道の画面）</a></li>
+<li><a href="#battle">戦い：振る・残す・攻撃する</a></li>
+<li><a href="#hands">役と特別な面</a></li>
+<li><a href="#enemy">敵の行動</a></li>
+<li><a href="#reward">勝ったら：サイコロの面を書き換える</a></li>
+<li><a href="#boss">8 戦目の賽の魔王と結果</a></li>
+<li><a href="#continue">中断と続きから</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに：タイトル画面</h2>
+<div class="figs">
+<figure><img src="images/manual/title.jpg" width="540" height="1140" loading="lazy" alt="タイトル画面"><figcaption><span class="n">1</span>冒険をはじめる <span class="n">2</span>いちばん速い踏破の時間と、踏破・挑戦の回数</figcaption></figure>
+<figure><img src="images/manual/links.jpg" width="540" height="1140" loading="lazy" alt="タイトル画面の下のほう"><figcaption>下へずらすと、短い遊び方と次のリンクがあります。<span class="n">1</span>詳しい遊び方（このページ） <span class="n">2</span>DNGG-studio のほかのアプリ <span class="n">3</span>プライバシーポリシー・お問い合わせ</figcaption></figure>
+</div>
+<p>「冒険をはじめる」を押すと、道の画面に進みます。</p>
+
+<h2 id="map">2. 次の敵を選ぶ（道の画面）</h2>
+<p>道は下から上へ進みます。分かれ目ごとに、次に戦う敵を 2 体から選びます。8 戦目（いちばん上）は「賽の魔王」です。</p>
+<ol>
+<li>道の上の光っている敵（<span class="n">1</span>）を押して選びます。敵の右上の小さい印は、勝ったときにもらえる面の種類（炎・盾・癒し・数字）です</li>
+<li>下の欄で、敵の名前・ライフと<span class="n">2</span>の報酬を確かめます</li>
+<li><span class="n">3</span>「○○ のほうへ進む」を押すと戦いが始まります</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/map.jpg" width="540" height="1140" loading="lazy" alt="道の画面"><figcaption><span class="n">1</span>選べる敵 <span class="n">2</span>勝ったときの報酬 <span class="n">3</span>進む <span class="n">4</span>何戦目か・ここまでの時間・自分のライフ</figcaption></figure>
+</div>
+<div class="tip">強い敵ほど、勝ったときの面の書き換えでサイコロが育ちます。ライフが少ないときは、ライフの少ない敵や「癒し」の印の敵を選ぶのも手です。</div>
+
+<h2 id="battle">3. 戦い：振る・残す・攻撃する</h2>
+<p>1 ターンにサイコロを 3 回まで振れます（最初の 1 回は自動で振ります）。</p>
+<ol>
+<li>出た目を見て、残したいサイコロを押します（<span class="n">4</span>）。押したサイコロは金色の枠と「残す」が付き、振り直しても変わりません。もう一度押すと外れます</li>
+<li><span class="n">5</span>「振り直す」で、残していないサイコロだけを振り直します（1 ターンに 2 回まで）</li>
+<li>役（<span class="n">3</span>）ができたら、<span class="n">6</span>「攻撃」を押します。振り直しを残していても、いつでも攻撃できます</li>
+<li>攻撃のあと、敵が行動します。自分のライフ（<span class="n">7</span>）が 0 になると冒険は終わりです</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/battle.jpg" width="540" height="1140" loading="lazy" alt="戦いの画面"><figcaption><span class="n">1</span>敵のライフ <span class="n">2</span>敵の次の行動 <span class="n">3</span>いまの役と攻撃・防御 <span class="n">4</span>残したサイコロ <span class="n">5</span>振り直す <span class="n">6</span>攻撃 <span class="n">7</span>自分のライフ</figcaption></figure>
+</div>
+<p>画面の上の「中断」を押すとタイトルに戻ります。冒険はそのまま残ります（<a href="#continue">8. 中断と続きから</a>）。</p>
+
+<h2 id="hands">4. 役と特別な面</h2>
+<p>役は、数字の面だけで作ります。強い順に、当てはまる役が 1 つ選ばれます。</p>
+<div class="tbl"><table>
+<tr><th>役</th><th>そろえ方</th><th>攻撃</th><th>防御</th></tr>
+<tr><td>五つ組</td><td>同じ目が 5 つ</td><td>22 ＋ 目の合計</td><td>—</td></tr>
+<tr><td>四つ組</td><td>同じ目が 4 つ</td><td>12 ＋ 目の合計</td><td>—</td></tr>
+<tr><td>大ストレート</td><td>5 つの連続した目</td><td>8</td><td>14</td></tr>
+<tr><td>フルハウス</td><td>同じ目 3 つ ＋ 同じ目 2 つ</td><td>9 ＋ 目の合計の半分</td><td>6</td></tr>
+<tr><td>小ストレート</td><td>4 つの連続した目</td><td>4</td><td>10</td></tr>
+<tr><td>三つ組</td><td>同じ目が 3 つ</td><td>5 ＋ 目の合計の半分</td><td>—</td></tr>
+<tr><td>ツーペア</td><td>同じ目 2 つ が 2 組</td><td>4 ＋ 目の合計の半分</td><td>4</td></tr>
+<tr><td>ペア</td><td>同じ目が 2 つ</td><td>2 ＋ 目の合計の半分</td><td>—</td></tr>
+<tr><td>役なし</td><td>—</td><td>目の合計の 1/4</td><td>—</td></tr>
+</table></div>
+<p class="note">「目の合計」は役に使った目の合計です（端数は切り捨て）。防御は、その次の敵の攻撃を防ぐ量です。</p>
+<p>勝つと手に入る特別な面は、役には使えませんが、出ると効果が上乗せされます。</p>
+<ul>
+<li>炎の面：攻撃 +4</li>
+<li>盾の面：防御 +5</li>
+<li>癒しの面：ライフ +3</li>
+</ul>
+<div class="figs">
+<figure><img src="images/manual/boss.jpg" width="540" height="1140" loading="lazy" alt="四つ組と炎の面"><figcaption>6 が 4 つで<span class="n">1</span>「四つ組」。<span class="n">2</span>の炎の面は役に入りませんが、攻撃に +4 が足されます。<span class="n">3</span>の攻撃に合計が出ます</figcaption></figure>
+</div>
+
+<h2 id="enemy">5. 敵の行動</h2>
+<p>敵の頭の上に、次の行動が出ます。行動は敵ごとに決まった順に繰り返します。</p>
+<ul>
+<li>⚔ 次の攻撃：その数だけダメージを受けます。役の防御や盾の面で減らせます</li>
+<li>次：守り：次のターン、敵があなたの攻撃をその数だけ防ぎます</li>
+<li>次：力を溜める：その次の攻撃が 2 倍になります。守りの役を用意しましょう</li>
+</ul>
+
+<h2 id="reward">6. 勝ったら：サイコロの面を書き換える</h2>
+<p>敵を倒すとライフが 6 戻り、サイコロ 1 つの面 1 つを、3 つの候補のどれかに書き換えられます。</p>
+<ol>
+<li><span class="n">1</span>で書き換えるサイコロを選びます</li>
+<li><span class="n">2</span>で、そのサイコロのどの面を変えるかを選びます</li>
+<li><span class="n">3</span>の 3 つの候補から新しい面を選びます（右に「いまの面 → 新しい面」が出ます）</li>
+<li><span class="n">4</span>「○○に書き換える」で決めます。変えたくないときは<span class="n">5</span>「書き換えない」</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/reward.jpg" width="540" height="1140" loading="lazy" alt="面の書き換えの画面"><figcaption><span class="n">1</span>サイコロ <span class="n">2</span>変える面 <span class="n">3</span>新しい面の候補 <span class="n">4</span>書き換える <span class="n">5</span>書き換えない</figcaption></figure>
+</div>
+<div class="tip">小さい目（1・2）を炎・盾・大きい目に変えると、サイコロが強くなります。同じ目を増やすと、四つ組・五つ組が出やすくなります。</div>
+
+<h2 id="boss">7. 8 戦目の賽の魔王と結果</h2>
+<p>8 戦目の賽の魔王（ライフ 70）を倒すと「踏破！」です。ライフが 0 になると「力尽きた…」で終わります。</p>
+<div class="figs">
+<figure><img src="images/manual/result.jpg" width="540" height="1140" loading="lazy" alt="結果の画面"><figcaption><span class="n">1</span>時間・倒した敵・ターン・最大の一撃 <span class="n">2</span>友達に送る <span class="n">3</span>タイトルへ <span class="n">4</span>もう一度（新しい冒険）</figcaption></figure>
+</div>
+<ul>
+<li>時間は、道・戦い・面の書き換えの画面を開いていた時間だけを数えます。タイトルに戻っている間や、アプリを閉じている間は数えません</li>
+<li>いちばん速い踏破を更新すると「最速記録！」と出て、タイトルに記録されます</li>
+<li>「友達に送る」を押すと、結果の文を LINE やメッセージなど、送るアプリを選んで送れます</li>
+</ul>
+
+<h2 id="continue">8. 中断と続きから</h2>
+<p>冒険は操作のたびに自動で保存されます。途中でアプリを閉じても大丈夫です。</p>
+<div class="figs">
+<figure><img src="images/manual/continue.jpg" width="540" height="1140" loading="lazy" alt="続きからがあるタイトル画面"><figcaption><span class="n">1</span>続きから（何戦目か・ライフが下に出ます） <span class="n">2</span>冒険をはじめる（いまの冒険を捨てて新しく始めるときは、確認が出ます）</figcaption></figure>
+</div>
+
+<h2 id="faq">9. よくある質問</h2>
+<h3>インターネットにつながなくても遊べますか？</h3>
+<p>遊べます。広告も課金もありません。</p>
+<h3>記録はどこに保存されますか？</h3>
+<p>この端末の中だけです。運営者のサーバーには送りません。アプリを消すと、記録も消えます。</p>
+<h3>記録を全部消したい</h3>
+<p>スマホの「設定」→「アプリ」→「ダイス・ローグ5」→「ストレージ」で、データを消してください（機種によって名前がちがうことがあります）。中断している冒険も消え、元に戻せません。</p>
+<h3>言語を変えたい</h3>
+<p>いまは日本語と英語です。スマホの言語に合わせて切り替わります。</p>
+<h3>データの扱いを詳しく知りたい</h3>
+<p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p><a href="./">紹介ページへ戻る</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="dice-roguelike-5min" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+
+<hr>
+<!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
+<div lang="en">
+<p><a href="./#en">Back to Dice Rogue 5</a> · <a href="../">Apps by DNGG-studio</a></p>
+<h1>How to play Dice Rogue 5</h1>
+<p>Roll five dice, build combos and fight your way through 8 battles. A run takes about 5 minutes. No account needed, and it plays offline.</p>
+<p class="note">Matches version 0.1.0 (December 6, 2026). Records in the images are samples.</p>
+
+<h2>1. Choose your path</h2>
+<p>The path goes from bottom to top. At each fork, tap one of the two glowing foes. The small mark on a foe is the face you get for winning (fire, shield, heal or a number). Then tap "Go to …". Battle 8 is the Dice Overlord.</p>
+<div class="figs">
+<figure><img src="images/en/2.png" width="1080" height="1920" loading="lazy" alt="Map screen"><figcaption>Choose your next foe and check the reward</figcaption></figure>
+</div>
+
+<h2>2. Roll, keep and attack</h2>
+<ol>
+<li>The first roll is automatic. Tap the dice you want to keep (they get a gold frame and "Keep")</li>
+<li>Tap "Reroll" to roll the others again (up to twice per turn)</li>
+<li>Tap "Attack" to strike with the combo shown above the dice. You can attack at any time</li>
+<li>Then the foe acts. The run ends if your life reaches 0</li>
+</ol>
+<div class="figs">
+<figure><img src="images/en/1.png" width="1080" height="1920" loading="lazy" alt="Battle screen"><figcaption>Three 6s kept, two 3s: a Full House (ATK 21, DEF 6)</figcaption></figure>
+</div>
+<p>Combos, strongest first: Five of a Kind, Four of a Kind, Large Straight, Full House, Small Straight, Three of a Kind, Two Pair, Pair. Straights also give strong defense. Special faces don't count for combos but add their effect: fire +4 attack, shield +5 defense, heal +3 life.</p>
+<p>The badge above the foe shows its next move: an attack, a guard (blocks part of your next attack) or charging up (its next attack is doubled).</p>
+
+<h2>3. Grow your dice</h2>
+<p>After each win you get 6 life back. Pick a die, pick one of its faces, and choose one of three new faces, then tap "Rewrite to …" (or "Skip").</p>
+<div class="figs">
+<figure><img src="images/en/3.png" width="1080" height="1920" loading="lazy" alt="Rewrite a face"><figcaption>Turning a 1 into a fire face</figcaption></figure>
+<figure><img src="images/en/4.png" width="1080" height="1920" loading="lazy" alt="Dice Overlord"><figcaption>Four of a Kind plus a fire face against the Dice Overlord</figcaption></figure>
+</div>
+
+<h2>4. Results and continuing</h2>
+<p>Defeat the Dice Overlord to clear the run. Your fastest clear is saved, and "Share with friends" lets you send your result with any messaging app. Your run is saved after every move: tap "Pause" or close the app, and pick up again with "Continue" on the title screen.</p>
+<div class="figs">
+<figure><img src="images/en/5.png" width="1080" height="1920" loading="lazy" alt="Result screen"><figcaption>Result: time, foes beaten, turns and best hit</figcaption></figure>
+</div>
+
+<h2>FAQ</h2>
+<p>Records are stored only on your device and are deleted when you uninstall the app. There are no ads and no purchases. See the <a href="privacy.html#en">privacy policy</a> for details.</p>
+<p>Contact: <a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+</div>
+<section class="dngg-apps" data-mode="others" data-current="dice-roguelike-5min" data-lang="en">
+<p><a href="../">Apps by DNGG-studio</a></p>
+</section>
+<script src="../apps.js" defer></script>
+<!-- lang-switch --><script>(function(){if(location.hash)return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^ja/i.test(l))return;var e=document.getElementById("en");if(!e)return;e.scrollIntoView();history.replaceState(null,"","#en");addEventListener("load",function(){if(location.hash==="#en")e.scrollIntoView();});})();</script><!-- /lang-switch -->
+</body>
+</html>

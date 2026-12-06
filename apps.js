@@ -125,6 +125,15 @@
       }
     },
     {
+      id: 'dice-roguelike-5min', category: 'game', icon: true, manual: true,
+      shots: [['1', '役を作って攻撃', 'Strike with combos'], ['2', '次の敵を選ぶ道', 'Choose your path'], ['3', 'サイコロの面を書き換える', 'Rewrite your dice'], ['4', '8 戦目の賽の魔王', 'The Dice Overlord']], enShots: true,
+      name: { ja: 'ダイス・ローグ5', en: 'Dice Rogue 5' },
+      desc: {
+        ja: 'サイコロを振って役を作り、8 体の敵を倒す。5 分で遊び切るローグライト。',
+        en: 'Roll dice, build combos and beat 8 foes. A roguelite you finish in 5 minutes.'
+      }
+    },
+    {
       id: 'tetogravity', category: 'game', icon: true, manual: true,
       shots: [['1', 'とことんテトグラ', 'Endless mode'], ['2', 'お城防衛', 'Castle defense'], ['3', '木を育てよう', 'Grow a tree'], ['4', '3 つのモード', '3 modes']], enShots: true,
       name: { ja: 'TETOGRAVITY（テトグラビティ）', en: 'TETOGRAVITY' },

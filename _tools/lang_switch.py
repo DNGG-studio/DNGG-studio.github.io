@@ -9,6 +9,7 @@
   id="en" の切り替えを置き、English でそこへ飛ぶ。日本語で先頭へ戻る
 - ブラウザの言語が日本語でない人は、開いたときに自動で英語の部分へ飛ぶ（URL に # があるときは飛ばない）
 - 使い方のページ（manual.html）は英語版がないので、English で紹介ページの英語の部分（./#en）へ移る。自動では飛ばない
+  （使い方のページに英語の部分があるときは、紹介ページと同じに扱う）
 """
 import os
 import re
@@ -56,7 +57,9 @@ def apply(path):
     s = open(path, encoding='utf-8').read()
     orig = s
     s = re.sub(re.escape(BEGIN) + '.*?' + re.escape(END) + r'\n?', '', s, flags=re.S)
-    manual = os.path.basename(path) == 'manual.html'
+    # 使い方のページでも、英語の部分（<hr> の次の lang="en" の要素）があれば、紹介ページと同じに扱う
+    has_en = re.search(r'<hr>\s*\n?<\w+[^>]*\blang="en"', s)
+    manual = os.path.basename(path) == 'manual.html' and not has_en
     s = re.sub(r'(<body[^>]*>\n?)', lambda m: m.group(1) + top_switch(manual) + '\n', s, count=1)
     if not manual:
         m = re.search(r'<hr>\s*\n?(<(\w+)([^>]*)\blang="en"([^>]*)>)', s)
