@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>スマホ見張り番（Phone Watchman）</title>
+<meta name="description" content="勝手に入ったアプリ・広告を出すアプリ・危ない許可を持つアプリを見つけて、点数の高い順に並べる Android アプリ。ウイルス対策ソフトではありません。">
+<link rel="icon" href="images/icon.png">
+<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.1em;margin-top:2em}img{max-width:100%;height:auto}.feature{display:block;border-radius:8px}.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:1em 0}.shots img{display:block;border-radius:8px}.note{font-size:.9em;color:#555}.warn{border-left:4px solid #f2c14e;background:#fff8e1;padding:8px 12px}</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+<img class="feature" src="images/featureGraphic.png" width="1024" height="500" alt="スマホ見張り番">
+<h1>スマホ見張り番（Phone Watchman）</h1>
+<p>スマホに入っているアプリを調べ、確かめたほうがよいアプリを見つける Android アプリです。</p>
+<p>Google Play で配信準備中です。</p>
+
+<p>「知らないアプリが入っている」「急に広告が出るようになった」というときに。端末に入っているアプリの入手元と、オンになっている許可を調べ、勝手に入ったかもしれないアプリ・広告を出しているアプリ・危ない許可を持つアプリを、点数の高い順に並べます。サーバーもアカウントもなく、調べた内容は端末の外に送りません。広告はありません。</p>
+<p class="warn"><strong>ウイルス対策ソフトではありません。</strong>点数は目安で、高くても不正なアプリとは限りません。Google Play プロテクトとあわせてお使いください。</p>
+
+<div class="shots">
+<img src="images/ja/1.png" width="1080" height="1920" loading="lazy" alt="危険度の点数の高い順に並ぶアプリの一覧">
+<img src="images/ja/2.png" width="1080" height="1920" loading="lazy" alt="入手元と見つかったことが分かる詳しい画面">
+<img src="images/ja/3.png" width="1080" height="1920" loading="lazy" alt="広告の犯人さがし">
+<img src="images/ja/4.png" width="1080" height="1920" loading="lazy" alt="VirusTotal で調べる">
+<img src="images/ja/5.png" width="1080" height="1920" loading="lazy" alt="新しく入ったアプリの通知と設定">
+<img src="images/ja/6.png" width="1080" height="1920" loading="lazy" alt="ウイルス対策ソフトではないことの説明と使い方・プライバシーポリシーへのリンク">
+</div>
+
+<h2>できること</h2>
+<ul>
+<li><strong>入手元が分かる：</strong>Play ストア／ストア以外の APK／ほかのアプリが入れた／入手元が不明、を表示します</li>
+<li><strong>隠れたアプリを見つける：</strong>ホーム画面にアイコンを出していないアプリを見つけます</li>
+<li><strong>危ない許可を見つける：</strong>端末管理・ユーザー補助・ほかのアプリの上に表示・通知の読み取り・SMS・アプリのインストールなど</li>
+<li><strong>点数の高い順に：</strong>見つかったことから危険度の点数をつけ、「危険」「注意」「問題なし」に分けて並べます</li>
+<li><strong>広告の犯人さがし：</strong>急に広告が出たとき、どのアプリが広告の画面を出したかを調べます（クイック設定のボタンからすぐ開けます）</li>
+<li><strong>通知の多いアプリ：</strong>アプリごとの通知の数を数えます（中身は読みません）</li>
+<li><strong>新しく入ったアプリの通知：</strong>入手元と危険度つきで知らせます</li>
+<li><strong>VirusTotal で調べる：</strong>アプリのファイルの指紋（ハッシュ値）だけを送り、70 ほどのウイルス対策ソフトの判定を見られます</li>
+<li>アンインストールの画面・アプリの設定画面をすぐに開けます</li>
+<li>12 の言語に対応</li>
+</ul>
+
+<h2>使い方</h2>
+<p><a href="manual.html">使い方のページを読む</a>（はじめにすること・一覧と絞り込み・詳しい画面・広告の犯人さがし・VirusTotal・設定）</p>
+
+<h2>データの扱い</h2>
+<p>アプリの一覧や許可の情報は、端末の中で点数を付けて表示するためだけに使い、運営者や第三者には送りません。通信するのは「VirusTotal で調べる」を押したときだけで、送るのはファイルのハッシュ値だけです。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<p class="note">VirusTotal は Google の関連会社のサービスです。本アプリは VirusTotal・Google の公式アプリではありません。</p>
+
+<h2>プライバシーポリシー</h2>
+<p><a href="privacy.html">プライバシーポリシーを読む</a></p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="phone-watchman" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+
+<hr>
+<!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
+<div lang="en">
+<img class="feature" src="images/en/featureGraphic.png" width="1024" height="500" loading="lazy" alt="Phone Watchman">
+<h1>Phone Watchman (スマホ見張り番)</h1>
+<p>An Android app that checks the apps on your phone and points out the ones worth a closer look.</p>
+<p>Coming soon to Google Play.</p>
+
+<p>For when you find an app you don't remember installing, or ads start popping up out of nowhere. Phone Watchman checks where each installed app came from and which permissions are turned on, and lists apps that may have been installed without your knowledge, apps showing ads, and apps with risky permissions, highest score first. There is no server and no account, and nothing it checks leaves your device. No ads.</p>
+<p class="warn"><strong>This app is not antivirus software.</strong> Scores are only a guide; a high score does not mean an app is malicious. Use it together with Google Play Protect.</p>
+
+<div class="shots">
+<img src="images/en/1.png" width="1080" height="1920" loading="lazy" alt="Apps ranked by risk score">
+<img src="images/en/2.png" width="1080" height="1920" loading="lazy" alt="Detail screen with source and findings">
+<img src="images/en/3.png" width="1080" height="1920" loading="lazy" alt="Find the ad source">
+<img src="images/en/4.png" width="1080" height="1920" loading="lazy" alt="Check on VirusTotal">
+<img src="images/en/5.png" width="1080" height="1920" loading="lazy" alt="New app notifications and settings">
+<img src="images/en/6.png" width="1080" height="1920" loading="lazy" alt="About the app: not antivirus software">
+</div>
+
+<h2>Features</h2>
+<ul>
+<li><strong>Where each app came from:</strong> Play Store / APK outside a store / installed by another app / unknown</li>
+<li><strong>Hidden apps:</strong> finds apps with no icon on the home screen</li>
+<li><strong>Risky permissions:</strong> device admin, accessibility, drawing over other apps, reading notifications, SMS, installing apps and more</li>
+<li><strong>Highest score first:</strong> each app gets a risk score and is marked "Danger", "Caution" or "OK"</li>
+<li><strong>Find the ad source:</strong> when ads pop up suddenly, find out which app showed the ad screen (open it right away from a Quick Settings button)</li>
+<li><strong>Apps with the most notifications:</strong> counts notifications per app (never reads their content)</li>
+<li><strong>New app notifications:</strong> tells you when an app is installed, with its source and risk level</li>
+<li><strong>Check on VirusTotal:</strong> sends only the app file's fingerprint (hash) to see what about 70 antivirus engines say</li>
+<li>Open the uninstall screen or the app's settings right away</li>
+<li>12 languages</li>
+</ul>
+
+<h2>User guide</h2>
+<p><a href="manual.html">Read the user guide</a> (Japanese only for now)</p>
+
+<h2>Your data</h2>
+<p>The app list and permission information are used only on your device to score and show the apps, and are never sent to us or any third party. The only network use is when you tap "Check on VirusTotal", which sends only the file's hash. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+<p class="note">VirusTotal is a service of a Google company. This app is not made by VirusTotal or Google.</p>
+
+<h2>Privacy Policy</h2>
+<p><a href="privacy.html">Read the privacy policy</a></p>
+
+<h2>Contact</h2>
+<p>DNGG-studio: <a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+</div>
+<section class="dngg-apps" data-mode="others" data-current="phone-watchman" data-lang="en">
+<p><a href="../">Apps by DNGG-studio</a></p>
+</section>
+<script src="../apps.js" defer></script>
+<!-- lang-switch --><script>(function(){if(location.hash)return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^ja/i.test(l))return;var e=document.getElementById("en");if(!e)return;e.scrollIntoView();history.replaceState(null,"","#en");addEventListener("load",function(){if(location.hash==="#en")e.scrollIntoView();});})();</script><!-- /lang-switch -->
+</body>
+</html>
