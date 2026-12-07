@@ -10,15 +10,16 @@
 <!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
 <p><a href="../">DNGG-studio</a></p>
 <h1>スマホ見張り番 プライバシーポリシー</h1>
-<p>制定日：2026年12月6日</p>
+<p>制定日：2026年12月6日<br>改定日：2026年12月7日（端末の点検を追加）</p>
 <p>本アプリ「スマホ見張り番」（以下「本アプリ」）は、端末に入っているアプリの入手元とオンになっている許可を調べ、確かめたほうがよいアプリを並べるアプリです。ウイルス対策ソフトではありません。運営者はサーバーを持たず、利用者の氏名・メールアドレスなどの個人情報や、端末で調べた内容を集めることはありません。アカウントの登録もありません。広告も表示しません。</p>
 
 <h2>1. 端末に入っているアプリの一覧（端末の中だけで使います）</h2>
 <p>本アプリの中心の機能として、端末に入っているすべてのアプリの一覧と、それぞれのアプリの情報（名前・パッケージ名・アイコン・バージョン・入った日・入手元・求めている権限・ホーム画面のアイコンの有無など）を読み取ります（Android の QUERY_ALL_PACKAGES の権限）。読み取った内容は、危険度の点数を付けて画面に表示するためだけに、端末の中で使います。運営者や第三者に送ることはありません。</p>
 <p>あわせて、端末管理アプリ・ユーザー補助・通知へのアクセス・ほかのアプリの上に表示などの、特別なアクセスがどのアプリに許可されているかを、端末の設定から読み取ります。これも端末の中だけで使います。</p>
+<p>「端末の点検」では、端末の設定と状態（画面ロックの有無・USB／ワイヤレス デバッグ・開発者向けオプション・セキュリティパッチの日付・利用者が入れた証明書の名前・プロキシ・VPN とプライベート DNS の状態・有効なキーボードと既定のアプリ・root 化の兆し・端末を管理するアプリ・仕事用プロファイルの有無・日時の自動設定）を読み取ります。ネットワークの状態は Android の ACCESS_NETWORK_STATE の権限で読み取ります。どれも気になるところを画面に表示するためだけに端末の中で使い、送信しません。</p>
 
 <h2>2. 使用状況へのアクセス（利用者がオンにしたときだけ）</h2>
-<p>「広告の犯人さがし」では、急に広告が出たときにどのアプリの画面が出たかを調べるため、Android の「使用状況へのアクセス」を使います。利用者が端末の設定でオンにしたときだけ使い、直近（24 時間まで）に前面に出たアプリと画面の名前を読み取って、端末の中で表示します。保存も送信もしません。端末の設定でいつでもオフにできます。</p>
+<p>「広告の犯人さがし」では、急に広告が出たときにどのアプリの画面が出たかを調べるため、Android の「使用状況へのアクセス」を使います。利用者が端末の設定でオンにしたときだけ使い、直近（24 時間まで）に前面に出たアプリと画面の名前を読み取って、端末の中で表示します。「端末の点検」でも同じ許可を使い、アプリごとの通信量（7 日間）・画面に出ていた時間と最後に出た日（30 日間）・使っている容量を読み取って、使っていないのに通信しているアプリとしばらく開いていないアプリを表示します。通信の中身は読みません。どれも保存も送信もしません。端末の設定でいつでもオフにできます。</p>
 
 <h2>3. 通知へのアクセス（利用者がオンにしたときだけ）</h2>
 <p>「通知の多いアプリ」を表示するため、Android の「通知へのアクセス」を使います。利用者が端末の設定でオンにしたときだけ動き、通知を出したアプリごとの <strong>数だけ</strong> を数えます。通知の題名や本文などの中身は読まず、保存もしません。数は日ごとに端末の中にだけ保存し、8 日より古いものは自動で消します。端末の設定でいつでもオフにできます。</p>
@@ -35,7 +36,7 @@
 <p>VirusTotal の API キーは、利用者が virustotal.com で自分で取得して設定画面に入れるものです。キーは端末の中（本アプリ専用の領域）にだけ保存し、VirusTotal への問い合わせのときに VirusTotal にだけ送ります。運営者に送ることはありません。設定画面で消すことができ、アプリを削除しても消えます。</p>
 
 <h2>6. 端末の中に保存する情報</h2>
-<p>設定（言語・新しく入ったアプリの通知のオン・オフと前に確かめた時刻・VirusTotal の API キー）と、通知の数（3. のとおり）を、端末の中にだけ保存します。自動で外部に送ることはなく、アプリを削除すると消えます。</p>
+<p>設定（言語・新しく入ったアプリの通知のオン・オフと前に確かめた時刻・VirusTotal の API キー）と、通知の数（3. のとおり）、端末の点検で「確認した」を押した項目（項目の種類と、パッチの日付・証明書・アプリのパッケージ名などの中身）を、端末の中にだけ保存します。自動で外部に送ることはなく、アプリを削除すると消えます。</p>
 
 <h2>7. 通知</h2>
 <p>設定で「新しく入ったアプリを知らせる」をオンにしたときだけ、1 時間ごとに端末の中で確かめ、新しく入ったアプリがあれば入手元と危険度を通知で知らせます（Android 13 以降は通知の許可を求めます）。この確かめは端末の中だけで行い、通信しません。</p>
@@ -55,15 +56,16 @@
 <!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
 <h1 lang="en">Phone Watchman Privacy Policy</h1>
 <div lang="en">
-<p>Effective: December 6, 2026</p>
+<p>Effective: December 6, 2026<br>Updated: December 7, 2026 (added the device check)</p>
 <p>Phone Watchman ("the app") checks where the apps on your device came from and which permissions are turned on, and lists the apps worth a closer look. It is not antivirus software. The operator has no server and does not collect personal information such as your name or email address, or anything the app finds on your device. There is no account and no ads.</p>
 
 <h2>1. The list of installed apps (used only on your device)</h2>
 <p>As its core function, the app reads the list of all apps installed on your device and information about each one (name, package name, icon, version, install date, installer, requested permissions, whether it has a home screen icon, and so on) using Android's QUERY_ALL_PACKAGES permission. This is used only on your device to score the apps and show them on screen. It is never sent to the operator or any third party.</p>
 <p>The app also reads, from your device settings, which apps have special access such as device admin, accessibility, notification access or drawing over other apps. This is also used only on your device.</p>
+<p>The "Device check" reads your device settings and state (whether a screen lock is set, USB / wireless debugging, developer options, the security patch date, the names of certificates you installed, proxy, VPN and Private DNS status, enabled keyboards and default apps, signs of rooting, device-managing apps, whether a work profile exists, and automatic date & time). Network status is read with Android's ACCESS_NETWORK_STATE permission. All of this is used only on your device to show things worth checking, and nothing is sent.</p>
 
 <h2>2. Usage access (only when you turn it on)</h2>
-<p>The "Find the ad source" screen uses Android's usage access to find out which app's screen appeared when an ad popped up. It is used only after you turn it on in the device settings. The app reads which apps and screen names came to the front recently (up to 24 hours) and shows them on your device. Nothing is stored or sent. You can turn it off at any time in the device settings.</p>
+<p>The "Find the ad source" screen uses Android's usage access to find out which app's screen appeared when an ad popped up. It is used only after you turn it on in the device settings. The app reads which apps and screen names came to the front recently (up to 24 hours) and shows them on your device. The "Device check" uses the same access to read each app's data usage (7 days), how long it was on screen and when it was last on screen (30 days), and its storage size, to show apps that use data while not in use and apps you haven't opened for a while. The content of network traffic is never read. Nothing is stored or sent. You can turn it off at any time in the device settings.</p>
 
 <h2>3. Notification access (only when you turn it on)</h2>
 <p>To show "Apps with the most notifications", the app uses Android's notification access. It works only after you turn it on in the device settings, and it <strong>only counts</strong> how many notifications each app posts. It never reads or stores the title, text or any other content of notifications. The daily counts are stored only on your device, and counts older than 8 days are deleted automatically. You can turn it off at any time in the device settings.</p>
@@ -80,7 +82,7 @@
 <p>The VirusTotal API key is one you get yourself at virustotal.com and enter in Settings. It is stored only on your device (in the app's private storage) and sent only to VirusTotal when the app makes a lookup. It is never sent to the operator. You can clear it in Settings, and it is deleted when you uninstall the app.</p>
 
 <h2>6. Information stored on your device</h2>
-<p>Your settings (language, whether new-app notifications are on and when the app last checked, your VirusTotal API key) and the notification counts (see 3.) are stored only on your device. They are never sent anywhere automatically and are deleted when you uninstall the app.</p>
+<p>Your settings (language, whether new-app notifications are on and when the app last checked, your VirusTotal API key) the notification counts (see 3.), and the items you marked as "Checked" in the Device check (the kind of item and its value, such as the patch date, a certificate or an app's package name) are stored only on your device. They are never sent anywhere automatically and are deleted when you uninstall the app.</p>
 
 <h2>7. Notifications</h2>
 <p>Only if you turn on "Notify me about new apps" in Settings, the app checks on your device every hour and notifies you of newly installed apps with their source and risk level (on Android 13 and later it asks for notification permission). This check runs only on your device and does not use the network.</p>
