@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>使い方 - スマホ見張り番（Phone Watchman）</title>
-<meta name="description" content="スマホ見張り番（Phone Watchman）の使い方。一覧と点数の見方、絞り込み、詳しい画面、広告の犯人さがし、VirusTotal で調べる、新しく入ったアプリの通知、設定。">
+<meta name="description" content="スマホ見張り番（Phone Watchman）の使い方。一覧と点数の見方、絞り込み、詳しい画面、広告の犯人さがし、端末の点検、VirusTotal で調べる、新しく入ったアプリの通知、設定。">
 <link rel="icon" href="images/icon.png">
 <style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.2em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.5em}img{max-width:100%;height:auto}.toc{background:#eef4f1;border-radius:8px;padding:12px 16px 12px 36px}.note{font-size:.9em;color:#555}.tip{background:#eef4f1;border-left:4px solid #2e5e4e;padding:8px 12px;margin:12px 0}.warn{background:#fff8e1;border-left:4px solid #f2c14e;padding:8px 12px;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:.95em}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eef4f1}ol li,ul li{margin:.2em 0}.figs{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.figs figure{margin:0;width:250px;max-width:100%}.figs img{display:block;border:1px solid #ddd;border-radius:8px}.figs figcaption{font-size:.85em;color:#555;margin-top:4px}.n{display:inline-block;min-width:1.4em;height:1.4em;line-height:1.4em;border-radius:50%;background:#e53935;color:#fff;text-align:center;font-size:.85em;font-weight:bold;margin-right:2px}</style>
 </head>
@@ -23,6 +23,7 @@
 <li><a href="#detail">詳しい画面（入手元・見つかったこと）</a></li>
 <li><a href="#uninstall">アンインストール・アプリの設定を開く</a></li>
 <li><a href="#ads">広告の犯人さがし</a></li>
+<li><a href="#device">端末の点検</a></li>
 <li><a href="#usage">使用状況へのアクセスをオンにする</a></li>
 <li><a href="#vt">VirusTotal で調べる</a></li>
 <li><a href="#watch">新しく入ったアプリを知らせる</a></li>
@@ -34,16 +35,19 @@
 <ol>
 <li>アプリを開くと、すぐに端末に入っているアプリを調べ、一覧を出します。アカウントの登録やログインは要りません</li>
 <li>画面に戻るたびに調べ直します。右上の「調べ直す」（くるっと回る矢印）でも調べ直せます</li>
-<li>「広告の犯人さがし」と「新しく入ったアプリを知らせる」を使うときだけ、許可を求めます（<a href="#usage">7.</a>・<a href="#watch">9.</a>）</li>
+<li>「広告の犯人さがし」「端末の点検（アプリの動き）」と「新しく入ったアプリを知らせる」を使うときだけ、許可を求めます（<a href="#usage">8.</a>・<a href="#watch">10.</a>）</li>
 </ol>
 <div class="tip">調べた内容は端末の外に送りません。通信するのは「VirusTotal で調べる」を押したときだけで、送るのはファイルのハッシュ値だけです。</div>
 
 <h2 id="list">2. 一覧と点数の見方</h2>
 <div class="figs">
-<figure><img src="images/manual/list.jpg" width="540" height="1140" loading="lazy" alt="一覧の画面"><figcaption><span class="n">1</span>まとめ <span class="n">2</span>絞り込み <span class="n">3</span>広告の犯人さがし</figcaption></figure>
+<figure><img src="images/manual/list.jpg" width="540" height="1080" loading="lazy" alt="一覧の画面"><figcaption><span class="n">1</span>まとめ <span class="n">2</span>端末の点検 <span class="n">3</span>広告の犯人さがし <span class="n">4</span>絞り込み</figcaption></figure>
 </div>
 <ol>
 <li><span class="n">1</span> 上の欄に「危険」「注意」のアプリの数と、全部のアプリの数が出ます</li>
+<li><span class="n">2</span>「端末の点検」に、スマホの設定などの気になることの数が出ます。危険・注意があると札が付きます（<a href="#device">7.</a>）</li>
+<li><span class="n">3</span>「急に広告が出た？」から、広告の犯人さがしを開きます（<a href="#ads">6.</a>）</li>
+<li><span class="n">4</span> 絞り込みのボタンで、出すアプリを絞り込みます（<a href="#filter">3.</a>）</li>
 <li>その下に、点数の高い順にアプリが並びます。名前の下に入手元・入った日、目立つ見つかったこと（例：アイコンが隠れている）が出ます</li>
 <li>右の札は段階です。<strong>危険</strong>（赤）・<strong>注意</strong>（だいだい）・<strong>問題なし</strong></li>
 <li>アプリを押すと、詳しい画面が開きます（<a href="#detail">4.</a>）</li>
@@ -109,8 +113,46 @@
 <li>並んだアプリを押すと、詳しい画面が開きます。心当たりがなければアンインストールします（<a href="#uninstall">5.</a>）</li>
 </ol>
 
-<h2 id="usage">7. 使用状況へのアクセスをオンにする</h2>
-<p>広告の犯人さがしには、Android の「使用状況へのアクセス」が要ります。はじめて開いたときに、ボタンが出ます。</p>
+<h2 id="device">7. 端末の点検</h2>
+<p>スマホの設定と、アプリの動きを調べて、気になるところを出します（バージョン 0.2.0 から）。自分で設定した覚えのないものがあれば確かめてください。</p>
+<div class="figs">
+<figure><img src="images/manual/device.jpg" width="540" height="1080" loading="lazy" alt="端末の点検の画面"><figcaption><span class="n">1</span>段階と見出し <span class="n">2</span>設定を開く <span class="n">3</span>確認した（今後は出さない）</figcaption></figure>
+<figure><img src="images/manual/device-activity.jpg" width="540" height="1080" loading="lazy" alt="しばらく開いていないアプリ"><figcaption><span class="n">1</span>アプリの動きの項目 <span class="n">2</span>当てはまるアプリ</figcaption></figure>
+<figure><img src="images/manual/device-acked.jpg" width="540" height="1080" loading="lazy" alt="確認済みの項目"><figcaption><span class="n">1</span>確認済み <span class="n">2</span>元に戻す</figcaption></figure>
+</div>
+<ol>
+<li>一覧の「端末の点検」を押します。一覧には、まだ確認していない気になることの数が出ます</li>
+<li><span class="n">1</span> 気になることが <strong>危険</strong>・<strong>注意</strong>・<strong>お知らせ</strong> の順に並びます。見出しの下に、なぜ気をつけるのかが出ます</li>
+<li><span class="n">2</span>「設定を開く」で、直すための Android の設定の画面が開きます（端末によっては近くの画面が開きます）</li>
+<li><span class="n">3</span> 問題がないと分かった項目は「確認した（今後は出さない）」を押します。下の「確認済み」に移り、次からは出ません</li>
+<li>アプリが並ぶ項目では、アプリを押すと詳しい画面が開きます（<a href="#detail">4.</a>）。使わないアプリはそこからアンインストールできます</li>
+</ol>
+<table>
+<tr><th>項目</th><th>意味</th></tr>
+<tr><td>画面ロックがない</td><td>PIN・パターン・パスワードがない。なくしたときに中身を見られる</td></tr>
+<tr><td>ストア以外のアプリが既定になっている</td><td>SMS・電話・ホーム・ブラウザの既定のアプリが、ストアを通っていないアプリ</td></tr>
+<tr><td>ストア以外のキーボード</td><td>打った文字（パスワードなど）を読めるキーボードが、ストアを通っていない</td></tr>
+<tr><td>ワイヤレス デバッグ・USB デバッグがオン</td><td>パソコンからアプリを入れたり操作したりできる</td></tr>
+<tr><td>セキュリティパッチが古い</td><td>Android のセキュリティの更新が 180 日（注意）・365 日（危険）より前</td></tr>
+<tr><td>自分で入れた証明書（CA 証明書）がある</td><td>通信の中身を盗み見るのに使われることがある</td></tr>
+<tr><td>プロキシ・VPN・プライベート DNS</td><td>通信がほかのサーバーを通っている</td></tr>
+<tr><td>root 化されている兆し</td><td>Android の守りの仕組みが効かない改造の兆し</td></tr>
+<tr><td>端末を管理するアプリ・仕事用プロファイル</td><td>会社や学校が管理する設定。自分の端末なら確かめる</td></tr>
+<tr><td>開発者向けオプション・日時の自動設定がオフ</td><td>軽いお知らせ</td></tr>
+<tr><td>使っていないのに通信しているアプリ</td><td>7 日間ほとんど開いていないのに、50 MB 以上通信した</td></tr>
+<tr><td>しばらく開いていないアプリ</td><td>30 日以上開いていない。容量の大きい順</td></tr>
+</table>
+<h3>確認済みの項目</h3>
+<ul>
+<li><span class="n">1</span>「確認済み」を押すと、確認した項目が開きます。<span class="n">2</span>「元に戻す」で、また上に出せます</li>
+<li>中身が変わったときは、確認していてもまた出ます（別の証明書が入った・別のキーボードになった・パッチが更新されたあとにまた古くなった など）。設定をオフにした項目は、次にまたオンになったときに出ます</li>
+<li>アプリが並ぶ項目は、確認したアプリはその後も出ません。新しく当てはまったアプリだけ出ます</li>
+</ul>
+<div class="tip">「使っていないのに通信しているアプリ」と「しばらく開いていないアプリ」を調べるには、「使用状況へのアクセス」が要ります（広告の犯人さがしと同じ許可です。<a href="#usage">8.</a>）。オンにしていないときは、画面の下にオンにするボタンが出ます。そのほかの項目は許可なしで調べます。</div>
+<p>下の「あわせて確かめる」から、Google の Play プロテクトの画面と、カメラ・マイク・位置情報を使ったアプリが分かるプライバシーの設定も開けます。</p>
+
+<h2 id="usage">8. 使用状況へのアクセスをオンにする</h2>
+<p>広告の犯人さがしと、端末の点検のアプリの動き（使っていないのに通信しているアプリ・しばらく開いていないアプリ）には、Android の「使用状況へのアクセス」が要ります。はじめて開いたときに、ボタンが出ます。</p>
 <div class="figs">
 <figure><img src="images/manual/usage-need.jpg" width="540" height="1140" loading="lazy" alt="使用状況へのアクセスをオンにするボタン"><figcaption><span class="n">1</span>使用状況へのアクセスをオンにする</figcaption></figure>
 <figure><img src="images/manual/usage-list.jpg" width="540" height="1140" loading="lazy" alt="使用状況へのアクセスのアプリの一覧"><figcaption><span class="n">1</span>スマホ見張り番を選ぶ</figcaption></figure>
@@ -124,7 +166,7 @@
 </ol>
 <div class="tip">ストア以外（APK のファイル）からこのアプリを入れたときは、Android の「制限付き設定」でオンにできないことがあります。そのときは画面の「アプリ情報を開く」を押し、右上の「︙」から「制限付き設定を許可」を選んでから、もう一度オンにしてください。Google Play から入れたときは出ません。</div>
 
-<h2 id="vt">8. VirusTotal で調べる</h2>
+<h2 id="vt">9. VirusTotal で調べる</h2>
 <p>アプリのファイルの指紋（SHA-256 のハッシュ値）を VirusTotal に送り、70 ほどのウイルス対策ソフトの判定を見られます。アプリそのものや個人の情報は送りません。</p>
 <ol>
 <li>詳しい画面の「VirusTotal で調べる」を押します（<a href="#uninstall">5.</a> の画像の <span class="n">1</span>）</li>
@@ -143,14 +185,14 @@
 </ol>
 <p class="note">無料のキーは、1 分に 4 回までなどの回数の上限があります。「回数の上限です」と出たら、1 分ほど待ってからもう一度押してください。</p>
 
-<h2 id="watch">9. 新しく入ったアプリを知らせる</h2>
+<h2 id="watch">10. 新しく入ったアプリを知らせる</h2>
 <ol>
 <li>設定の <span class="n">1</span>「新しく入ったアプリを知らせる」をオンにします（Android 13 以降は通知の許可を聞かれるので「許可」を押します）</li>
 <li>オンにした時点で入っているアプリは確かめ済みになり、そのあと 1 時間ごとに確かめます</li>
 <li>新しく入ったアプリがあると「新しく入ったアプリ：（名前）」の通知が届き、入手元と危険度が出ます。通知を押すと、そのアプリの詳しい画面が開きます</li>
 </ol>
 
-<h2 id="settings">10. 設定・このアプリについて</h2>
+<h2 id="settings">11. 設定・このアプリについて</h2>
 <div class="figs">
 <figure><img src="images/manual/about.jpg" width="540" height="1140" loading="lazy" alt="このアプリについて"><figcaption><span class="n">1</span>このアプリについて <span class="n">2</span>詳しい使い方 <span class="n">3</span>プライバシーポリシー <span class="n">4</span>ほかのアプリ</figcaption></figure>
 </div>
@@ -162,7 +204,7 @@
 <li><span class="n">4</span><strong>DNGG-studio のほかのアプリ：</strong>DNGG-studio のアプリの一覧を開きます</li>
 </ul>
 
-<h2 id="faq">11. よくある質問</h2>
+<h2 id="faq">12. よくある質問</h2>
 <h3>ウイルスを見つけて消してくれますか？</h3>
 <p>いいえ。このアプリはウイルス対策ソフトではありません。入手元と許可から、確かめたほうがよいアプリを並べるだけです。消すかどうかは、ご自身で判断してください。</p>
 <h3>自分で入れたアプリが「注意」になります</h3>
