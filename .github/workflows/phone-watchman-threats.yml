@@ -1,0 +1,41 @@
+# スマホ見張り番の「危険情報のリスト」（phone-watchman/threats.json）を毎日作り直す。
+# 中身が変わったときだけ develop に入れる（このサイトは develop をそのまま公開している）。
+name: phone-watchman threats
+
+on:
+  schedule:
+    # 毎日 6:17（日本時間）。ちょうどの時刻は混むので少しずらす
+    - cron: "17 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: phone-watchman-threats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: リストを作る
+        run: node _tools/make_phone_watchman_threats.mjs
+      - name: 変わっていれば入れる
+        run: |
+          if git diff --quiet -- phone-watchman/threats.json; then
+            echo "変わっていない"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add phone-watchman/threats.json
+          git commit -m "スマホ見張り番：危険情報のリストを更新する"
+          git push origin HEAD:develop
