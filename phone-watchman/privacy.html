@@ -10,7 +10,7 @@
 <!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
 <p><a href="../">DNGG-studio</a></p>
 <h1>スマホ見張り番 プライバシーポリシー</h1>
-<p>制定日：2026年12月6日<br>改定日：2026年12月7日（端末の点検を追加）</p>
+<p>制定日：2026年12月6日<br>改定日：2026年12月8日（危険情報のリストを追加）</p>
 <p>本アプリ「スマホ見張り番」（以下「本アプリ」）は、端末に入っているアプリの入手元とオンになっている許可を調べ、確かめたほうがよいアプリを並べるアプリです。ウイルス対策ソフトではありません。運営者はサーバーを持たず、利用者の氏名・メールアドレスなどの個人情報や、端末で調べた内容を集めることはありません。アカウントの登録もありません。広告も表示しません。</p>
 
 <h2>1. 端末に入っているアプリの一覧（端末の中だけで使います）</h2>
@@ -30,33 +30,39 @@
 <li>API キーを設定しているとき：本アプリが VirusTotal の API にハッシュ値と API キーを送り、判定の結果を受け取ってアプリの中に表示します</li>
 <li>API キーを設定していないとき：端末のブラウザで、そのハッシュ値の VirusTotal の結果のページを開きます</li>
 </ul>
-<p>VirusTotal に送ったハッシュ値の扱いは、<a href="https://docs.virustotal.com/docs/privacy-policy">VirusTotal のプライバシーポリシー</a>に従います。本アプリの通信は、このボタンを押したときだけです。</p>
+<p>VirusTotal に送ったハッシュ値の扱いは、<a href="https://docs.virustotal.com/docs/privacy-policy">VirusTotal のプライバシーポリシー</a>に従います。VirusTotal への通信は、このボタンを押したときだけです（本アプリのほかの通信は、5. の危険情報のリストを取ってくるときだけです）。</p>
 
-<h2>5. API キー（利用者が入れたときだけ）</h2>
+<h2>5. 危険情報のリスト（利用者がオンにしたときだけ）</h2>
+<p>端末の点検または設定で「危険情報のリストを使う」をオンにしたときだけ、1 日 1 回と「今すぐ更新」を押したときに、運営者の公開サイト（dngg-studio.com）から危険情報のリスト（ストーカーウェアのアプリの名前と署名、ブラウザーが信頼をやめた証明書、Android のいちばん新しいセキュリティパッチの月）を取ってきます。リストを取ってくるだけで、端末の情報・アプリの一覧・利用者の個人情報は送りません。</p>
+<p>照らし合わせは端末の中だけで行います。そのために、端末に入っている証明書の指紋と、最初から入っていないアプリの署名の指紋を端末の中で読み取ります。新しく当てはまるものがあれば通知で知らせます（Android 13 以降は通知の許可を求めます）。オフにすると、リストは使わなくなり、定期の確かめも止まります。</p>
+<p>公開サイトは GitHub Pages で配信しているため、リストを取ってくるときには、ふつうのウェブページを見るときと同じように、端末の IP アドレスなどの通信の情報が GitHub に届きます（<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシーステートメント</a>）。運営者がこの情報を受け取ることはありません。</p>
+<p>リストの出典：Stalkerware Indicators（Echap、CC BY 4.0）、Common CA Database（CCADB、CDLA-Permissive-2.0）、Android セキュリティ情報。</p>
+
+<h2>6. API キー（利用者が入れたときだけ）</h2>
 <p>VirusTotal の API キーは、利用者が virustotal.com で自分で取得して設定画面に入れるものです。キーは端末の中（本アプリ専用の領域）にだけ保存し、VirusTotal への問い合わせのときに VirusTotal にだけ送ります。運営者に送ることはありません。設定画面で消すことができ、アプリを削除しても消えます。</p>
 
-<h2>6. 端末の中に保存する情報</h2>
-<p>設定（言語・新しく入ったアプリの通知のオン・オフと前に確かめた時刻・VirusTotal の API キー）と、通知の数（3. のとおり）、端末の点検で「確認した」を押した項目（項目の種類と、パッチの日付・証明書・アプリのパッケージ名などの中身）を、端末の中にだけ保存します。自動で外部に送ることはなく、アプリを削除すると消えます。</p>
+<h2>7. 端末の中に保存する情報</h2>
+<p>設定（言語・新しく入ったアプリの通知のオン・オフと前に確かめた時刻・VirusTotal の API キー）と、通知の数（3. のとおり）、端末の点検で「確認した」を押した項目（項目の種類と、パッチの日付・証明書・アプリのパッケージ名などの中身）、危険情報のリストのオン・オフと取ってきたリスト・取ってきた時刻・通知した項目を、端末の中にだけ保存します。自動で外部に送ることはなく、アプリを削除すると消えます。</p>
 
-<h2>7. 通知</h2>
-<p>設定で「新しく入ったアプリを知らせる」をオンにしたときだけ、1 時間ごとに端末の中で確かめ、新しく入ったアプリがあれば入手元と危険度を通知で知らせます（Android 13 以降は通知の許可を求めます）。この確かめは端末の中だけで行い、通信しません。</p>
+<h2>8. 通知</h2>
+<p>設定で「新しく入ったアプリを知らせる」をオンにしたときだけ、1 時間ごとに端末の中で確かめ、新しく入ったアプリがあれば入手元と危険度を通知で知らせます（Android 13 以降は通知の許可を求めます）。この確かめは端末の中だけで行い、通信しません。危険情報のリストの通知は 5. のとおりです。</p>
 
-<h2>8. アンインストールの画面を開く</h2>
+<h2>9. アンインストールの画面を開く</h2>
 <p>一覧や詳しい画面から、Android のアンインストールの画面やアプリの設定画面を開けます（REQUEST_DELETE_PACKAGES の権限）。本アプリが利用者の確認なしにアプリを消すことはありません。</p>
 
-<h2>9. 第三者への提供</h2>
-<p>運営者が利用者の情報を第三者に提供することはありません。VirusTotal への送信は、4. のとおり利用者がボタンを押したときのハッシュ値だけです。</p>
+<h2>10. 第三者への提供</h2>
+<p>運営者が利用者の情報を第三者に提供することはありません。VirusTotal への送信は、4. のとおり利用者がボタンを押したときのハッシュ値だけです。危険情報のリスト（5.）は取ってくるだけで、何も送りません。</p>
 
-<h2>10. 改定</h2>
+<h2>11. 改定</h2>
 <p>本ポリシーを変更する場合は、このページで告知します。</p>
-<h2>11. お問い合わせ</h2>
+<h2>12. お問い合わせ</h2>
 <p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
 
 <hr>
 <!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
 <h1 lang="en">Phone Watchman Privacy Policy</h1>
 <div lang="en">
-<p>Effective: December 6, 2026<br>Updated: December 7, 2026 (added the device check)</p>
+<p>Effective: December 6, 2026<br>Updated: December 8, 2026 (added the threat list)</p>
 <p>Phone Watchman ("the app") checks where the apps on your device came from and which permissions are turned on, and lists the apps worth a closer look. It is not antivirus software. The operator has no server and does not collect personal information such as your name or email address, or anything the app finds on your device. There is no account and no ads.</p>
 
 <h2>1. The list of installed apps (used only on your device)</h2>
@@ -76,26 +82,32 @@
 <li>With an API key set: the app sends the hash and your API key to the VirusTotal API, receives the result and shows it in the app</li>
 <li>Without an API key: the app opens VirusTotal's result page for that hash in your browser</li>
 </ul>
-<p>Hashes sent to VirusTotal are handled under <a href="https://docs.virustotal.com/docs/privacy-policy">VirusTotal's privacy policy</a>. This button is the only time the app uses the network.</p>
+<p>Hashes sent to VirusTotal are handled under <a href="https://docs.virustotal.com/docs/privacy-policy">VirusTotal's privacy policy</a>. This button is the only time the app contacts VirusTotal (the only other network use is downloading the threat list described in 5.).</p>
 
-<h2>5. API key (only if you enter one)</h2>
+<h2>5. Threat list (only when you turn it on)</h2>
+<p>Only if you turn on "Use the threat list" in the Device check or Settings, the app downloads a threat list (names and signatures of stalkerware apps, certificates browsers no longer trust, and the month of the latest Android security patch) from the operator's website (dngg-studio.com) once a day and when you tap "Update now". It only downloads the list: no device information, app list or personal information is sent.</p>
+<p>The comparison runs only on your device. For this, the app reads on your device the fingerprints of the certificates installed on it and of the signatures of apps that did not come preinstalled. If something new matches, it notifies you (on Android 13 and later it asks for notification permission). If you turn it off, the list is no longer used and the daily check stops.</p>
+<p>The website is served by GitHub Pages, so when the list is downloaded, connection information such as your IP address reaches GitHub, just as when you view any web page (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>). The operator does not receive this information.</p>
+<p>List sources: Stalkerware Indicators (Echap, CC BY 4.0), Common CA Database (CCADB, CDLA-Permissive-2.0), Android Security Bulletins.</p>
+
+<h2>6. API key (only if you enter one)</h2>
 <p>The VirusTotal API key is one you get yourself at virustotal.com and enter in Settings. It is stored only on your device (in the app's private storage) and sent only to VirusTotal when the app makes a lookup. It is never sent to the operator. You can clear it in Settings, and it is deleted when you uninstall the app.</p>
 
-<h2>6. Information stored on your device</h2>
-<p>Your settings (language, whether new-app notifications are on and when the app last checked, your VirusTotal API key) the notification counts (see 3.), and the items you marked as "Checked" in the Device check (the kind of item and its value, such as the patch date, a certificate or an app's package name) are stored only on your device. They are never sent anywhere automatically and are deleted when you uninstall the app.</p>
+<h2>7. Information stored on your device</h2>
+<p>Your settings (language, whether new-app notifications are on and when the app last checked, your VirusTotal API key) the notification counts (see 3.), and the items you marked as "Checked" in the Device check (the kind of item and its value, such as the patch date, a certificate or an app's package name), and whether the threat list is on, the downloaded list, when it was downloaded and which items you were notified about are stored only on your device. They are never sent anywhere automatically and are deleted when you uninstall the app.</p>
 
-<h2>7. Notifications</h2>
-<p>Only if you turn on "Notify me about new apps" in Settings, the app checks on your device every hour and notifies you of newly installed apps with their source and risk level (on Android 13 and later it asks for notification permission). This check runs only on your device and does not use the network.</p>
+<h2>8. Notifications</h2>
+<p>Only if you turn on "Notify me about new apps" in Settings, the app checks on your device every hour and notifies you of newly installed apps with their source and risk level (on Android 13 and later it asks for notification permission). This check runs only on your device and does not use the network. Threat list notifications are described in 5.</p>
 
-<h2>8. Opening the uninstall screen</h2>
+<h2>9. Opening the uninstall screen</h2>
 <p>From the list or detail screen you can open Android's uninstall screen or the app's settings (REQUEST_DELETE_PACKAGES permission). The app never removes an app without your confirmation.</p>
 
-<h2>9. Sharing with third parties</h2>
-<p>The operator does not provide your information to third parties. The only thing sent to VirusTotal is the hash described in 4., when you tap the button.</p>
+<h2>10. Sharing with third parties</h2>
+<p>The operator does not provide your information to third parties. The only thing sent to VirusTotal is the hash described in 4., when you tap the button. The threat list (5.) is only downloaded; nothing is sent.</p>
 
-<h2>10. Changes</h2>
+<h2>11. Changes</h2>
 <p>If this policy changes, the change will be announced on this page.</p>
-<h2>11. Contact</h2>
+<h2>12. Contact</h2>
 <p>DNGG-studio: <a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
 </div>
 <!-- lang-switch --><script>(function(){if(location.hash)return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^ja/i.test(l))return;var e=document.getElementById("en");if(!e)return;e.scrollIntoView();history.replaceState(null,"","#en");addEventListener("load",function(){if(location.hash==="#en")e.scrollIntoView();});})();</script><!-- /lang-switch -->
