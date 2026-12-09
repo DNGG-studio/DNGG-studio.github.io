@@ -181,7 +181,7 @@
     {
       id: 'tilt-drift', category: 'game', icon: true, manual: true,
       shots: [['1', 'ドリフト', 'Drifting'], ['2', 'ターボとトリック', 'Turbo and tricks'], ['3', 'グランプリの結果', 'Grand Prix results'], ['4', 'タイトル', 'Title']], enShots: true,
-      name: { ja: 'TILT DRIFT', en: 'TILT DRIFT' },
+      name: { ja: 'ジャイロカート', en: 'GYRO KART' },
       desc: {
         ja: 'スマホを傾けてハンドル、2 つのボタンで加速とドリフト。CPU 8 台と競う 3D カートレース。',
         en: 'Tilt your phone to steer and use two buttons to accelerate and drift in a 3D kart race against 8 CPUs.'
