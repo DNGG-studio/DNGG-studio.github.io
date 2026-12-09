@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>遊び方 - フリックつり</title>
-<meta name="description" content="フリックつりの遊び方。画面の画像つきで、投げ方・合わせ・魚との対決・フリックの打ち方・大会・道具屋・図鑑・記録・設定を説明します。">
+<meta name="description" content="フリックつりの遊び方。画面の画像つきで、魚の影のねらい方・合わせ・力くらべと魚との対決・釣り場ごとの特徴・フリックの打ち方・大会とぬし・道具屋・図鑑・記録・設定を説明します。">
 <link rel="icon" href="images/icon.png">
 <style>
 body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
@@ -30,15 +30,16 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h1>フリックつりの遊び方</h1>
 <p>フリックつりは、スマホのフリック入力で言葉を打ってリールを巻き、魚を釣るゲームです。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
 <p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
-<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月6日）。画面はこれから変わることがあります。画像の記録は見本です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月9日）。画面はこれから変わることがあります。画像の記録は見本です。</p>
 
 <ol class="toc">
 <li><a href="#start">はじめに：タイトルと釣り場えらび</a></li>
-<li><a href="#cast">投げる・アタリを待つ・合わせる</a></li>
-<li><a href="#fight">魚との対決</a></li>
+<li><a href="#cast">ねらって投げる・寄ってくるのを待つ・合わせる</a></li>
+<li><a href="#fight">魚との対決と力くらべ</a></li>
+<li><a href="#spots">釣り場ごとの特徴</a></li>
 <li><a href="#keys">フリックの打ち方</a></li>
 <li><a href="#catch">釣れたとき・結果</a></li>
-<li><a href="#contest">大会とメダル</a></li>
+<li><a href="#contest">大会・ぬし・メダル</a></li>
 <li><a href="#shop">道具屋</a></li>
 <li><a href="#book">図鑑と記録</a></li>
 <li><a href="#settings">設定</a></li>
@@ -48,35 +49,60 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h2 id="start">1. はじめに：タイトルと釣り場えらび</h2>
 <div class="figs">
 <figure><img src="images/manual/title.jpg" width="540" height="1024" loading="lazy" alt="タイトル画面"><figcaption><span class="n">1</span>釣りに行く <span class="n">2</span>図鑑 <span class="n">3</span>道具屋 <span class="n">4</span>記録 <span class="n">5</span>遊び方 <span class="n">6</span>設定。右上は持っているお金です</figcaption></figure>
-<figure><img src="images/manual/spots.jpg" width="540" height="1024" loading="lazy" alt="釣り場をえらぶ画面"><figcaption>「釣りに行く」で開きます。釣り場ごとに<span class="n">1</span>のんびり釣り <span class="n">2</span>大会：数で勝負 <span class="n">3</span>大会：重さで勝負 を選びます</figcaption></figure>
+<figure><img src="images/manual/spots.jpg" width="540" height="1080" loading="lazy" alt="釣り場をえらぶ画面"><figcaption>「釣りに行く」で開きます。<span class="n">1</span>その釣り場の特徴（★） <span class="n">2</span>のんびり釣り <span class="n">3</span>大会：数で勝負 <span class="n">4</span>大会：重さで勝負。大会のボタンには、とったメダルと金メダルの線が出ます</figcaption></figure>
 </div>
 <ul>
 <li>釣り場は、せせらぎの小川・しずかな沼・山の湖・夕焼けの港・夜の沖の 5 つです。はじめは小川だけ行けます</li>
 <li>大会で金メダルをとると、次の釣り場が開きます（鍵のマークが外れます）</li>
 <li>大会のボタンには、とったメダルと金メダルの線（何匹・何 kg）が出ます</li>
+<li>釣り場ごとに遊び方の特徴があります（<a href="#spots">釣り場ごとの特徴</a>）</li>
 </ul>
 
-<h2 id="cast">2. 投げる・アタリを待つ・合わせる</h2>
+<h2 id="cast">2. ねらって投げる・寄ってくるのを待つ・合わせる</h2>
+<p>水の中には魚の影が 5 匹ほど泳いでいます。影の大きさは魚の重さ、高さは泳いでいる深さです（どの魚かは、掛けるまで分かりません）。</p>
 <div class="figs">
-<figure><img src="images/manual/cast.jpg" width="540" height="1024" loading="lazy" alt="投げる前の画面"><figcaption><span class="n">1</span>水面を押すと仕掛けを投げます。<span class="n">2</span>の帯に、いまやることが出ます</figcaption></figure>
-<figure><img src="images/manual/wait.jpg" width="540" height="1024" loading="lazy" alt="アタリを待つところ"><figcaption>「アタリを待つ…」。<span class="n">1</span>の浮きが「つんつん」と動くのは、まだ様子見です。ここで打つと逃げられます（「まだ…がまん」）</figcaption></figure>
-<figure><img src="images/manual/bite.jpg" width="540" height="1024" loading="lazy" alt="食った！の画面"><figcaption>浮きが沈むと<span class="n">1</span>「食った！この字を打て」と 1 文字が出ます。すぐにその字を打つと合わせ成功です。<span class="n">2</span>のように打つキーが光ります</figcaption></figure>
+<figure><img src="images/manual/cast.jpg" width="540" height="1080" loading="lazy" alt="魚の影をねらう画面"><figcaption><span class="n">1</span>水の中を泳ぐ魚の影。大きい影ほど重い魚です。ねらう所を押して投げます <span class="n">2</span>いまやることが出ます</figcaption></figure>
+<figure><img src="images/manual/wait.jpg" width="540" height="1080" loading="lazy" alt="魚が寄ってきたところ"><figcaption><span class="n">1</span>えさに気づいた魚が寄ってきて、浮きをつつきます <span class="n">2</span>「まだ…がまん」の間は打たずに待ちます</figcaption></figure>
+<figure><img src="images/manual/bite.jpg" width="540" height="1080" loading="lazy" alt="食った！の画面"><figcaption><span class="n">1</span>「食った！沈みきったら打て」と打つ字 <span class="n">2</span>合わせのタイミングの帯。緑が「ジャスト」 <span class="n">3</span>打つキーが光ります</figcaption></figure>
 </div>
+<ol>
+<li>ねらう影を決めて、水の中を押します。押した<strong>距離と深さ</strong>へ投げ、えさがその深さまで沈みます</li>
+<li>えさの近く（横にも深さにも）にいる魚が気づくと、寄ってきます。★3 以上の<strong>警戒心の強い魚</strong>は、すぐ近くに落とすと逃げてしまい、寄ってくるまでも時間がかかります。少し手前に落として待ちましょう</li>
+<li>寄ってきた魚は、まず浮きを「つんつん」とつつきます（「まだ…がまん」）。ここで打つと逃げられます</li>
+<li>「食った！沈みきったら打て」と 1 文字が出たら、浮きが沈みきった瞬間（下の帯の<strong>緑</strong>のところ）にその字を打ちます。<strong>キーに指が触れた瞬間</strong>で判定します</li>
+</ol>
+<table>
+<tr><th>打つタイミング</th><th>どうなる</th></tr>
+<tr><td>緑の帯の中</td><td><strong>ジャスト！</strong> 魚の体力が 3 割減った状態で始まり、必殺のゲージも少したまります</td></tr>
+<tr><td>緑より前（早すぎ）</td><td><strong>浅掛かり</strong>。魚が暴れ始めたときや跳ねたときに、針が外れることがあります</td></tr>
+<tr><td>緑より後</td><td>ふつうに掛かります。帯の終わりまでに打たないと逃げられます</td></tr>
+</table>
 <ul>
-<li>えさを強くすると（<a href="#shop">道具屋</a>）、早く食いつき、めずらしい魚が来やすくなります</li>
+<li>待っている間に水を押すと、投げ直せます。寄ってこないときや、別の影をねらいたいときに</li>
+<li>えさを強くすると（<a href="#shop">道具屋</a>）、遠くの魚も気づいて寄りやすくなり、めずらしい魚が増え、合わせの猶予と緑の帯が少し長くなります</li>
 </ul>
 
-<h2 id="fight">3. 魚との対決</h2>
+<h2 id="fight">3. 魚との対決と力くらべ</h2>
 <p>合わせが決まると対決です。下に出る言葉をフリックで打つと、1 文字ごとにリールが巻けて、魚が近づきます。</p>
 <div class="figs">
-<figure><img src="images/manual/fight.jpg" width="540" height="1024" loading="lazy" alt="対決の画面"><figcaption><span class="n">1</span>残り時間と釣った数（大会のとき） <span class="n">2</span>魚の体力 <span class="n">3</span>自分の腕の体力 <span class="n">4</span>魚のようす <span class="n">5</span>打つ言葉（打った字は色が変わります） <span class="n">6</span>フリックのキーボード</figcaption></figure>
+<figure><img src="images/manual/fight.jpg" width="540" height="1080" loading="lazy" alt="対決の画面"><figcaption><span class="n">1</span>残り時間と得点（大会のとき） <span class="n">2</span>魚の体力 <span class="n">3</span>自分の腕の体力 <span class="n">4</span>糸の長さと力くらべ（引き／パワー） <span class="n">5</span>魚のようす <span class="n">6</span>打つ言葉（打った字は色が変わります） <span class="n">7</span>フリックのキーボード</figcaption></figure>
 </div>
+<h3>力くらべ（引きとパワー）</h3>
+<p>魚の「<strong>引き</strong>」（力 × 重さ）と、竿と糸の「<strong>パワー</strong>」（はじめは 80）をくらべた結果が<span class="n">4</span>に出ます。掛かったときにも大きく出ます。</p>
+<table>
+<tr><th>表示</th><th>どういうこと</th></tr>
+<tr><td>楽勝</td><td>引きがパワーの半分くらいまで。暴れていても力で巻けます（帯が黄緑）</td></tr>
+<tr><td>有利</td><td>少し弱い魚。暴れているときに巻くと、少し張ります（帯が黄色の「少しなら巻ける」か赤）</td></tr>
+<tr><td>互角</td><td>同じくらい。暴れている間は手を止めましょう</td></tr>
+<tr><td>手ごわい・格上</td><td>引きのほうが強い魚。暴れている間に巻くと、すぐ糸が張ります。竿や糸を強くすると楽になります</td></tr>
+</table>
 <h3>魚のようすを見て打つ</h3>
-<p>魚は「休む → 来るぞ！ → 暴れる」をくり返します。<span class="n">4</span>の帯の色で分かります。</p>
+<p>魚は「休む → 来るぞ！ → 暴れる」をくり返します。<span class="n">5</span>の帯の色で分かります。</p>
 <div class="figs">
-<figure><img src="images/manual/state-rest.jpg" width="540" height="1024" loading="lazy" alt="今だ！巻け！"><figcaption>緑<span class="n">1</span>「今だ！巻け！」：魚が休んでいます。急いで打って一気に巻きましょう。<span class="n">2</span>必殺のキー（下の「必殺巻き」）</figcaption></figure>
-<figure><img src="images/manual/state-warn.jpg" width="540" height="1024" loading="lazy" alt="来るぞ！"><figcaption>オレンジ<span class="n">1</span>「来るぞ！」：魚がもうすぐ暴れます。打つのをやめる準備を</figcaption></figure>
-<figure><img src="images/manual/state-fight.jpg" width="540" height="1024" loading="lazy" alt="暴れてる！手を止めて"><figcaption>赤<span class="n">1</span>「暴れてる！手を止めて」：この間に巻くと糸が張って切れてしまいます。手を止めて、魚に体力を使わせましょう</figcaption></figure>
+<figure><img src="images/manual/state-rest.jpg" width="540" height="1080" loading="lazy" alt="今だ！巻け！"><figcaption>緑<span class="n">1</span>「今だ！巻け！」：魚が休んでいます。急いで打って一気に巻きましょう。<span class="n">2</span>必殺のキー（下の「必殺巻き」）</figcaption></figure>
+<figure><img src="images/manual/state-warn.jpg" width="540" height="1080" loading="lazy" alt="来るぞ！"><figcaption>黄色<span class="n">1</span>「来るぞ！」：魚がもうすぐ暴れます（スマホも震えます）。打つのをやめる準備を</figcaption></figure>
+<figure><img src="images/manual/state-fight.jpg" width="540" height="1080" loading="lazy" alt="暴れてる！手を止めて"><figcaption>赤<span class="n">1</span>「暴れてる！手を止めて」：この間に巻くと糸が張って切れてしまいます。手を止めて、魚に体力を使わせましょう</figcaption></figure>
+<figure><img src="images/manual/state-easy.jpg" width="540" height="1080" loading="lazy" alt="暴れても力で巻ける！"><figcaption>黄緑<span class="n">1</span>「暴れても力で巻ける！」：力くらべで「楽勝」の魚です。暴れていても、そのまま打って巻けます</figcaption></figure>
 </div>
 <ul>
 <li><strong>魚の体力</strong>（赤のゲージ）：暴れると減り、休むと少し戻ります。0 になると魚がへばって、一気に巻けます</li>
@@ -86,13 +112,24 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>ミスなしで言葉を打ち切ると<strong>コンボ</strong>。コンボが続くほど、たくさん巻けます（最大 1.5 倍）</li>
 <li>言葉を打つたびに、右下の<strong>必殺</strong>のキー（稲妻）のゲージがたまります。満タンでオレンジになったら押すと、4 秒間 2 倍で巻け、暴れている魚にも強くなります</li>
 <li>★の多い魚ほど、打つ言葉が長く、力も強くなります。★5 は釣り場の「ぬし」です</li>
+<li>帯が黄色の「暴れてる！少しなら巻ける」のときは、少し有利な魚です。打ちすぎなければ巻けます</li>
 </ul>
 
-<h2 id="keys">4. フリックの打ち方</h2>
+<h2 id="spots">4. 釣り場ごとの特徴</h2>
+<p>釣り場ごとに、絵だけでなく遊び方にも特徴があります。釣り場えらびの★の欄にも出ます。</p>
+<div class="figs">
+<figure><img src="images/manual/spot-stream.jpg" width="540" height="1080" loading="lazy" alt="せせらぎの小川"><figcaption><b>せせらぎの小川：流れ</b>。<span class="n">1</span>の矢印のほうへ浮きが流されます。魚は流れに向かってじっとしているので、魚より手前に投げて流し込みます。掛かった魚は流れに乗って速く走ります</figcaption></figure>
+<figure><img src="images/manual/spot-swamp.jpg" width="540" height="1080" loading="lazy" alt="しずかな沼"><figcaption><b>しずかな沼：水草</b>。<span class="n">1</span><span class="n">2</span>の水草の帯に大物がいます。水草の中で暴れられると糸が張りやすく、巻きにくくなります</figcaption></figure>
+<figure><img src="images/manual/spot-lake.jpg" width="540" height="1080" loading="lazy" alt="山の湖"><figcaption><b>山の湖：タナ（深さ）</b>。<span class="n">1</span>の浅い・中・深いの線が目安です。魚ごとに泳ぐ深さが違い、えさの深さが合わないと気づいてくれません。深い所ほど大きい魚です</figcaption></figure>
+<figure><img src="images/manual/spot-harbor.jpg" width="540" height="1080" loading="lazy" alt="夕焼けの港"><figcaption><b>夕焼けの港：群れ</b>。小さな魚は<span class="n">2</span>のように群れで回ってきます。1 匹掛かると群れは少し足を止めます。同じ魚を続けて釣ると<span class="n">1</span>のように連続になり、売り値が上がります（最大 2 倍）</figcaption></figure>
+<figure><img src="images/manual/spot-offshore.jpg" width="540" height="1080" loading="lazy" alt="夜の沖"><figcaption><b>夜の沖：うねりとナブラ</b>。<span class="n">1</span>鳥が集まる「ナブラ」の下に大物が来ます。<span class="n">2</span>「うねりの山！待て」の間に巻くと糸が張りやすいので、波が引いてから巻きます</figcaption></figure>
+</div>
+
+<h2 id="keys">5. フリックの打ち方</h2>
 <p>アプリの中のキーボードで打ちます（スマホのキーボードは使いません）。ふだんのスマホのフリック入力と同じです。</p>
 <div class="figs">
-<figure><img src="images/manual/flick.jpg" width="540" height="1024" loading="lazy" alt="遊び方の画面のフリックの絵"><figcaption>アプリの中の「遊び方」。<span class="n">1</span>キーを押して上下左右にすべらせると、その向きの字が打てます（例：「か」を右へで「け」） <span class="n">2</span>「詳しい遊び方（Web ページ）」でこのページが開きます</figcaption></figure>
-<figure><img src="images/manual/how.jpg" width="540" height="1024" loading="lazy" alt="遊び方の手順"><figcaption>アプリの中の「遊び方」には、10 の手順がまとめてあります</figcaption></figure>
+<figure><img src="images/manual/flick.jpg" width="540" height="1080" loading="lazy" alt="遊び方の画面のフリックの絵"><figcaption>アプリの中の「遊び方」。<span class="n">1</span>キーを押して上下左右にすべらせると、その向きの字が打てます（例：「か」を右へで「け」） <span class="n">2</span>「詳しい遊び方（Web ページ）」でこのページが開きます</figcaption></figure>
+<figure><img src="images/manual/how.jpg" width="540" height="1080" loading="lazy" alt="遊び方の手順"><figcaption>アプリの中の「遊び方」には、10 の手順がまとめてあります</figcaption></figure>
 </div>
 <table>
 <tr><th>打ちたい字</th><th>やり方</th></tr>
@@ -107,9 +144,9 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>日本語以外の言語では、言葉の下にローマ字の読み方が出ます（設定の「ローマ字を出す」）</li>
 </ul>
 
-<h2 id="catch">5. 釣れたとき・結果</h2>
+<h2 id="catch">6. 釣れたとき・結果</h2>
 <div class="figs">
-<figure><img src="images/manual/catch.jpg" width="540" height="1024" loading="lazy" alt="釣れた！のカード"><figcaption><span class="n">1</span>釣れた魚のカード。名前・★・重さと、もらえるお金が出ます。「はじめて！」「最大記録！」の印も出ます。画面を押すと次へ</figcaption></figure>
+<figure><img src="images/manual/catch.jpg" width="540" height="1080" loading="lazy" alt="釣れた！のカード"><figcaption><span class="n">1</span>釣れた魚のカード。名前・★・重さと、もらえるお金が出ます <span class="n">2</span>「ジャスト！」「はじめて！」「最大記録！」「群れ n 連続」の印も出ます。画面を押すと次へ</figcaption></figure>
 <figure><img src="images/manual/pause.jpg" width="540" height="1024" loading="lazy" alt="一時停止"><figcaption>右上の ⏸ で一時停止。<span class="n">1</span>つづける <span class="n">2</span>やめる</figcaption></figure>
 </div>
 <ul>
@@ -117,31 +154,36 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>のんびり釣りには時間がありません。好きなだけ釣って図鑑を埋められます</li>
 </ul>
 
-<h2 id="contest">6. 大会とメダル</h2>
+<h2 id="contest">7. 大会・ぬし・メダル</h2>
 <p>大会は 3 分です。「数で勝負」は釣った匹数、「重さで勝負」は釣った魚の重さの合計で競います。</p>
+<div class="figs">
+<figure><img src="images/manual/nushi.jpg" width="540" height="1080" loading="lazy" alt="ぬしが来たところ"><figcaption>大会のなかばに 1 回、「ぬしが来た！」と出て、<span class="n">1</span>のように<strong>金色にふちどられた大きな影</strong>が来ます。その釣り場の★5 の大物です。重さの大会では、ぬしを釣れるかが勝負の分かれ目です</figcaption></figure>
+</div>
 <div class="figs">
 <figure><img src="images/manual/result.jpg" width="540" height="1024" loading="lazy" alt="大会の結果"><figcaption>時間になると結果が出ます。<span class="n">1</span>メダルと得点（金までの残り・ベスト更新・いちばんの大物・かせいだお金と賞金） <span class="n">2</span>友達に送る <span class="n">3</span>もう一回 <span class="n">4</span>もどる</figcaption></figure>
 </div>
 <ul>
 <li>金・銀・銅のメダルの線は釣り場ごとに決まっています（釣り場えらびのボタンに金の線が出ます）</li>
+<li>上の帯の右の丸の色は、いまのペースで届きそうなメダルの色です</li>
 <li>メダルをとると賞金がもらえます。先の釣り場ほど賞金が多くなります</li>
 <li>金メダルをとると、次の釣り場が開きます</li>
 </ul>
 
-<h2 id="shop">7. 道具屋</h2>
+<h2 id="shop">8. 道具屋</h2>
 <div class="figs">
-<figure><img src="images/manual/shop.jpg" width="540" height="1024" loading="lazy" alt="道具屋"><figcaption><span class="n">1</span>道具の今の段と、強くなるところ <span class="n">2</span>「買う」で 1 段強くなります（右上のお金が減ります）</figcaption></figure>
+<figure><img src="images/manual/shop.jpg" width="540" height="1080" loading="lazy" alt="道具屋の力くらべの表"><figcaption><span class="n">1</span>力くらべの表。いちばん先の釣り場の魚の引きと、いまの道具・竿を 1 段上げたときの結果です（まだ釣っていない魚は「？？？」） <span class="n">2</span>道具ごとの数値</figcaption></figure>
+<figure><img src="images/manual/shop2.jpg" width="540" height="1080" loading="lazy" alt="道具屋の数値"><figcaption><span class="n">1</span>いまの数値 → 1 段上げたときの数値 <span class="n">2</span>「買う」で 1 段強くなります（右上のお金が減ります）</figcaption></figure>
 </div>
 <table>
-<tr><th>道具</th><th>強くなると</th></tr>
-<tr><td>竿</td><td>暴れる魚を巻いても、糸が張りにくくなる</td></tr>
+<tr><th>道具</th><th>強くなると（1 段ごと）</th></tr>
+<tr><td>竿</td><td>パワー +16。暴れる魚を巻いても糸が張りにくくなる。引きの弱い魚は、暴れていても力で巻ける</td></tr>
 <tr><td>リール</td><td>1 文字で巻ける長さがのびる</td></tr>
-<tr><td>糸</td><td>糸が長く、切れにくくなる</td></tr>
-<tr><td>えさ</td><td>早く食いつき、めずらしい魚が来やすくなる</td></tr>
+<tr><td>糸</td><td>糸が 7m 長くなり、パワーも +6</td></tr>
+<tr><td>えさ</td><td>魚が気づく範囲が 0.8m 広がり、早く気づく。めずらしい魚が来やすくなる。合わせの猶予と緑の帯が少しのびる</td></tr>
 </table>
-<p>どの道具も 5 段まで強くできます。先の釣り場や★の多い魚には、道具を強くしてから挑みましょう。</p>
+<p>どの道具も 5 段まで強くできます。力くらべの表で「手ごわい」「格上」の魚がいたら、竿と糸を強くしてから挑みましょう。</p>
 
-<h2 id="book">8. 図鑑と記録</h2>
+<h2 id="book">9. 図鑑と記録</h2>
 <div class="figs">
 <figure><img src="images/manual/book.jpg" width="540" height="1024" loading="lazy" alt="図鑑"><figcaption>タイトルの「図鑑」。<span class="n">1</span>釣った種類の数（全 30 種） <span class="n">2</span>釣り場ごとの魚。釣った数といちばん重い記録が出ます。まだ釣っていない魚は影と「？？？」です</figcaption></figure>
 <figure><img src="images/manual/records.jpg" width="540" height="1024" loading="lazy" alt="記録"><figcaption>タイトルの「記録」。<span class="n">1</span>釣り場と大会ごとのベスト記録（メダル・得点・いちばんの大物・日付）と、そのときの画面の画像。下の「友達に送る」で送れます</figcaption></figure>
@@ -151,7 +193,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>「友達に送る」を押すと、LINE やメッセージなど、送るアプリを選べます</li>
 </ul>
 
-<h2 id="settings">9. 設定</h2>
+<h2 id="settings">10. 設定</h2>
 <div class="figs">
 <figure><img src="images/manual/settings.jpg" width="540" height="1024" loading="lazy" alt="設定の言語"><figcaption><span class="n">1</span>言語。12 の言語から選べます。「自動（端末の言語）」にすると、スマホの言語に合わせます</figcaption></figure>
 <figure><img src="images/manual/settings2.jpg" width="540" height="1024" loading="lazy" alt="設定の切り替えとボタン"><figcaption>下へ動かすと、<span class="n">1</span>音楽・効果音・振動・キーのガイド・ローマ字を出す の ON／OFF <span class="n">2</span>詳しい遊び方（このページ） <span class="n">3</span>プライバシーポリシー <span class="n">4</span>DNGG-studio のほかのアプリ</figcaption></figure>
@@ -160,11 +202,13 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>「詳しい遊び方」「プライバシーポリシー」「ほかのアプリ」は、ブラウザで開きます</li>
 </ul>
 
-<h2 id="faq">10. よくある質問</h2>
+<h2 id="faq">11. よくある質問</h2>
 <h3>インターネットにつながなくても遊べますか？</h3>
 <p>遊べます。フリックつりは通信をしません。広告もアプリ内課金もありません。</p>
 <h3>すぐ糸が切れてしまいます</h3>
-<p>帯が赤（暴れてる！）のときは打つのをやめましょう。緑（今だ！巻け！）になってから一気に打つのがコツです。竿を強くすると、糸が張りにくくなります。</p>
+<p>帯が赤（暴れてる！）のときは打つのをやめましょう。緑（今だ！巻け！）になってから一気に打つのがコツです。竿を強くするとパワーが上がり、力くらべで有利になって、暴れていても巻ける魚が増えます。</p>
+<h3>魚が寄ってきません・すぐ逃げます</h3>
+<p>えさの深さが魚の深さと合っているか見てみましょう（とくに山の湖）。大きい魚は警戒心が強いので、すぐ近くではなく少し手前に落として待ちます。合わせは、浮きが沈みきった緑のところで。早すぎると浅掛かりで外れやすくなります。</p>
 <h3>魚が逃げて糸が出切ってしまいます</h3>
 <p>休んでいる間にしっかり打って巻きましょう。リール・糸を強くすると楽になります。</p>
 <h3>記録はどこに保存されますか？</h3>
