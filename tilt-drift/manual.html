@@ -100,7 +100,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h2 id="screen">4. レース中の画面の見方</h2>
 <figure>
 <img src="images/manual/race-hud.jpg" width="540" height="237" alt="レース中の画面">
-<figcaption><span class="n">1</span>左のボタン <span class="n">2</span>右のボタン <span class="n">3</span>ハンドルの傾きと速さ <span class="n">4</span>アイテム <span class="n">5</span>周回とタイム <span class="n">6</span>順位 <span class="n">7</span>ミニマップ <span class="n">8</span>一時停止</figcaption>
+<figcaption><span class="n">1</span>左のボタン <span class="n">2</span>右のボタン <span class="n">3</span>ハンドルの傾きと速さ <span class="n">4</span>アイテム <span class="n">5</span>周回とタイム <span class="n">6</span>順位 <span class="n">7</span>ミニマップ <span class="n">8</span>一時停止 <span class="n">9</span>エネルギーボトル</figcaption>
 </figure>
 <ul>
 <li><span class="n">1</span><span class="n">2</span>押しているボタンは明るく光ります</li>
@@ -110,6 +110,15 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">6</span>今の順位（グランプリだけ）。タイムアタックでは、ここにベストタイムが出ます</li>
 <li><span class="n">7</span>コースの形と、みんなの位置。大きい白ふちの点が自分です。黄色の点線は近道です</li>
 <li><span class="n">8</span>押すと一時停止します</li>
+<li><span class="n">9</span>エネルギーボトルの数（10 個まで）。満タンになると光ります。0 個のときは赤く点滅します（<a href="#bottle">下の説明</a>）</li>
+</ul>
+
+<h3 id="bottle">エネルギーボトル</h3>
+<p>道の上に、緑色に光るボトルがところどころに並んでいます。通ると 1 個取れます（取ったあとは少したつとまた出てきます）。</p>
+<ul>
+<li>3 個持ってスタートします。<strong>10 個そろうと「エネルギー満タン！」</strong>で、ふつうよりスピードと加速が上がります</li>
+<li>ほかのカートと<strong>強くぶつかる</strong>と 2 個、<strong>コースアウト</strong>（谷に落ちる・動けなくなって戻される）でも 2 個落とします</li>
+<li><strong>0 個のときにぶつかると、すぐにくるくる回ってしまいます</strong>。0 個になったら「エネルギー切れ！」と出るので、ボトルを取りに行きましょう</li>
 </ul>
 
 <h2 id="item">5. アイテムとトリック</h2>
@@ -132,11 +141,12 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>道の上の矢印の板（ダッシュ板）を通ると加速します</li>
 <li>ジャンプ台は 5 つ。谷を飛びこえる大ジャンプは、遅いと谷に落ちてコースに戻されます</li>
 <li>道の外の草地・砂・花畑も走れますが、遅くなります。土の道は少しだけ遅くなります</li>
-<li>近道は 3 本（ミニマップの黄色の点線）。草地や林を抜けるので、ロケットを使うと速く抜けられます</li>
+<li>近道は 3 本（ミニマップの黄色の点線）。草地や林を抜けるので、ロケットを使うと速く抜けられます。CPU はふだんは道の上を走り、遅れているときに近道のほうが速ければ近道を使ってきます</li>
 <li>道の外で動けなくなったときは、しばらくすると自動でコースに戻ります</li>
 </ul>
 
 <h2 id="result">7. 一時停止と結果</h2>
+<p>ゴールしたあとは、カートが自動でコースをゆっくり走り続けます。ほかのカートがゴールするまで、まわりを回るカメラで見られます。</p>
 <p>レース中に右上の<span class="n">8</span>（<a href="#screen">4.</a> の画像）を押すと一時停止します。「つづける」でレースに戻り、「やり直す」で同じモードを最初から、「タイトルへ」でタイトルに戻ります。</p>
 <figure>
 <img src="images/manual/results.jpg" width="540" height="237" alt="グランプリの結果">
