@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - TILT DRIFT</title>
+<meta name="description" content="TILT DRIFT の遊び方。画面の画像つきで、ボタンと傾け方、ドリフトとターボ、アイテム、レース中の画面の見方、設定を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+figure{margin:12px 0}
+figure img{display:block;width:100%;max-width:540px;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">TILT DRIFT の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>TILT DRIFT の遊び方</h1>
+<p>TILT DRIFT は、スマホをハンドルのように傾けて曲がり、左右 2 つのボタンで加速とドリフトをするカートレースです。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月9日）。画面はこれから変わることがあります。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに：タイトル</a></li>
+<li><a href="#control">ボタンと傾け方</a></li>
+<li><a href="#drift">ドリフトとターボ</a></li>
+<li><a href="#screen">レース中の画面の見方</a></li>
+<li><a href="#item">アイテムとトリック</a></li>
+<li><a href="#course">コース</a></li>
+<li><a href="#result">一時停止と結果</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに：タイトル</h2>
+<figure>
+<img src="images/manual/title.jpg" width="540" height="237" alt="タイトル画面">
+<figcaption><span class="n">1</span>グランプリ（CPU 8台） <span class="n">2</span>タイムアタック <span class="n">3</span>ドライバーを選ぶ <span class="n">4</span>設定 <span class="n">5</span>操作のまとめ</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>「グランプリ（CPU 8台）」：CPU の 8 台と 3 周で順位を競います</li>
+<li><span class="n">2</span>「タイムアタック」：1 人で 3 周を走ってタイムを縮めます。はじめからダッシュ用のロケットを 3 つ持っています。ベストの走りは「ゴースト」（半透明のカート）になって、次から一緒に走ります</li>
+<li><span class="n">3</span>「◀」「▶」で、動物のドライバー 9 人から選びます（見た目だけで、速さは同じです）</li>
+<li><span class="n">4</span>「設定」で、傾きの強さ・向き・音・言語を変えられます（<a href="#settings">8. 設定</a>）</li>
+<li><span class="n">5</span>操作のまとめです。右上には、タイムアタックのベストタイムが出ます</li>
+</ol>
+<p>タイトル画面の下のほうの「詳しい遊び方（Web ページ）」でこのページを、「DNGG-studio のほかのアプリ」でほかのアプリの一覧を、端末のブラウザで開きます。</p>
+<figure>
+<img src="images/manual/intro.jpg" width="540" height="237" alt="スタートの前の紹介">
+<figcaption>モードを選ぶと、コースの名前が出て、並んだカートの前から自分のカートの後ろへカメラが回り、カウントダウンが始まります。</figcaption>
+</figure>
+
+<h2 id="control">2. ボタンと傾け方</h2>
+<p>画面の左半分と右半分が、それぞれ大きなボタンです（下の角の丸い印は目印です。画面の左右どこを押してもかまいません）。</p>
+<table>
+<tr><th>操作</th><th>動き</th></tr>
+<tr><td>左右を両方押す</td><td>まっすぐ加速</td></tr>
+<tr><td>片方だけ押す</td><td>反対側へ曲がりながら加速（右を押すと左へ、左を押すと右へ）。止まっているときは、その場で向きを変えます</td></tr>
+<tr><td>スマホを傾ける</td><td>ハンドル。画面をハンドルのように回します。28° ほど傾けると曲がりきります</td></tr>
+<tr><td>片方を押して、同じ向きに傾ける</td><td>ドリフト（<a href="#drift">3. ドリフトとターボ</a>）</td></tr>
+<tr><td>何も押さない</td><td>アクセルを離して、だんだん遅くなります</td></tr>
+</table>
+<div class="tip">スタートのカウントダウンで、GO の直前に両方押すと「ロケットスタート！」。早く押しすぎると「エンスト…」で出遅れます。</div>
+
+<h2 id="drift">3. ドリフトとターボ</h2>
+<figure>
+<img src="images/manual/drift.jpg" width="540" height="237" alt="ドリフト中の表示">
+<figcaption><span class="n">1</span>ドリフト中の表示。★ の数とゲージが、たまり具合です</figcaption>
+</figure>
+<ol>
+<li>速く走っているときに、片方のボタンを押して、スマホも同じ向きに傾けると、カートが横すべりしてドリフトが始まります（例：右のボタン＋右に傾ける）</li>
+<li>ドリフトを続けると、タイヤの火花が青 → オレンジ → 紫と変わり、<span class="n">1</span>の ★ が増えます</li>
+<li>両方のボタンを押すか、ボタンを離すとドリフトが終わり、たまった分だけ加速します：★ 1 つで「ミニターボ！」、★★ で「スーパーターボ！」、★★★ で「ウルトラターボ！」</li>
+</ol>
+<figure>
+<img src="images/manual/turbo.jpg" width="540" height="237" alt="スーパーターボ">
+<figcaption>ドリフトを放した瞬間のスーパーターボ。カーブはドリフトで曲がると、まっすぐの道より速く抜けられます。</figcaption>
+</figure>
+
+<h2 id="screen">4. レース中の画面の見方</h2>
+<figure>
+<img src="images/manual/race-hud.jpg" width="540" height="237" alt="レース中の画面">
+<figcaption><span class="n">1</span>左のボタン <span class="n">2</span>右のボタン <span class="n">3</span>ハンドルの傾きと速さ <span class="n">4</span>アイテム <span class="n">5</span>周回とタイム <span class="n">6</span>順位 <span class="n">7</span>ミニマップ <span class="n">8</span>一時停止</figcaption>
+</figure>
+<ul>
+<li><span class="n">1</span><span class="n">2</span>押しているボタンは明るく光ります</li>
+<li><span class="n">3</span>ハンドルの絵が、今のスマホの傾きに合わせて回ります。下は速さ（km/h）。ブースト中はオレンジ色になります</li>
+<li><span class="n">4</span>持っているアイテム。アイテムボックスを取ると、ルーレットが回って決まります</li>
+<li><span class="n">5</span>何周目か（LAP 2/3 なら 3 周のうちの 2 周目）と、スタートからのタイム</li>
+<li><span class="n">6</span>今の順位（グランプリだけ）。タイムアタックでは、ここにベストタイムが出ます</li>
+<li><span class="n">7</span>コースの形と、みんなの位置。大きい白ふちの点が自分です。黄色の点線は近道です</li>
+<li><span class="n">8</span>押すと一時停止します</li>
+</ul>
+
+<h2 id="item">5. アイテムとトリック</h2>
+<p>道に浮かんでいる箱（アイテムボックス）に当たると、アイテムが 1 つもらえます。後ろの順位ほど、強いアイテムが出やすくなります。</p>
+<table>
+<tr><th>アイテム</th><th>はたらき</th></tr>
+<tr><td>ロケット</td><td>一気に加速します</td></tr>
+<tr><td>トリプルロケット</td><td>ロケットを 3 回使えます</td></tr>
+<tr><td>バブルミサイル</td><td>前のカートを追いかけて当たり、くるくる回します。下にフリックすると後ろへ撃ちます</td></tr>
+<tr><td>ネバネバスライム</td><td>道に置くと、踏んだカートが回ります。上にフリックで前へ投げ、下にフリックで後ろに置きます</td></tr>
+</table>
+<ul>
+<li>上にフリック（または画面のまん中をタップ）で前へ、下にフリックで後ろへ使います</li>
+<li>ジャンプ台で飛んでいるときに上にフリックすると「トリック！」。着地したときにブーストします</li>
+</ul>
+
+<h2 id="course">6. コース</h2>
+<p>コースは「サニーベイ・サーキット」（1 周 1290 m、3 周）。海辺 → 湖 → 風車の農場 → 花畑 → 谷 → 森をめぐります。</p>
+<ul>
+<li>道の上の矢印の板（ダッシュ板）を通ると加速します</li>
+<li>ジャンプ台は 5 つ。谷を飛びこえる大ジャンプは、遅いと谷に落ちてコースに戻されます</li>
+<li>道の外の草地・砂・花畑も走れますが、遅くなります。土の道は少しだけ遅くなります</li>
+<li>近道は 3 本（ミニマップの黄色の点線）。草地や林を抜けるので、ロケットを使うと速く抜けられます</li>
+<li>道の外で動けなくなったときは、しばらくすると自動でコースに戻ります</li>
+</ul>
+
+<h2 id="result">7. 一時停止と結果</h2>
+<p>レース中に右上の<span class="n">8</span>（<a href="#screen">4.</a> の画像）を押すと一時停止します。「つづける」でレースに戻り、「やり直す」で同じモードを最初から、「タイトルへ」でタイトルに戻ります。</p>
+<figure>
+<img src="images/manual/results.jpg" width="540" height="237" alt="グランプリの結果">
+<figcaption><span class="n">1</span>順位とタイム <span class="n">2</span>もう一度 <span class="n">3</span>タイトルへ</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>グランプリでは、全員の順位とゴールのタイムが出ます。タイムアタックでは、タイムと各周のタイム、ベストタイムが出ます（ベストを縮めると「ベスト更新！」）</li>
+<li><span class="n">2</span>「もう一度」で同じモードをもう一度走ります</li>
+<li><span class="n">3</span>「タイトルへ」でタイトルに戻ります</li>
+</ol>
+<p class="note">「もう一度」「タイトルへ」を押したとき、何レースかに 1 回、全画面の広告が出ます。広告は右上の × などで閉じられます。レースの途中には出ません。</p>
+
+<h2 id="settings">8. 設定</h2>
+<figure>
+<img src="images/manual/settings.jpg" width="540" height="237" alt="設定の画面">
+<figcaption><span class="n">1</span>傾きの強さ <span class="n">2</span>傾きを反対に <span class="n">3</span>音 <span class="n">4</span>言語 <span class="n">5</span>いまの傾き <span class="n">6</span>もどる</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>「−」「＋」で、傾けたときの曲がりやすさを変えます（0.5〜2.5）。少し傾けただけで曲がりすぎるときは小さく、大きく傾けないと曲がらないときは大きくします</li>
+<li><span class="n">2</span>押すたびに「ふつう」と「反対」が入れ替わります。傾けた向きと逆に曲がるときは「反対」にします</li>
+<li><span class="n">3</span>音楽と効果音の「あり」「なし」</li>
+<li><span class="n">4</span>画面の言語を選びます（下の画像）</li>
+<li><span class="n">5</span>今のスマホの傾きの角度です。画面をハンドルのように回して、数字が変わるかを確かめられます</li>
+<li><span class="n">6</span>「もどる」でタイトルに戻ります</li>
+</ol>
+<figure>
+<img src="images/manual/language.jpg" width="540" height="237" alt="言語の一覧">
+<figcaption><span class="n">1</span>「自動（端末の言語）」を選ぶと、スマホの言語に合わせます（はじめはこれです）。ほかに 12 の言語から選べます</figcaption>
+</figure>
+<p>欧州など、広告の同意が必要な地域では、設定に「広告の同意の設定」のボタンが出て、同意の内容を変えられます。設定の「プライバシーポリシー」で、このアプリのプライバシーポリシーを開きます。</p>
+
+<h2 id="faq">9. よくある質問</h2>
+<h3>曲がりすぎる・曲がらない</h3>
+<p>設定の「傾きの強さ」を変えてください。逆に曲がるときは「傾きを反対に」を「反対」にします。</p>
+<h3>ドリフトが始まらない</h3>
+<p>ゆっくり走っているときは、ドリフトになりません。速く走りながら、片方のボタンを押して、スマホも同じ向きに傾けてください。片方のボタンだけでは、曲がるだけでドリフトにはなりません。</p>
+<h3>データはどこに保存されますか</h3>
+<p>設定とベストタイム・ゴーストは、スマホの中のこのアプリ専用の場所にだけ保存されます。アプリを削除すると消えます。運営者が集めることはありません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<h3>インターネットは必要ですか</h3>
+<p>いりません。インターネットにつながっているときだけ、広告が出ます。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="tilt-drift" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
