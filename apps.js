@@ -197,6 +197,15 @@
       }
     },
     {
+      id: 'flick-spell', category: 'game', icon: true, manual: true,
+      shots: [], enShots: false,
+      name: { ja: 'FLICK SPELL 〜言霊の門〜', en: 'FLICK SPELL: Gate of Kotodama' },
+      desc: {
+        ja: '敵の頭上の言葉をフリック入力で打って倒す、主人公視点のアクション。声を奪われた街で妹を探す全 7 章。',
+        en: 'Defeat enemies by flick-typing the words above their heads in a 7-chapter first-person action story.'
+      }
+    },
+    {
       id: 'eiken', category: 'study', icon: true, manual: true,
       shots: [['1', 'ホーム', 'Home'], ['2', '単語', 'Vocabulary'], ['3', '筆記と解説', 'Reading and explanations'], ['4', 'リスニング', 'Listening']], enShots: true,
       name: { ja: '英検トレーナー', en: 'Eiken Trainer' },
