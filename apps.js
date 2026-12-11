@@ -179,12 +179,12 @@
       }
     },
     {
-      id: 'sky-license', category: 'game', icon: false, manual: true,
+      id: 'sky-license', category: 'game', icon: true, manual: true,
       shots: [['1', '軽飛行機', 'Light plane'], ['2', 'スカイダイビング', 'Skydiving'], ['3', 'ロケットベルト', 'Rocket belt'], ['4', '課題を選ぶ', 'Missions']], enShots: false,
       name: { ja: 'スカイライセンス', en: 'Sky License' },
       desc: {
-        ja: 'スマホを向けて・傾けて空を飛ぶ。教官といっしょに、軽飛行機・スカイダイビング・ロケットベルトのライセンスを取る 3D ゲーム。',
-        en: 'Point and tilt your phone to fly, and earn sky licenses in light plane, skydiving and rocket belt with your instructors.'
+        ja: 'スマホを向けて・傾けて空を飛ぶ。教官といっしょに、軽飛行機・スカイダイビング・ロケットベルト・パラグライダー・ハンググライダーで空のライセンスを取る 3D ゲーム。',
+        en: 'Point and tilt your phone to fly, and earn sky licenses with your instructors in a light plane, skydiving, rocket belt, paraglider and hang glider.'
       }
     },
     {
