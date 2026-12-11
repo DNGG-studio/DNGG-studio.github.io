@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - スカイライセンス</title>
+<meta name="description" content="スカイライセンスの遊び方。画面の画像つきで、スマホの向け方・傾け方とボタン、軽飛行機・スカイダイビング・ロケットベルトのこつ、採点とライセンス、設定を説明します。">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+figure{margin:12px 0}
+figure img{display:block;width:100%;max-width:540px;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.scroll{overflow-x:auto}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+</style>
+</head>
+<body>
+<p><a href="./">スカイライセンス の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>スカイライセンス の遊び方</h1>
+<p>スカイライセンスは、スマホを向けたり傾けたりして空を飛び、教官といっしょに空のライセンス（免許）を取っていくゲームです。種目は軽飛行機・スカイダイビング・ロケットベルトの 3 つで、A 級と B 級があります。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月11日）。画面はこれから変わることがあります。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに：タイトルと教官</a></li>
+<li><a href="#select">課題を選ぶ・級の開き方</a></li>
+<li><a href="#control">スマホの持ち方と、どの種目でも使うボタン</a></li>
+<li><a href="#plane">軽飛行機</a></li>
+<li><a href="#dive">スカイダイビング</a></li>
+<li><a href="#rocket">ロケットベルト</a></li>
+<li><a href="#score">採点とライセンス</a></li>
+<li><a href="#pause">ひと休み（一時停止）</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに：タイトルと教官</h2>
+<figure>
+<img src="images/manual/title.jpg" width="540" height="270" alt="タイトル画面">
+<figcaption><span class="n">1</span>「はじめる」でゲームを始めます。<span class="n">2</span>「遊び方」で、操作と採点の説明が見られます。<span class="n">3</span>「設定」で、傾きの感度や音の大きさを変えられます。</figcaption>
+</figure>
+<p>はじめて「はじめる」を押すと、A 級の教官のナギ教官が待っています。会話は画面をタップすると進みます。右上の「とばす」で飛ばせます。</p>
+<figure>
+<img src="images/manual/meet.jpg" width="540" height="270" alt="ナギ教官との出会い">
+<figcaption>A 級を教えてくれるナギ教官。A 級のライセンスを取ると、B 級を教えるハヤテ教官（ナギ教官の師匠）を紹介してくれます。</figcaption>
+</figure>
+<p>タイトルの「遊び方」では、流れ・種目ごとの操作・採点を、タブで切りかえて見られます。飛んでいる途中でも、ひと休みの画面から開けます。</p>
+<figure>
+<img src="images/manual/help0.jpg" width="540" height="270" alt="遊び方の画面">
+<figcaption>アプリの中の遊び方の画面。上のタブで「流れ」「軽飛行機」「スカイダイビング」「ロケットベルト」「採点」を切りかえます。</figcaption>
+</figure>
+
+<h2 id="select">2. 課題を選ぶ・級の開き方</h2>
+<p>課題は 3 種目 × 2 級の 6 つです。A 級（昼・風なし）から始めます。</p>
+<figure>
+<img src="images/manual/select.jpg" width="540" height="270" alt="課題を選ぶ画面">
+<figcaption>課題を選ぶ画面。上の段が A 級、下の段が B 級です。A 級のライセンスを取るまで、B 級は灰色で選べません（「A 級ライセンスを取ると開きます」と出ます）。左には 3 種目の合計点と合格点が出ます。</figcaption>
+</figure>
+<p>課題を押すと、教官の説明が出ます。こつと配点・風を読んだら、<strong>遊びやすい角度でスマホを持ってから</strong>「この向きでスタート」を押します。そのときのスマホの向きが「正面」になります。</p>
+<figure>
+<img src="images/manual/brief.jpg" width="540" height="270" alt="課題の説明の画面">
+<figcaption>課題の説明。教官のこつ・配点・風が出ます。「この向きでスタート」で飛び始めます。</figcaption>
+</figure>
+
+<h2 id="control">3. スマホの持ち方と、どの種目でも使うボタン</h2>
+<p>スマホを横に持ち、両手の親指で左右の大きなボタンを押します。<strong>スマホを向けた方・傾けた方へ</strong>、飛行機や人が向きを変えます。上を向くと上へ、下を向くと下へ（設定で逆にもできます）。</p>
+<figure>
+<img src="images/manual/plane.jpg" width="540" height="270" alt="飛んでいるときの画面">
+<figcaption><span class="n">1</span><span class="n">2</span> 左右の親指のボタン（種目ごとに違います）。<span class="n">3</span>「正面合わせ」：今のスマホの向きを正面にします。持ち方を変えたときに押します。<span class="n">4</span>「視点」：見る向きを変えます（真下も見られます）。<span class="n">5</span>「II」：ひと休み。<span class="n">6</span> レーダー：上が進む向き。黄色の点が次のリング、赤い点が的、矢印が風の向きです。</figcaption>
+</figure>
+<ul>
+<li>画面の中の黄色い印が、次に通るリングです。画面の外にあるときは、ふちに矢印が出ます。</li>
+<li>左上の丸は、リングを通った数です（金色＝通った）。</li>
+<li>下の真ん中の小さな黄色い点は、今の傾きの目安です。</li>
+<li>傾けても効きが弱い・強いときは、設定の「傾きの感度」で変えられます。</li>
+</ul>
+
+<h2 id="plane">4. 軽飛行機</h2>
+<p>A 級はリングを 5 つ通って入り江の先の滑走路に着陸、B 級は自分で離陸して島を一周（リング 10）し、同じ滑走路に戻ります。</p>
+<ul>
+<li><span class="n">2</span>「出力＋」：押している間、エンジンの力が上がって速くなります。</li>
+<li><span class="n">1</span>「出力−」：速さを落とします。地面に降りたら、押し続けるとブレーキになります。</li>
+<li>速さが時速 65 km より遅くなると失速して落ちます（「失速！」と出ます）。出力を上げて、少し下を向いてください。</li>
+<li>着陸の前に速さを時速 100 km くらいに落とし、地面の近くで少し上を向くと、ふわりと降りられます。</li>
+<li>B 級は横風があります。滑走路の中心線に合わせ続けてください。</li>
+</ul>
+<figure>
+<img src="images/manual/help1.jpg" width="540" height="270" alt="遊び方の軽飛行機のタブ">
+<figcaption>アプリの中の遊び方の「軽飛行機」のタブ。ボタンの働きと、課題ごとの配点が出ます。</figcaption>
+</figure>
+
+<h2 id="dive">5. スカイダイビング</h2>
+<p>空の上から飛び降り、リング（A 級は 3、B 級は小さめの 5）をくぐって、草地の的の真ん中に降ります。</p>
+<ul>
+<li>スマホを傾けた方へ流れます。下を向くと前へ進みます。体の向きは変わらないので、傾け続ければその方向へまっすぐ進みます。</li>
+<li>高度 500 m より下で、パラシュートを開けます。310 m あたりで合図が出ます。</li>
+</ul>
+<figure>
+<img src="images/manual/dive.jpg" width="540" height="270" alt="自由落下の画面">
+<figcaption><span class="n">1</span>「パラシュート」：高度 500 m より下で押すと開きます（それより上では「500 m から」と出て押せません）。</figcaption>
+</figure>
+<figure>
+<img src="images/manual/chute.jpg" width="540" height="270" alt="パラシュートを開いたあとの画面">
+<figcaption><span class="n">1</span>「フレア」：パラシュートを開いたあとに出ます。着地の直前に押すと、ふわりと止まれます。押せる長さは、ボタンの上の黄色い線で分かります。</figcaption>
+</figure>
+<div class="tip">的が真下に来たら、回りながら高さを落とすと合わせやすくなります。B 級は風で流されるので、風上から的に近づき、風に向かって降りるとやわらかく止まれます。</div>
+
+<h2 id="rocket">6. ロケットベルト</h2>
+<p>背中のロケットで飛び、リング（A 級は 3、B 級は 5）を通って、海に浮かぶ的（B 級は沖のやぐらの上）に降ります。</p>
+<figure>
+<img src="images/manual/rocket.jpg" width="540" height="270" alt="ロケットベルトの画面">
+<figcaption><span class="n">1</span>「弱噴射」：高さを保つくらいの力。<span class="n">2</span>「強噴射」：強く噴いて上がります。燃料は下の「燃料」で分かり、なくなると噴射できません。</figcaption>
+</figure>
+<ul>
+<li>下を向くと前へ進み、上を向くとブレーキです。止まるまでに時間がかかるので、早めにブレーキをかけてください。</li>
+<li>「視点」で真下を見ると、的に合わせやすくなります。</li>
+<li>ロケットベルトは、リングを通り残すと 1 個につき 5 点引かれます。</li>
+</ul>
+
+<h2 id="score">7. 採点とライセンス</h2>
+<p>飛んでいる間、教官が無線で声をかけてくれます（速さ・高さ・的からのずれなどを見て、注意したりほめたりします）。</p>
+<figure>
+<img src="images/manual/radio.jpg" width="540" height="237" alt="教官の無線">
+<figcaption>画面の上に教官の無線が出ます。</figcaption>
+</figure>
+<p>点は、<strong>足や車輪が最初についた所</strong>で決まります（そのあと少し転がったり走ったりしても、点は変わりません）。どの課題も 100 点満点で、課題ごとに一番よい点が残ります。</p>
+<figure>
+<img src="images/manual/result.jpg" width="540" height="237" alt="採点の画面">
+<figcaption>採点の画面。項目ごとの点と合計、教官の講評、3 種目の合計と合格までの点が出ます。</figcaption>
+</figure>
+<div class="scroll">
+<table>
+<tr><th>課題</th><th>着地の正確さ</th><th>進入の角度・着地のやわらかさ</th><th>リング</th><th>時間</th></tr>
+<tr><td>A 級 軽飛行機</td><td>50</td><td>20（角度）</td><td>10</td><td>20（56 秒まで満点）</td></tr>
+<tr><td>A 級 スカイダイビング</td><td>70</td><td>10</td><td>20</td><td>―</td></tr>
+<tr><td>A 級 ロケットベルト</td><td>70</td><td>10</td><td>通り残し 1 個 −5</td><td>20（75 秒まで満点）</td></tr>
+<tr><td>B 級 軽飛行機</td><td>30</td><td>20（角度）</td><td>40</td><td>10（185 秒まで満点）</td></tr>
+<tr><td>B 級 スカイダイビング</td><td>70</td><td>10</td><td>20</td><td>―</td></tr>
+<tr><td>B 級 ロケットベルト</td><td>70</td><td>10</td><td>通り残し 1 個 −5</td><td>20（95 秒まで満点）</td></tr>
+</table>
+</div>
+<ul>
+<li>スカイダイビングとロケットベルトは、的の中心から 1.5 m までなら着地が満点、45 m 離れると 0 点です。</li>
+<li>海を動いている「はしけ」に降りると、ほかに関係なく 100 点です（スカイダイビングとロケットベルト）。</li>
+<li>墜落と、ロケットベルトの着水は失敗（0 点）です。スカイダイビングで海に降りると、着地の点が 0 点になります。</li>
+</ul>
+<figure>
+<img src="images/manual/help4.jpg" width="540" height="270" alt="遊び方の採点のタブ">
+<figcaption>アプリの中の遊び方の「採点」のタブ。配点の表と、点の計算の見本が出ます。</figcaption>
+</figure>
+<p><strong>3 種目の最高点の合計が、A 級は 210 点、B 級は 230 点</strong>に届くと、教官がライセンスを渡してくれます。ライセンスには担当の教官・取った日・3 種目の点が入り、課題を選ぶ画面の「ライセンスを見る」でいつでも見られます。A 級のライセンスを取ると、B 級が開きます。</p>
+<figure>
+<img src="images/manual/license.jpg" width="540" height="270" alt="ライセンスの画面">
+<figcaption>ライセンス。担当の教官と取った日、3 種目の点が入ります。</figcaption>
+</figure>
+
+<h2 id="pause">8. ひと休み（一時停止）</h2>
+<p>飛んでいる途中で左上の「II」を押すと止まります。止めている間は時間を数えません。</p>
+<figure>
+<img src="images/manual/pause.jpg" width="540" height="270" alt="ひと休みの画面">
+<figcaption>「つづける」で再開します（そのときの向きが正面になります）。「最初からやり直す」「設定」「課題を選ぶ」のほか、<span class="n">1</span>「遊び方」で操作の説明を見られます。</figcaption>
+</figure>
+
+<h2 id="settings">9. 設定</h2>
+<p>タイトル・課題を選ぶ画面・ひと休みの画面の「設定」から開きます。</p>
+<figure>
+<img src="images/manual/settings.jpg" width="540" height="270" alt="設定の画面">
+<figcaption>設定の画面。<span class="n">1</span>「詳しい遊び方（Web ページ）」でこのページを開きます。<span class="n">2</span>「DNGG-studio のほかのアプリ」で、ほかのアプリの一覧を開きます。<span class="n">3</span>「プライバシーポリシー」を開きます。どれも端末のブラウザで開きます。</figcaption>
+</figure>
+<table>
+<tr><th>項目</th><th>できること</th></tr>
+<tr><td>傾きの感度</td><td>スマホを傾けたときの効き方（50〜200%）</td></tr>
+<tr><td>左右の操作</td><td>「向ける＋傾ける」「向けるだけ」「傾けるだけ」から選ぶ（ジャイロのない端末は傾けるだけ）</td></tr>
+<tr><td>上下の操作</td><td>「上を向くと上へ」か、逆の「操縦かん」</td></tr>
+<tr><td>効果音・音楽</td><td>それぞれの大きさ（0% で鳴らない）。端末の音量やマナーモードの設定も効きます</td></tr>
+<tr><td>海の映りこみ</td><td>「なし」にすると動きが軽くなります</td></tr>
+</table>
+
+<h2 id="faq">10. よくある質問</h2>
+<h3>まっすぐ持っているのに曲がってしまいます</h3>
+<p>飛んでいる画面の「正面合わせ」を押すと、今のスマホの向きが正面になります。寝転んだり持ち方を変えたりしたときに押してください。</p>
+<h3>B 級が選べません</h3>
+<p>A 級の 3 種目の最高点の合計が 210 点に届き、A 級のライセンスを受け取ると開きます。</p>
+<h3>データはどこに保存されますか</h3>
+<p>設定と、課題ごとの最高点・ライセンスは、スマホの中のこのアプリ専用の場所にだけ保存されます。アプリを削除すると消えます。運営者が集めることはありません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<h3>インターネットは必要ですか</h3>
+<p>いりません。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="sky-license" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
