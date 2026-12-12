@@ -224,6 +224,15 @@
       }
     },
     {
+      id: 'ant-nest-watch', category: 'game', icon: true, manual: true,
+      shots: [['1', '部屋で子どもを育てる', 'Raising brood in a chamber'], ['2', '巣の断面', 'Nest cross-section'], ['3', '巣のステータス', 'Nest status'], ['4', 'えさ・天気・天敵', 'Food, weather and enemies']], enShots: true,
+      name: { ja: 'アリの巣ウォッチ', en: 'Ant Nest Watch' },
+      desc: {
+        ja: 'アリの種類をえらぶと、アリが自分で巣を掘り広げていく。季節・天気・重力つきの観察ケース。',
+        en: 'Pick an ant species and watch the colony dig its own nest through seasons, weather and gravity.'
+      }
+    },
+    {
       id: 'flick-spell', category: 'game', icon: true, manual: true,
       shots: [], enShots: false,
       name: { ja: 'FLICK SPELL 〜言霊の門〜', en: 'FLICK SPELL: Gate of Kotodama' },
