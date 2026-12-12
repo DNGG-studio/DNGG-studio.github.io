@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - ひなたスコープ</title>
+<meta name="description" content="ひなたスコープの使い方。画面の画像つきで、はじめの許可、画面の見方、日時と一年の再生、空と建物の境目の直し方、一周撮影とパノラマ、置いてみる、一年の結果、方位の合わせ方、地点、設定を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:250px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">ひなたスコープ の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>ひなたスコープ の使い方</h1>
+<p>ひなたスコープは、カメラを向けた先に一年の太陽の通り道を重ねて、ソーラーパネル・家庭菜園・植木鉢・洗濯物などを置く場所に、いつ日が当たるのか、周りの建物で日陰にならないのかを確かめるアプリです。インターネットにはつながず、アカウントの登録も要りません。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 1.0.0 の画面に合わせています（2026年12月12日）。画面はこれから変わることがあります。画像はエミュレータで撮った見本で、部屋の中の映像に通り道を重ねています（本当は外や窓から空に向けて使います）。</p>
+<div class="warn">太陽を直接目で見ないでください。画面の中の太陽を見て使います。</div>
+
+<ol class="toc">
+<li><a href="#start">はじめに：カメラと位置情報の許可</a></li>
+<li><a href="#screen">画面の見方</a></li>
+<li><a href="#style">見せ方を変える（自然な光・線・光＋線）</a></li>
+<li><a href="#time">日時を変える・一年を再生</a></li>
+<li><a href="#skyline">空と建物の境目を直す</a></li>
+<li><a href="#pano">一周撮影とパノラマ</a></li>
+<li><a href="#place">置いてみる</a></li>
+<li><a href="#report">一年の結果とソーラーパネルの向き</a></li>
+<li><a href="#calibrate">方位を太陽で合わせる</a></li>
+<li><a href="#sites">地点を保存する・切り替える</a></li>
+<li><a href="#settings">設定と使い方の画面</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに：カメラと位置情報の許可</h2>
+<p>はじめて開くと、アプリの説明と、カメラ・位置情報を何に使うかが出ます。</p>
+<ol>
+<li>「はじめる」を押します</li>
+<li>カメラの許可を聞かれるので「アプリの使用時のみ」を押します。カメラは映像に太陽の通り道を重ねることと、空と建物の境目を見分けることに使います。写真は端末の外に送りません</li>
+<li>位置情報の許可を聞かれるので「正確な位置」を選んで「アプリの使用時のみ」を押します。その場所の太陽の位置を計算するために使います</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/intro.jpg" width="540" height="1200" loading="lazy" alt="はじめの画面。アプリの説明と「はじめる」のボタン"><figcaption>「はじめる」を押します</figcaption></figure>
+<figure><img src="images/manual/perm-camera.jpg" width="540" height="1200" loading="lazy" alt="カメラの許可のダイアログ"><figcaption>カメラは「アプリの使用時のみ」を押します</figcaption></figure>
+<figure><img src="images/manual/perm-location.jpg" width="540" height="1200" loading="lazy" alt="位置情報の許可のダイアログ"><figcaption><span class="n">1</span>「正確な位置」を選び、<span class="n">2</span>「アプリの使用時のみ」を押します</figcaption></figure>
+</div>
+<div class="tip">カメラを許可しないと始められません。あとから許可するときは、案内の「設定を開く」から、端末の設定でカメラを許可してください。位置情報を許可しないときは、<a href="#sites">地点</a>で緯度・経度を手で入れて使えます。</div>
+
+<h2 id="screen">2. 画面の見方</h2>
+<p>置きたい場所に立って、空の方にカメラを向けます。端末を向けた方向に合わせて、太陽の通り道が動きます。</p>
+<div class="figs">
+<figure><img src="images/manual/ar-main.jpg" width="540" height="1200" loading="lazy" alt="カメラの画面。上に状態、中に照準、下にボタンと時刻"><figcaption><span class="n">1</span>いまの状態と太陽の向き、<span class="n">2</span>照準、<span class="n">3</span>操作のボタン、<span class="n">4</span>日時の操作</figcaption></figure>
+<figure><img src="images/manual/ar-detail.jpg" width="540" height="1200" loading="lazy" alt="上の欄をタップして、日の出・日の入りとパネルの向きを出したところ"><figcaption>上の欄をタップすると、地点の名前・日の出と日の入り・いまのパネルの向きが出ます</figcaption></figure>
+</div>
+<ul>
+<li><span class="n">1</span> 上の欄：「☀ 日なた」「☁ 日陰（周りの建物など）」「☁ 日陰（置いたもの）」「🌙 太陽は沈んでいます」のどれかと、太陽の向き・高さ、照準の向き・高さ。<strong>タップで詳しく</strong>すると、日の出・日の入りの時刻と「いま太陽に正面を向けるなら」のパネルの傾き・向きが出ます</li>
+<li>黄色の太い線：選んだ日の太陽の通り道。数字は時刻（端末の時刻）です。オレンジが夏至、緑が春分・秋分、青が冬至の通り道です</li>
+<li>通り道が<strong>灰色の点線</strong>になっている時刻は、建物などに遮られて日陰になります</li>
+<li>水色の線：空と建物の境目（自動で読み取ったもの）。桃色の線は手で直した境目、紫の形は<a href="#place">置いてみたもの</a>です</li>
+<li><span class="n">2</span> 照準：画面の真ん中。照準の向きは上の欄に出ます。<a href="#place">置いてみる</a>・<a href="#calibrate">合わせる</a>・<a href="#pano">一周撮影</a>で使います。太陽が画面の外にあるときは、太陽のある方向に矢印が出ます</li>
+<li><span class="n">3</span> ボタン：見せ方・「合わせる」・「境目を直す」・「置いてみる」・「一周撮影」・「パノラマ」（一周撮影のあと）・「一年の結果」・「地点」・「設定」</li>
+<li><span class="n">4</span> 日時：「いま」「日時を決める」「一年を再生」の切り替えと、日付・時刻のつまみ（<a href="#time">4.</a>）</li>
+</ul>
+
+<h2 id="style">3. 見せ方を変える（自然な光・線・光＋線）</h2>
+<p>左下のボタンを押すたびに、「光＋線」→「自然な光」→「線」の順に見せ方が変わります。</p>
+<ul>
+<li><strong>自然な光</strong>：太陽の光の輪と光の筋で見せます。日陰の時刻は画面が青く暗くなります</li>
+<li><strong>線</strong>：通り道と、太陽から照準への点線だけで見せます。細かい時刻を読むときに</li>
+<li><strong>光＋線</strong>：両方を重ねます（はじめはこれです）</li>
+</ul>
+<div class="figs">
+<figure><img src="images/manual/style-natural.jpg" width="540" height="1200" loading="lazy" alt="自然な光の見せ方"><figcaption>「自然な光」。ボタンを押すと次の見せ方に変わります</figcaption></figure>
+<figure><img src="images/manual/style-lines.jpg" width="540" height="1200" loading="lazy" alt="線の見せ方"><figcaption>「線」。通り道と時刻が見やすくなります</figcaption></figure>
+</div>
+
+<h2 id="time">4. 日時を変える・一年を再生</h2>
+<p>下の欄で、どの日時の太陽を出すかを決めます。</p>
+<ul>
+<li><strong>いま</strong>：いまの日時の太陽です</li>
+<li><strong>日時を決める</strong>：「日付」「時刻」のつまみを左右に動かして、好きな日時にします。「今日」「夏至」「春分・秋分」「冬至」で、その日にすぐ移れます</li>
+<li><strong>一年を再生</strong>：一年の太陽の動きを早送りで見られます</li>
+</ul>
+<div class="figs">
+<figure><img src="images/manual/ar-season.jpg" width="540" height="1200" loading="lazy" alt="日時を決めるの操作。冬至の正午に合わせたところ"><figcaption>「日時を決める」で、<span class="n">1</span>「今日」<span class="n">2</span>「夏至」<span class="n">3</span>「春分・秋分」<span class="n">4</span>「冬至」に移るか、<span class="n">5</span>日付・時刻のつまみを動かします（画像は冬至の正午）</figcaption></figure>
+<figure><img src="images/manual/year-play.jpg" width="540" height="1200" loading="lazy" alt="一年を再生の操作"><figcaption><span class="n">1</span>「一年を再生」にして、<span class="n">2</span>「▶ 再生」「❚❚ 止める」、<span class="n">3</span>速さ、<span class="n">4</span>「一日ずつ通す」か「毎日同じ時刻」を選びます。<span class="n">5</span>のつまみで日付を動かせます</figcaption></figure>
+</div>
+<ul>
+<li>速さは「1 秒で 2 日」「1 秒で 6 日」「1 秒で 15 日」「1 秒で 30 日」から選びます</li>
+<li><strong>一日ずつ通す</strong>：一日の朝から夕方までを順に通します。太陽がどこを通るかが分かります</li>
+<li><strong>毎日同じ時刻</strong>：毎日同じ時刻の太陽を並べて見せます。季節で太陽の高さが変わる様子が分かります</li>
+</ul>
+
+<h2 id="skyline">5. 空と建物の境目を直す</h2>
+<p>アプリは、端末を止めているときにカメラの映像から空と建物・木の境目（水色の線）を読み取り、境目より下の太陽を「日陰」と判断します。空の色や光の具合で読み違えることがあるので、ずれている所は指でなぞって直します。直した境目（桃色）は、自動の読み取りや一周撮影で上書きされません。</p>
+<ol>
+<li>直したい方向にカメラを向けて「境目を直す」を押します。映像と向きが止まります</li>
+<li>「なぞる」が選ばれた状態で、本当の境目（建物や木の上の端）を指で横になぞります。なぞった所が桃色の線になり、その高さに直ります</li>
+<li>境目を消したい所は「消す」を選んでから、その所を横になぞります</li>
+<li>まちがえたら「元に戻す」で一つ前に戻ります（かっこの数字は戻せる回数）</li>
+<li>別の方向を直すときは「画面を動かす」で映像を動かし、向けてから「画面を止める」で止めます</li>
+<li>終わったら「完了」を押します</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/edit-1.jpg" width="540" height="1200" loading="lazy" alt="境目を直すモードのボタン"><figcaption><span class="n">1</span>「なぞる」<span class="n">2</span>「消す」<span class="n">3</span>「元に戻す」<span class="n">4</span>「画面を動かす」（止めるときは「画面を止める」）<span class="n">5</span>「完了」</figcaption></figure>
+<figure><img src="images/manual/edit-2.jpg" width="540" height="1200" loading="lazy" alt="指でなぞって桃色の境目を引いたところ"><figcaption>指で横になぞると、その高さに桃色の境目が引かれます。境目より下にはうすく色がつきます</figcaption></figure>
+<figure><img src="images/manual/edit-3.jpg" width="540" height="1200" loading="lazy" alt="消すでなぞった所の境目が消えたところ"><figcaption><span class="n">1</span>「消す」を選んで<span class="n">2</span>の所をなぞると、そこの境目が消えます</figcaption></figure>
+</div>
+<div class="tip">境目の線を画面に出したくないときは、設定の「空と建物の境目を表示」を切ります。自動の読み取りそのものを止めるときは「建物を自動で見分ける」を切ります（<a href="#settings">11.</a>）。</div>
+
+<h2 id="pano">6. 一周撮影とパノラマ</h2>
+<p>「一周撮影」で周り全体を撮ると、全部の方向の境目がまとめて分かり、あとから「パノラマ」でカメラを向けずに日当たりを確かめられます。</p>
+<ol>
+<li>置きたい場所に立って「一周撮影」を押します</li>
+<li>画面に丸い印が出ます。その場で体ごと回りながら、照準を丸い印に合わせて止めます。印が緑になり、自動で撮れます（下の段 12 か所・上の段 8 か所）</li>
+<li>撮った数は上の「撮影 ○ / 20」に、撮れた絵は下の帯に出ます。半分ほど撮ると「完了」が押せるようになります</li>
+<li>「完了」を押すと、パノラマから空と建物の境目を読み取り、「パノラマで確かめる」の画面になります</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/pano-1.jpg" width="540" height="1200" loading="lazy" alt="一周撮影の画面。丸い印と照準"><figcaption><span class="n">1</span>丸い印に<span class="n">2</span>照準を合わせて止めると、自動で撮ります。<span class="n">3</span>は撮った数です</figcaption></figure>
+<figure><img src="images/manual/pano-2.jpg" width="540" height="1200" loading="lazy" alt="一周撮影の途中。下にパノラマの帯"><figcaption><span class="n">1</span>撮った数、<span class="n">2</span>撮れたパノラマの帯。半分ほど撮ると<span class="n">3</span>「完了」が押せます</figcaption></figure>
+</div>
+<h3>パノラマで確かめる</h3>
+<p>一周撮影のあとは、カメラの画面に「パノラマ」のボタンが出ます。押すと、撮ったパノラマに通り道を重ねて見られます。横になぞると向きが変わります。下の日時の操作は、カメラの画面と同じです。</p>
+<div class="figs">
+<figure><img src="images/manual/ar-pano-button.jpg" width="540" height="1200" loading="lazy" alt="カメラの画面にパノラマのボタンが出たところ"><figcaption>一周撮影のあとは「パノラマ」のボタンが出ます</figcaption></figure>
+<figure><img src="images/manual/pano-view.jpg" width="540" height="1200" loading="lazy" alt="パノラマで確かめる画面"><figcaption><span class="n">1</span>線の色の見本、<span class="n">2</span>「境目を直す」、<span class="n">3</span>「境目を消す」（この地点で測った境目をすべて消す）、<span class="n">4</span>「一年の結果」</figcaption></figure>
+<figure><img src="images/manual/pano-edit.jpg" width="540" height="1200" loading="lazy" alt="パノラマの上で境目を指でなぞって直したところ"><figcaption>「境目を直す」を押してから、<span class="n">1</span>本当の境目を指でなぞると、その高さに直ります。終わったら<span class="n">2</span>「完了」</figcaption></figure>
+</div>
+<div class="tip">撮るときは、端末をなるべく同じ場所で回すときれいにつながります。急に動かすと撮れません。照準を印に合わせたら、少し止めてください。</div>
+
+<h2 id="place">7. 置いてみる</h2>
+<p>物置・木・塀などを置いたら日陰になるかを、箱の形で試せます。置いたものは紫の形で表示され、日陰の判定と<a href="#report">一年の結果</a>の計算に入ります。</p>
+<ol>
+<li>置きたい方向に照準を向けて「置いてみる」を押します</li>
+<li>名前を入れ、「向き」「距離」「幅」「高さ」のつまみで大きさを決めます。高さは目（カメラ）の高さより上の分です</li>
+<li>「保存」を押します</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/place-1.jpg" width="540" height="1200" loading="lazy" alt="置いてみるのダイアログ"><figcaption><span class="n">2</span>名前を入れ、<span class="n">3</span>向き・距離・幅・高さを決めて、<span class="n">1</span>「保存」を押します</figcaption></figure>
+<figure><img src="images/manual/place-2.jpg" width="540" height="1200" loading="lazy" alt="置いたものが紫の形で表示されたところ"><figcaption>置いたものは紫の形で出ます。冬至の通り道が隠れて、灰色の点線になっています</figcaption></figure>
+</div>
+<p>置いたものを直す・消すときは、<a href="#report">一年の結果</a>の下の「置いてみたもの」から、そのものを押します（ダイアログの「削除」で消せます）。</p>
+
+<h2 id="report">8. 一年の結果とソーラーパネルの向き</h2>
+<p>「一年の結果」を押すと、測った境目と置いたものをもとに、その場所の一年の日当たりを計算します。境目をまだ測っていない向きは、遮るものがないとして計算します（上の「測った向き」で、何度分を測ったかが分かります）。</p>
+<div class="figs">
+<figure><img src="images/manual/report-1.jpg" width="540" height="1200" loading="lazy" alt="一年の日当たりの画面の上の部分"><figcaption><span class="n">1</span>一年で日が当たる時間と割合、<span class="n">2</span>月と時刻ごとの日当たり（各月 15 日）、<span class="n">3</span>月ごとの一日の日照時間</figcaption></figure>
+<figure><img src="images/manual/report-2.jpg" width="540" height="1200" loading="lazy" alt="一年の日当たりの画面の下の部分。ソーラーパネルの向きの目安と置いてみたもの"><figcaption><span class="n">3</span>パネルの傾き・向き、<span class="n">4</span>年間の発電の目安・日陰で減る分・いちばん良い向き、<span class="n">1</span>「この向きにする」、<span class="n">5</span>置いてみたもの、<span class="n">2</span>「置いてみるものを足す」</figcaption></figure>
+</div>
+<ul>
+<li><strong>一年で日が当たる時間</strong>：周りに何もない場合の時間と、日が当たる割合も出ます</li>
+<li><strong>月と時刻ごとの日当たり</strong>：黄色が日なた、灰色が日陰、紺が夜です。どの季節のどの時刻に日陰になるかが一目で分かります</li>
+<li><strong>月ごとの一日の日照時間</strong>：黄色の棒が日の当たる時間、灰色の棒は遮るものがないときの時間です</li>
+<li><strong>ソーラーパネルの向きの目安</strong>：「傾き」「向き」のつまみで、パネルの向きごとの年間の発電の目安（1 kW あたり）と、日陰で減る分が分かります。「この向きにする」で、この場所でいちばん良い向きにつまみが合います</li>
+</ul>
+<div class="warn">発電の目安は、晴天が続く前提の簡単な計算です。天気・気温・機器の効率は入っていないので、実際の発電量ではなく、場所や向きを比べる目安にしてください。</div>
+
+<h2 id="calibrate">9. 方位を太陽で合わせる</h2>
+<p>スマホの方位センサー（コンパス）はずれることがあります。通り道が実際の太陽とずれるときは、晴れた日に太陽で方位を合わせます。磁北と真北の差（偏角）は自動で直しています。</p>
+<ol>
+<li>晴れて太陽が出ているときに「合わせる」を押します</li>
+<li>画面の照準の真ん中に、本物の太陽を合わせます（太陽を直接目で見ないでください）</li>
+<li>ダイアログの「合わせる」を押します。方位のずれが直ります</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/calibrate.jpg" width="540" height="1200" loading="lazy" alt="太陽で方位を合わせるのダイアログ"><figcaption>照準に太陽を合わせて<span class="n">1</span>「合わせる」。直した分を取り消すときは<span class="n">2</span>「補正を元に戻す」</figcaption></figure>
+</div>
+<ul>
+<li>太陽が出ていないときは「いまは太陽が出ていないため、合わせられません。」と出て、合わせられません</li>
+<li>「方位がずれています。」と出たときは、端末を 8 の字に動かすか、「合わせる」で太陽に合わせてください</li>
+<li>いまの補正の量は、ダイアログと設定の「いまの方位の補正」に出ます</li>
+</ul>
+
+<h2 id="sites">10. 地点を保存する・切り替える</h2>
+<p>地点ごとに、測った境目・置いたもの・パネルの向き・パノラマを保存します。家の庭とベランダなど、いくつでも分けて保存できます。はじめは「いまの場所」が 1 つあります。</p>
+<ul>
+<li><strong>いまの場所で追加</strong>：いまの位置（GPS）で新しい地点を作ります</li>
+<li><strong>緯度・経度で追加</strong>：名前と緯度・経度を手で入れて作ります。位置情報を許可しないときや、離れた場所を調べるときに使います。緯度・経度は、地図アプリで場所を長押しすると分かります（例：東京駅 35.681 / 139.767。南の緯度・西の経度はマイナス）</li>
+<li>地点を押すと、その地点に切り替わります（「（表示中）」が付きます）</li>
+<li>「編集」で名前・緯度・経度を直し、「削除」で消します。削除すると、その地点で測った境目と写真も消えます</li>
+</ul>
+<div class="figs">
+<figure><img src="images/manual/sites-list.jpg" width="540" height="1200" loading="lazy" alt="地点の一覧"><figcaption><span class="n">1</span>「いまの場所で追加」、<span class="n">2</span>「緯度・経度で追加」。<span class="n">3</span>地点を押すと切り替わります</figcaption></figure>
+<figure><img src="images/manual/sites-add.jpg" width="540" height="1200" loading="lazy" alt="緯度・経度で追加のダイアログ"><figcaption><span class="n">1</span>名前・緯度・経度を入れて、<span class="n">2</span>「保存」を押します</figcaption></figure>
+</div>
+
+<h2 id="settings">11. 設定と使い方の画面</h2>
+<div class="figs">
+<figure><img src="images/manual/settings.jpg" width="540" height="1200" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span>言語、<span class="n">2</span>表示の切り替え、<span class="n">3</span>カメラの画角の補正、<span class="n">4</span>「補正を元に戻す」、<span class="n">5</span>「境目を消す」、<span class="n">6</span>使い方・ほかのアプリ・プライバシーポリシー</figcaption></figure>
+<figure><img src="images/manual/help.jpg" width="540" height="1200" loading="lazy" alt="使い方の画面"><figcaption>「使い方」には短い説明が 7 つあります。「詳しい使い方（Web ページ）」でこのページが開きます</figcaption></figure>
+</div>
+<ul>
+<li><span class="n">1</span> <strong>言語</strong>：12 の言語から選べます。「自動（端末の言語）」では端末の言語に合わせます</li>
+<li><span class="n">2</span> <strong>建物を自動で見分ける</strong>：カメラの映像から空と建物・木の境目を読んで、日陰の計算に使います。<strong>空と建物の境目を表示</strong>：カメラの画面に境目の線と色を出します。<strong>夏至・冬至・春分の通り道も表示</strong>：季節の通り道を出します</li>
+<li><span class="n">3</span> <strong>カメラの画角の補正</strong>：線と映像の大きさがずれるときに変えます（太陽の印が本物の太陽より中心から遠いときは小さく）</li>
+<li><span class="n">4</span> <strong>補正を元に戻す</strong>：<a href="#calibrate">太陽で合わせた</a>方位の補正を 0 に戻します</li>
+<li><span class="n">5</span> <strong>境目を消す</strong>：いまの地点で測った空と建物の境目をすべて消します</li>
+<li><span class="n">6</span> 「使い方」「詳しい使い方（Web ページ）」「DNGG-studio のほかのアプリ」「プライバシーポリシー」。Web ページは端末のブラウザで開きます。いちばん下にバージョンが出ます</li>
+</ul>
+
+<h2 id="faq">12. よくある質問</h2>
+<h3>通り道が実際の太陽とずれます</h3>
+<p>方位のずれは「合わせる」（<a href="#calibrate">9.</a>）で直します。大きさ（中心からの離れ方）がずれるときは、設定の「カメラの画角の補正」を変えます。金属や磁石の近くでは方位センサーが狂いやすいので、少し離れてください。</p>
+<h3>建物があるのに日陰になりません／空なのに日陰になります</h3>
+<p>自動の読み取りがずれています。「境目を直す」（<a href="#skyline">5.</a>）で指でなぞって直してください。手で直した所は、自動の読み取りで上書きされません。</p>
+<h3>時刻はどこの時刻ですか？</h3>
+<p>端末に設定されたタイムゾーンの時刻です。外国の地点を緯度・経度で入れたときも、時刻は端末の時刻で出ます。</p>
+<h3>データはどこに保存されますか？</h3>
+<p>地点・境目・置いたもの・パネルの向き・パノラマの画像・設定は、端末の中のアプリ専用の場所だけに保存します。インターネットにはつながず、運営者のサーバーにも何も送りません。アプリを消すと、すべて消えます。</p>
+<h3>データを消したい</h3>
+<p>地点ごとに消すときは「地点」の「削除」、境目だけを消すときは設定の「境目を消す」、置いたものは「一年の結果」の「置いてみたもの」から消します。すべて消すときはアプリを削除してください。</p>
+<h3>データの扱いを詳しく知りたい</h3>
+<p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p class="note">太陽の位置は NOAA（アメリカ海洋大気庁）の式で計算しています。</p>
+<p><a href="./">紹介ページへ戻る</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="hinata-scope" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>

@@ -98,6 +98,15 @@
       }
     },
     {
+      id: 'hinata-scope', category: 'tool', icon: true, manual: true,
+      shots: [['1', 'カメラに一年の太陽の通り道', 'The sun\'s path on camera'], ['2', '置いたものの日陰を確かめる', 'Check shade before you build'], ['3', '月と時刻ごとの日当たり', 'A year of sunlight in numbers'], ['5', '空と建物の境目を指で直す', 'Fix the skyline by finger']], enShots: true,
+      name: { ja: 'ひなたスコープ', en: 'HinataScope' },
+      desc: {
+        ja: 'カメラに一年の太陽の通り道を重ねて、置く場所の日当たりと日陰を確かめる。ソーラーパネルの目安も。',
+        en: 'See the sun\'s path for the whole year over your camera, and check sunlight and shade at any spot.'
+      }
+    },
+    {
       id: 'silhouette-slide', category: 'game', icon: true, manual: true,
       shots: [['1', 'タイトル', 'Title'], ['2', '板を滑らせて影をそろえる', 'Slide boards to match the shadow'], ['3', '影がそろった', 'Shadow complete'], ['4', '面を選ぶ', 'Levels']], enShots: true,
       name: { ja: '影絵スライド', en: 'Shadow Slide' },
