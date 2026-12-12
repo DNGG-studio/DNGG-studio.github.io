@@ -197,6 +197,15 @@
       }
     },
     {
+      id: 'marine-license', category: 'game', icon: true, manual: true,
+      shots: [['1', '水上バイク', 'Jet ski'], ['2', 'サーフィン', 'Surfing'], ['3', '沈没船のダイビング', 'Diving at a wreck'], ['4', '潜水艦と岩の門', 'Submarine and rock gate']], enShots: false,
+      name: { ja: 'マリンライセンス', en: 'Marine License' },
+      desc: {
+        ja: 'スマホを向けて・傾けて海を走る・潜る。教官といっしょに、水上バイク・ダイビング・サーフィン・ウィンドサーフィン・潜水艦で海のライセンスを取る 3D ゲーム。',
+        en: 'Point and tilt your phone to ride, surf and dive, and earn marine licenses with your instructors on a jet ski, scuba, surfboard, windsurfer and submarine.'
+      }
+    },
+    {
       id: 'tilt-drift', category: 'game', icon: true, manual: true,
       shots: [['1', 'ドリフト', 'Drifting'], ['2', 'ターボとトリック', 'Turbo and tricks'], ['3', 'グランプリの結果', 'Grand Prix results'], ['4', 'タイトル', 'Title']], enShots: true,
       name: { ja: 'ジャイロカート', en: 'GYRO KART' },
