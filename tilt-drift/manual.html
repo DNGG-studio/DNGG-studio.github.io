@@ -28,38 +28,50 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h1>ジャイロカート の遊び方</h1>
 <p>ジャイロカート は、スマホをハンドルのように傾けて曲がり、左右 2 つのボタンで加速とドリフトをするカートレースです。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
 <p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
-<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月9日）。画面はこれから変わることがあります。</p>
+<p class="note">この説明は バージョン 0.1.1 の画面に合わせています（2026年12月12日）。画面はこれから変わることがあります。</p>
 
 <ol class="toc">
-<li><a href="#start">はじめに：タイトル・ドライバー・遊び方</a></li>
+<li><a href="#start">はじめに：タイトル・コース・ドライバー・遊び方</a></li>
 <li><a href="#control">ボタンと傾け方</a></li>
 <li><a href="#drift">ドリフトとターボ</a></li>
 <li><a href="#screen">レース中の画面の見方</a></li>
 <li><a href="#item">アイテムとトリック</a></li>
-<li><a href="#course">コース</a></li>
+<li><a href="#course">コース（サニーベイ・もみじ峠・コースアウトと逆走）</a></li>
 <li><a href="#result">一時停止と結果</a></li>
 <li><a href="#settings">設定</a></li>
 <li><a href="#faq">よくある質問</a></li>
 </ol>
 
-<h2 id="start">1. はじめに：タイトル・ドライバー・遊び方</h2>
+<h2 id="start">1. はじめに：タイトル・コース・ドライバー・遊び方</h2>
 <figure>
 <img src="images/manual/title.jpg" width="540" height="237" alt="タイトル画面">
 <figcaption><span class="n">1</span>グランプリ（CPU 8台） <span class="n">2</span>タイムアタック <span class="n">3</span>遊び方 <span class="n">4</span>設定 <span class="n">5</span>ほかのアプリ</figcaption>
 </figure>
 <ol>
 <li><span class="n">1</span>「グランプリ（CPU 8台）」：CPU の 8 台と 3 周で順位を競います</li>
-<li><span class="n">2</span>「タイムアタック」：1 人で 3 周を走ってタイムを縮めます。はじめからダッシュ用のロケットを 3 つ持っています。ベストの走りは「ゴースト」（半透明のカート）になって、次から一緒に走ります。右上には、タイムアタックのベストタイムが出ます</li>
+<li><span class="n">2</span>「タイムアタック」：1 人で 3 周を走ってタイムを縮めます。はじめからダッシュ用のロケットを 3 つ持っています。ベストの走りは「ゴースト」（半透明のカート）になって、次から一緒に走ります。右上には、いま選んでいるコースのタイムアタックのベストタイムが出ます（ベストとゴーストはコースごと）</li>
 <li><span class="n">3</span>「遊び方」で、操作とレースのこつをまとめた画面を開きます（下の「遊び方の画面」）</li>
 <li><span class="n">4</span>「設定」で、傾きの強さ・向き・音・言語を変えられます（<a href="#settings">8. 設定</a>）</li>
 <li><span class="n">5</span>「DNGG-studio のほかのアプリ」で、ほかのアプリの一覧を端末のブラウザで開きます</li>
 </ol>
-<p><span class="n">1</span>か<span class="n">2</span>でモードを選ぶと、ドライバーを選ぶ画面になります。</p>
+<p><span class="n">1</span>か<span class="n">2</span>でモードを選ぶと、コースを選ぶ画面になります。</p>
+
+<h3 id="course-select">コースを選ぶ</h3>
+<figure>
+<img src="images/manual/course-select.jpg" width="540" height="237" alt="コースを選ぶ画面">
+<figcaption><span class="n">1</span>サニーベイ・サーキット <span class="n">2</span>もみじ峠 <span class="n">3</span>つぎへ <span class="n">4</span>もどる</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span><span class="n">2</span>コースのカードを押すと、そのコースになります（黄色のふちが選んでいるコース）。カードには、コースの形と、タイムアタックのベストタイムが出ます。選んだコースは次に開いたときも残ります</li>
+<li><span class="n">3</span>「つぎへ」で、ドライバーを選ぶ画面になります</li>
+<li><span class="n">4</span>「もどる」でタイトルにもどります</li>
+</ol>
+<p>コースのちがいは <a href="#course">6. コース</a> を見てください。</p>
 
 <h3 id="driver">ドライバーを選ぶ</h3>
 <figure>
 <img src="images/manual/driver-select.jpg" width="540" height="237" alt="ドライバーを選ぶ画面">
-<figcaption><span class="n">1</span>ドライバーの一覧 <span class="n">2</span>選んだカート <span class="n">3</span>型と能力値 <span class="n">4</span>スタート！ <span class="n">5</span>もどる</figcaption>
+<figcaption><span class="n">1</span>ドライバーの一覧 <span class="n">2</span>選んだカート <span class="n">3</span>型と能力値 <span class="n">4</span>スタート！ <span class="n">5</span>もどる（コースを選ぶ画面へ）</figcaption>
 </figure>
 <ol>
 <li><span class="n">1</span>動物のドライバー 13 人が、顔・名前・型つきで並んでいます。押すと、そのドライバーになります</li>
@@ -140,7 +152,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <p>道の上に、緑色に光るボトルがところどころに並んでいます。通ると 1 個取れます（取ったあとは少したつとまた出てきます）。</p>
 <ul>
 <li>3 個持ってスタートします。<strong>10 個そろうと「エネルギー満タン！」</strong>で、ふつうよりスピードと加速が上がります</li>
-<li>ほかのカートと<strong>強くぶつかる</strong>と 2 個、<strong>コースアウト</strong>（谷に落ちる・動けなくなって戻される）でも 2 個落とします</li>
+<li>ほかのカートと<strong>強くぶつかる</strong>と 2 個、<strong>コースアウト</strong>（谷に落ちる・深い水に入る・動けなくなって戻される）でも 2 個落とします</li>
 <li><strong>0 個のときにぶつかると、すぐにくるくる回ってしまいます</strong>。0 個になったら「エネルギー切れ！」と出るので、ボトルを取りに行きましょう</li>
 </ul>
 
@@ -159,13 +171,39 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 </ul>
 
 <h2 id="course">6. コース</h2>
-<p>コースは「サニーベイ・サーキット」（1 周 1290 m、3 周）。海辺 → 湖 → 風車の農場 → 花畑 → 谷 → 森をめぐります。</p>
+<p>コースは 2 つ。どちらも 3 周です。</p>
+<h3 id="sunnybay">サニーベイ・サーキット</h3>
+<p>1 周 1290 m。海辺 → 湖 → 風車の農場 → 花畑 → 谷 → 森をめぐる、走りまわれるコースです。</p>
 <ul>
 <li>道の上の矢印の板（ダッシュ板）を通ると加速します</li>
 <li>ジャンプ台は 5 つ。谷を飛びこえる大ジャンプは、遅いと谷に落ちてコースに戻されます</li>
 <li>道の外の草地・砂・花畑も走れますが、遅くなります。土の道は少しだけ遅くなります</li>
 <li>近道は 3 本（ミニマップの黄色の点線）。草地や林を抜けるので、ロケットを使うと速く抜けられます。CPU はふだんは道の上を走り、遅れているときに近道のほうが速ければ近道を使ってきます</li>
 <li>道の外で動けなくなったときは、しばらくすると自動でコースに戻ります</li>
+</ul>
+
+<h3 id="maplepass">もみじ峠</h3>
+<figure>
+<img src="images/manual/maple-pass.jpg" width="540" height="237" alt="もみじ峠の鳥居の下を走るところ">
+<figcaption>紅葉の山を登り下りする峠道。尾根の上には鳥居と石灯籠が並びます。</figcaption>
+</figure>
+<ul>
+<li>1 周 1455 m。<strong>急なヘアピンカーブが 5 つ</strong>あります。全速力のままでは曲がりきれないので、手前で<a href="#drift">ドリフト</a>を始めて曲がり、ミニターボで加速して抜けましょう</li>
+<li>道と道が近いところの内側には、ガードレールがあります。ヘアピンの間の草地を突っ切ることはできません</li>
+<li>ジャンプ台と近道はありません。ダッシュ板は 4 つ（坂の直線と尾根）</li>
+</ul>
+
+<h3 id="courseout">コースアウトと逆走</h3>
+<ul>
+<li>道の外（草地・砂・浅い水）に出ても、そのまま走ってコースに戻れます。浅い水の中は、水しぶきを上げてゆっくり進みます</li>
+<li><strong>コースアウト</strong>になるのは、道に戻れないときだけです：深い水に入った・谷底に落ちた・コースの外へ出た。少しすると、近くの道の上に戻されます</li>
+</ul>
+<figure>
+<img src="images/manual/wrongway.jpg" width="540" height="237" alt="逆走の知らせ">
+<figcaption><span class="n">1</span>逆走の知らせ</figcaption>
+</figure>
+<ul>
+<li><span class="n">1</span>道を逆向きに走っていると、画面のまん中に<strong>赤い丸の U ターンの矢印と「逆走！」</strong>が点滅し、ピッポッと警告音が鳴ります。向きを戻して走ると消えます</li>
 </ul>
 
 <h2 id="result">7. 一時停止と結果</h2>
