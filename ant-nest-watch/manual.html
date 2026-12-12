@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - アリの巣ウォッチ</title>
+<meta name="description" content="アリの巣ウォッチの使い方。画面の画像つきで、巣の始め方、画面の見方と動かし方、ステータス、できごと、手を出す（えさ・天気・天敵）、自動鑑賞、設定を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+table{border-collapse:collapse;width:100%;font-size:.95em}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f3ece2}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:250px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">アリの巣ウォッチ の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>アリの巣ウォッチ の使い方</h1>
+<p>アリの巣ウォッチは、アリの種類をえらぶと、アリが自分で穴を掘り、部屋を作り、子どもを育てて巣を広げていくのを観察するアプリです。プレイヤーは巣を直接さわれませんが、えさや天気、天敵を用意して、巣のようすの変化をながめられます。インターネットにはつながず、アカウントの登録も要りません。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月13日）。画面はこれから変わることがあります。画像は見本として育てた巣です。</p>
+
+<ol class="toc">
+<li><a href="#start">巣を始める</a></li>
+<li><a href="#species">アリの種類</a></li>
+<li><a href="#view">観察の画面の見方と動かし方</a></li>
+<li><a href="#time">時間・季節・天気</a></li>
+<li><a href="#status">ステータス</a></li>
+<li><a href="#log">できごと</a></li>
+<li><a href="#act">手を出す（えさ・天気・天敵）</a></li>
+<li><a href="#auto">自動鑑賞</a></li>
+<li><a href="#settings">設定と使い方の画面</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. 巣を始める</h2>
+<p>タイトルの画面には、巣が 3 つまで並びます。</p>
+<div class="figs">
+<figure><img src="images/manual/title.jpg" width="540" height="1200" loading="lazy" alt="タイトルの画面。巣の一覧と使い方・設定のボタン"><figcaption><span class="n">1</span>新しい巣を始める、<span class="n">2</span>観察を続ける巣、<span class="n">3</span>使い方、<span class="n">4</span>設定</figcaption></figure>
+<figure><img src="images/manual/pick.jpg" width="540" height="1200" loading="lazy" alt="アリの種類をえらぶ画面"><figcaption><span class="n">1</span>種類をえらび、<span class="n">2</span>「この種類で始める」を押します</figcaption></figure>
+<figure><img src="images/manual/start.jpg" width="540" height="1200" loading="lazy" alt="始めたばかりの巣。地面の下に最初の部屋がある"><figcaption>始めたばかりの巣。女王と少しの働きアリが最初の部屋にいます</figcaption></figure>
+</div>
+<ol>
+<li><span class="n">1</span>「＋ 新しい巣を始める」を押します</li>
+<li>アリの種類をえらびます。種類ごとに「大きさ」「巣の深さ」「増え方」が ●の数で出ます</li>
+<li>「この種類で始める」を押すと、女王と少しの働きアリが、地面の下の小さな部屋から巣作りを始めます</li>
+</ol>
+<ul>
+<li><span class="n">2</span> 観察中の巣は、種類・何日目か・働きアリの数・深さが出ます。押すと続きから観察できます</li>
+<li>巣を片づけるときは、右のごみ箱を押して「はい」を押します。<strong>その巣の記録は消え、元に戻せません</strong></li>
+</ul>
+<div class="tip">同じ種類でも、土の層や石・根の場所、アリの性格が巣ごとに違うので、毎回ちがう形の巣に育ちます。種類を変えたり、同じ種類を 2 つ並べたりして、育ち方の違いを比べてみてください。</div>
+
+<h2 id="species">2. アリの種類</h2>
+<table>
+<tr><th>種類</th><th>特徴</th></tr>
+<tr><td>クロオオアリ</td><td>日本でいちばん身近な大きなアリ。体が大きく見やすい。大きさの違う働きアリがいて、深くて広い部屋の巣をゆっくり作る</td></tr>
+<tr><td>トビイロケアリ</td><td>小さく数の多い茶色のアリ。アブラムシの甘露が大好き。小さな部屋が枝分かれした巣を作り、掘った土を入口に積む</td></tr>
+<tr><td>クロナガアリ</td><td>真下へとても深い巣を掘る。秋に草の種を集めて地下に蓄える。真夏は巣にこもって休む</td></tr>
+<tr><td>クロヤマアリ</td><td>公園や道ばたでよく見る、すばしこい灰色のアリ。暑さに強く、えさ集めが得意</td></tr>
+<tr><td>アミメアリ</td><td>女王がいない変わったアリ。若い働きアリが卵を産み、決まった巣を持たず、ときどき巣ごと引っ越す</td></tr>
+<tr><td>ハキリアリ</td><td>熱帯のアリ（観察ケースは暖かい部屋）。葉を切って運び、地下でキノコを育てて食べる。大きな巣になる</td></tr>
+</table>
+
+<h2 id="view">3. 観察の画面の見方と動かし方</h2>
+<div class="figs">
+<figure><img src="images/manual/view.jpg" width="540" height="1200" loading="lazy" alt="観察の画面。上に日時と巣の情報、下に 4 つのボタン"><figcaption><span class="n">1</span>タイトルへ戻る、<span class="n">2</span>日時・季節・天気・気温と巣の情報、<span class="n">3</span>〜<span class="n">6</span>下のボタン</figcaption></figure>
+</div>
+<ul>
+<li><span class="n">1</span>「←」で巣の一覧（タイトル）に戻ります。巣のようすは自動で保存されます</li>
+<li><span class="n">2</span> 上の欄：日付と時刻・季節・天気・気温と、種類・観察何日目か・働きアリの数</li>
+<li><span class="n">3</span>「ステータス」：<a href="#status">巣のようす</a>　<span class="n">4</span>「できごと」：<a href="#log">巣で起きたこと</a>　<span class="n">5</span>「手を出す」：<a href="#act">えさ・天気・天敵</a>　<span class="n">6</span>「自動鑑賞」：<a href="#auto">カメラまかせで見る</a></li>
+<li><strong>動かす</strong>：画面を指でなぞると見る場所が動きます（自動鑑賞は止まり、「自由に見る」になります）</li>
+<li><strong>近づく・離れる</strong>：2 本の指で広げると近づき、つまむと離れます</li>
+</ul>
+<p>画面は、地面の下の巣を横から切った断面です。白い粒は卵、白い芋虫のようなものは幼虫、まゆやさなぎも部屋に並びます。地上にはアリが掘った土の山、草やアブラムシ、えさになる虫が出てきます。</p>
+
+<h2 id="time">4. 時間・季節・天気</h2>
+<ul>
+<li>時間は「ふつう」で 30 秒に 1 日進みます。4 月の春から始まり、夏・秋・冬とめぐります（速さは<a href="#settings">設定</a>で変えられます）</li>
+<li>暑い日はアリが深い所で過ごし、冬は巣の奥で冬眠します。秋になると深く掘り、卵を産む数が減ります</li>
+<li>雨が続くと入口から水が入り、浅い部屋が水につかることがあります。雨や冬のときは、アリが入口を土でふさぎます</li>
+<li>乾いた土やもろい土では、通路の天井が崩れることがあります（重力）。アリは崩れた所を掘り直します</li>
+<li>巣が大きく育つと、2 年目からは羽アリが生まれ、晴れた日に結婚飛行に飛び立ちます</li>
+</ul>
+
+<h2 id="status">5. ステータス</h2>
+<p>「ステータス」を押すと、下から巣のようすが出ます。もう一度押すか「×」で閉じます。</p>
+<div class="figs">
+<figure><img src="images/manual/status.jpg" width="540" height="1200" loading="lazy" alt="ステータスの上の部分"><figcaption>女王・働きアリ・子ども・深さ・部屋・巣の元気・食べ物など</figcaption></figure>
+<figure><img src="images/manual/status2.jpg" width="540" height="1200" loading="lazy" alt="ステータスの下の部分。仕事の分担と蓄え"><figcaption>下へなぞると、仕事の分担・蓄え・結婚飛行の回数も出ます</figcaption></figure>
+</div>
+<ul>
+<li><strong>女王</strong>：元気・年老いた・いない。女王がいなくなると卵は増えなくなります（アミメアリは働きアリが産みます）</li>
+<li><strong>働きアリ・子ども</strong>：卵・幼虫・さなぎの数。羽アリがいるときはその数も</li>
+<li><strong>深さ・部屋・通路の長さ・巣の温度</strong></li>
+<li><strong>巣の元気</strong>：食べ物・きれいさ・混みぐあい・温度などをまとめた目安</li>
+<li><strong>食べ物・きれいさ・混みぐあい・警戒・土の湿り気</strong>：少ない／ふつう／多い などで出ます</li>
+<li><strong>仕事の分担</strong>：子育て・穴掘り・えさ集め・見張り・そうじ・休みの人数。巣の状態に合わせて、アリが自分で仕事を変えます</li>
+<li><strong>蓄え</strong>：甘いもの・虫（タンパク質）・種・キノコ畑</li>
+</ul>
+
+<h2 id="log">6. できごと</h2>
+<div class="figs">
+<figure><img src="images/manual/log.jpg" width="540" height="1200" loading="lazy" alt="できごとの一覧"><figcaption>新しい部屋・入口をふさぐ・カビなど、何日目に何が起きたかが新しい順に並びます</figcaption></figure>
+</div>
+<p>新しい部屋ができた・通路が枝分かれした・冬眠に入った・雨水が入った・羽アリが飛び立った・天敵が来た、などが日付つきで残ります。観察していない間（ほかの巣を見ている間）は時間が止まっています。</p>
+
+<h2 id="act">7. 手を出す（えさ・天気・天敵）</h2>
+<p>巣を直接さわることはできませんが、まわりの環境を変えられます。押したあとは、少し待つとまた使えます。</p>
+<div class="figs">
+<figure><img src="images/manual/act.jpg" width="540" height="1200" loading="lazy" alt="手を出すの一覧。えさ・天気・天敵"><figcaption><span class="n">1</span>えさ、<span class="n">2</span>天気、<span class="n">3</span>天敵</figcaption></figure>
+<figure><img src="images/manual/place.jpg" width="540" height="1200" loading="lazy" alt="置きたい場所をタップ、の案内が出た画面"><figcaption>えさは <span class="n">1</span>「置きたい場所をタップ」と出たら、地面をタップします</figcaption></figure>
+<figure><img src="images/manual/placed.jpg" width="540" height="1200" loading="lazy" alt="砂糖水を置いたあとの巣"><figcaption>えさ集めのアリが見つけて巣に運びます</figcaption></figure>
+</div>
+<table>
+<tr><th>分類</th><th>えらべるもの</th><th>起きること</th></tr>
+<tr><td>えさ</td><td>砂糖水・虫・草の種（種を集める種類だけ）</td><td>タップした地面に置きます。甘いものは働きアリの元気に、虫（タンパク質）は子育てに、種は蓄えになります</td></tr>
+<tr><td>天気</td><td>雨・大雨・晴れ</td><td>すぐに天気が変わります。大雨は巣に水が入りやすく、晴れが続くと土が乾きます</td></tr>
+<tr><td>天敵</td><td>クモ・よそのアリ・アリジゴク</td><td>クモは地上でアリを狙い、よそのアリは巣に攻めてきて子どもをさらうことがあります。アリジゴクは地面にすりばちの穴を作ります。見張りのアリが集まって追い払います</td></tr>
+</table>
+<div class="warn">天敵や大雨を続けて使うと、働きアリや子どもが減り、巣が弱ることがあります。巣が終わったら（アリがいなくなったら）、タイトルでごみ箱を押して片づけ、新しい巣を始めてください。</div>
+
+<h2 id="auto">8. 自動鑑賞</h2>
+<div class="figs">
+<figure><img src="images/manual/auto.jpg" width="540" height="1200" loading="lazy" alt="自動鑑賞中の画面"><figcaption><span class="n">1</span>「自動鑑賞中」のときは、カメラが自動で動きます</figcaption></figure>
+</div>
+<p>巣を開くと「自動鑑賞中」になっています。新しい部屋ができた所・崩れた所・水が入った所・天敵が来た所・えさを置いた所など、巣の変化が起きている所をカメラがゆっくり映します。何も起きていないときは、女王・掘っている所・子ども・えさを運ぶアリ・入口を順に映し、ときどき巣全体を見せます。</p>
+<p>画面を指でなぞると「自由に見る」になり、カメラは止まります。もう一度「自動鑑賞」を押すと戻ります。</p>
+
+<h2 id="settings">9. 設定と使い方の画面</h2>
+<div class="figs">
+<figure><img src="images/manual/settings.jpg" width="540" height="1200" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span>言語、<span class="n">2</span>画面のモード、<span class="n">3</span>時間の流れ、<span class="n">4</span>このページ、<span class="n">5</span>ほかのアプリ</figcaption></figure>
+<figure><img src="images/manual/howto.jpg" width="540" height="1200" loading="lazy" alt="使い方の画面"><figcaption>タイトルの「使い方」で、短い説明が読めます</figcaption></figure>
+</div>
+<ul>
+<li><span class="n">1</span> 言語：自動（端末の言語）か、12 の言語からえらべます</li>
+<li><span class="n">2</span> 画面のモード：通常モード・ダークモード</li>
+<li><span class="n">3</span> 時間の流れ：ゆっくり・ふつう・はやい</li>
+<li><span class="n">4</span> 詳しい使い方（Web ページ）：このページを開きます</li>
+<li><span class="n">5</span> DNGG-studio のほかのアプリ：アプリの一覧のページを開きます</li>
+</ul>
+
+<h2 id="faq">10. よくある質問</h2>
+<h3>アプリを閉じている間も巣は育ちますか？</h3>
+<p>いいえ。観察している間だけ時間が進みます。アプリを閉じたり、ほかの巣を見たりしている間は止まっています。</p>
+<h3>記録はどこに保存されますか？ 消すには？</h3>
+<p>端末の中だけに保存します。巣ごとにタイトルのごみ箱で消せます。アプリを削除するとすべて消えます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<h3>巣が大きくならない・アリが減っていく</h3>
+<p>食べ物が足りないか、天敵や大雨が続いたのかもしれません。「ステータス」で食べ物やきれいさを見て、砂糖水や虫を置いてみてください。冬は冬眠しているので、あまり動きません。</p>
+<h3>画面が重いときは？</h3>
+<p>アリが多くなると、古い端末では動きが重くなることがあります。2 本の指でつまんで離れて見ると軽くなります。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="ant-nest-watch" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
