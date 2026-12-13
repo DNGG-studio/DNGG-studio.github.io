@@ -33,8 +33,8 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <ol class="toc">
 <li><a href="#start">はじめに：タイトル・グランプリ・カップ／コース・ドライバー・遊び方</a></li>
 <li><a href="#control">ボタンと傾け方</a></li>
-<li><a href="#drift">ドリフトとターボ</a></li>
-<li><a href="#screen">レース中の画面の見方</a></li>
+<li><a href="#drift">ドリフトとターボ・スリップストリーム</a></li>
+<li><a href="#screen">レース中の画面の見方（後方の小窓）</a></li>
 <li><a href="#item">アイテムとトリック</a></li>
 <li><a href="#course">コース（つむじ風カップ・コンパスカップ・ギアカップ・つばさカップの 16 コース・コースアウトと逆走）</a></li>
 <li><a href="#result">一時停止・結果・表彰式</a></li>
@@ -164,6 +164,14 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figcaption>ドリフトを放した瞬間のスーパーターボ。カーブはドリフトで曲がると速く抜けられます。まっすぐの道で左右に小さくドリフトをくり返しても、まっすぐ走るより速くはなりません。</figcaption>
 </figure>
 
+<h3 id="slipstream">スリップストリーム</h3>
+<p>ほかのカートの<strong>すぐ真後ろ</strong>を走ると、風よけになって少し速くなり、画面のまわりに<strong>水色の風の線</strong>が流れます。そのまま後ろについていると線がだんだん濃くなり、約 1.3 秒で「<strong>スリップストリーム！</strong>」と出て、前のカートを抜くための加速が出ます。</p>
+<ul>
+<li>自分も前のカートも、ある程度の速さ（時速 50 km ほど以上）で、同じ向きに走っているときだけ効きます。横に並んだときや、後ろに離れすぎたときは効きません</li>
+<li>加速のあとは 1.5 秒たつと、またためられます。CPU も前のカートの後ろについてねらってきます</li>
+<li>旗取りバトルでは起きません</li>
+</ul>
+
 <h2 id="screen">4. レース中の画面の見方</h2>
 <figure>
 <img src="images/manual/race-hud.jpg" width="540" height="237" alt="レース中の画面">
@@ -178,6 +186,17 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">7</span>コースの形と、みんなの位置。大きい白ふちの点が自分です。黄色の点線は近道です</li>
 <li><span class="n">8</span>押すと一時停止します</li>
 <li><span class="n">9</span>エネルギーボトルの数（10 個まで）。満タンになると光ります。0 個のときは赤く点滅します（<a href="#bottle">下の説明</a>）</li>
+</ul>
+
+<h3 id="rearview">後方の小窓</h3>
+<figure>
+<img src="images/manual/rear-view.jpg" width="540" height="237" alt="左上の後方の小窓と、出す・消すのボタン">
+<figcaption><span class="n">1</span>後方の小窓のボタン <span class="n">2</span>後方の小窓（後ろから来るカートやアイテムが見えます）</figcaption>
+</figure>
+<ul>
+<li>左上の<span class="n">1</span>のボタンを押すたびに、後ろを映す小窓<span class="n">2</span>を出す・消すが切りかわります。出しているときはボタンが黄色になります</li>
+<li>選んだほうは保存され、次のレースでもそのままです。はじめは消えています</li>
+<li>グランプリ・タイムアタック・みんなで対戦のレースで使えます（旗取りバトルにはありません）</li>
 </ul>
 
 <h3 id="bottle">エネルギーボトル</h3>
