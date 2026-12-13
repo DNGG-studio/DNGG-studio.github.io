@@ -64,7 +64,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <ol>
 <li><span class="n">1</span>「グランプリ（CPU 8台）」：CPU の 8 台と、4 つのコースを続けて走る「ひよこカップ」で競います（各 3 周）。順位でポイントをもらい、合計で総合の順位が決まります</li>
 <li><span class="n">2</span>「タイムアタック」：1 人で 3 周を走ってタイムを縮めます。はじめからダッシュ用のロケットを 3 つ持っています。ベストの走りは「ゴースト」（半透明のカート）になって、次から一緒に走ります。右上には、いま選んでいるコースのタイムアタックのベストタイムが出ます（ベストとゴーストはコースごと）</li>
-<li><span class="n">3</span>「みんなで対戦」：近くのスマホ 2〜4 台で競います（<a href="#versus">8. みんなで対戦</a>）</li>
+<li><span class="n">3</span>「みんなで対戦」：近くのスマホ 2〜4 台で、グランプリのカップを競います（<a href="#versus">8. みんなで対戦</a>）</li>
 <li><span class="n">4</span>「もどる」でタイトルに戻ります</li>
 </ol>
 <p>グランプリの中で<span class="n">1</span>グランプリ（CPU 8台）を選ぶとカップを選ぶ画面、<span class="n">2</span>タイムアタックを選ぶとコースを選ぶ画面になります。</p>
@@ -318,12 +318,12 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <p class="note">「もう一度」「次のレース」「表彰式へ」「タイトルへ」を押したとき、何レースかに 1 回、全画面の広告が出ます。広告は右上の × などで閉じられます。レースの途中には出ません。</p>
 
 <h2 id="versus">8. みんなで対戦（近くのスマホと）</h2>
-<p>家や教室、外出先など、<strong>近くのスマホ 2〜4 台</strong>で、同じコースを走って競えます。インターネットのサーバーは使わず、スマホどうしが直接やりとりします。全員がこのアプリを入れてください。つなぎ方は次の 2 つで、どちらも自動で選ばれます。</p>
+<p>家や教室、外出先など、<strong>近くのスマホ 2〜4 台</strong>で、グランプリのカップ（4 レースのポイント戦）や<a href="#battle-versus">旗取りバトル</a>で競えます。インターネットのサーバーは使わず、スマホどうしが直接やりとりします。全員がこのアプリを入れてください。つなぎ方は次の 2 つで、どちらも自動で選ばれます。</p>
 <ul>
 <li><strong>同じ Wi-Fi</strong>：全員が同じ Wi-Fi につなぎます。Wi-Fi がないところでは、だれか 1 人のスマホの<strong>テザリング</strong>（インターネット共有）に、ほかの人がつないでもかまいません（テザリングでは、つないだ人どうしの通信は外に出ず、モバイルデータもほとんど使いません）</li>
 <li><strong>直接</strong>（Wi-Fi がなくても）：近くのスマホと、Bluetooth などで直接つながります。部屋をさがす画面で「許可する」を押し、「付近のデバイス」（古い Android では「位置情報」）の利用を許可してください。Bluetooth をオンにしておきます（古い Android では位置情報もオン）。位置を調べることはありません</li>
 </ul>
-<p>タイトルで「グランプリ」を押し、「みんなで対戦」を押して、ドライバーを選んで「つぎへ」を押すと、部屋をさがす画面になります。</p>
+<p>タイトルで「グランプリ」を押し、「みんなで対戦」を押して、ドライバーを選んで「つぎへ」を押すと、部屋をさがす画面になります（旗取りバトルの対戦は、旗取りバトルの準備の画面で「みんなで対戦」を選びます）。</p>
 <h3 id="versus-rooms">部屋をさがす・部屋を作る</h3>
 <figure>
 <img src="images/manual/versus-rooms.jpg" width="540" height="270" alt="部屋をさがす画面">
@@ -331,7 +331,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 </figure>
 <ol>
 <li><span class="n">1</span>1 人が「部屋を作る」を押します。ほかの人のスマホに、その部屋が出ます</li>
-<li><span class="n">2</span>見つかった部屋です。部屋を作った人の顔と「〇〇の部屋」、人数とコースが出ます。見つからない間は「部屋をさがしています…」と出ます</li>
+<li><span class="n">2</span>見つかった部屋です。部屋を作った人の顔と「〇〇の部屋」、人数と、カップの名前か「旗取りバトル」が出ます。見つからない間は「部屋をさがしています…」と出ます</li>
 <li><span class="n">3</span>「入る」で、その部屋に入ります。レース中の部屋には「対戦中」と出て、終わるまで入れません。アプリの版が違うスマホの部屋には「版がちがいます」と出て、入れません（全員のアプリを同じ版にしてください）</li>
 <li><span class="n">4</span>「もどる」でドライバーを選ぶ画面に戻ります</li>
 <li><span class="n">5</span>その部屋が見つかったつなぎ方です。「Wi-Fi」は同じ Wi-Fi、「直接」は Wi-Fi なしの直接のつながりです。両方で見つかったときは Wi-Fi でつなぎます</li>
@@ -340,13 +340,13 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h3 id="versus-lobby">部屋</h3>
 <figure>
 <img src="images/manual/versus-lobby.jpg" width="540" height="237" alt="対戦の部屋（部屋を作った人の画面）">
-<figcaption><span class="n">1</span>入った人（P1〜P4） <span class="n">2</span>コース <span class="n">3</span>CPU のあり・なし <span class="n">4</span>スタート！ <span class="n">5</span>もどる</figcaption>
+<figcaption><span class="n">1</span>入った人（P1〜P4） <span class="n">2</span>カップ <span class="n">3</span>CPU のあり・なし <span class="n">4</span>スタート！ <span class="n">5</span>もどる</figcaption>
 </figure>
 <ol>
 <li><span class="n">1</span>部屋に入った人が P1〜P4 の色の枠で並びます。自分は黄色い枠です。空いているところは「あき」です</li>
-<li><span class="n">2</span>部屋を作った人が ◀ ▶ でコースを選びます（4 コース）</li>
-<li><span class="n">3</span>「CPU：あり」なら、合わせて 9 台になるまで CPU のカートも一緒に走ります。「なし」にすると人だけで走ります</li>
-<li><span class="n">4</span>2 人以上そろうと、部屋を作った人の画面に「スタート！」が出ます。押すと全員のスマホでコースを作り、レースが始まります</li>
+<li><span class="n">2</span>走るカップと、その 4 つのコースの順番です。1 つのカップを 4 レース続けて走り、ポイントの合計で競います</li>
+<li><span class="n">3</span>「CPU：あり」なら、合わせて 9 台になるまで CPU のカートも一緒に走ります（カップの間は同じ顔ぶれで、ポイントの多い CPU ほど前に並びます）。「なし」にすると人だけで走ります</li>
+<li><span class="n">4</span>2 人以上そろうと、部屋を作った人の画面に「スタート！」が出ます（それまでは「2 人そろうとスタートできます」）。押すと全員のスマホでコースを作り、1 レース目が始まります</li>
 <li><span class="n">5</span>「もどる」で部屋を閉じます。入った人の画面では、ここが「抜ける」で、ほかの人はそのまま残ります。入った人の画面には「部屋を作った人のスタートを待っています」と出ます</li>
 </ol>
 <h3 id="versus-race">対戦のレース</h3>
@@ -362,30 +362,40 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <ul>
 <li>ほかの人のレースは止められないので、右上の一時停止のボタンでは「つづける」「抜ける」と「ハンドルをまっすぐにする」だけが出ます。抜けた人や、つながらなくなった人のカートは CPU が運転します</li>
 <li>ゴールしたあとは「ほかの人のゴールを待っています」と出ます。全員がゴールするか、最初の人のゴールから 30 秒たつと結果になります</li>
-<li>結果では、全員の順位とタイム（人には P1〜P4 の札）が出ます。部屋を作った人は「もう一度」で同じ顔ぶれで次のレース、「部屋にもどる」でコースを選び直せます。入った人は待つか「抜ける」を押します</li>
 <li>対戦では広告は出ません</li>
 </ul>
+<h3 id="versus-results">対戦の結果とカップの順位</h3>
+<figure>
+<img src="images/manual/versus-results.jpg" width="540" height="237" alt="対戦の結果（ポイントと合計）">
+<figcaption><span class="n">1</span>このレースのポイントと合計 <span class="n">2</span>次のレース <span class="n">3</span>部屋にもどる</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>全員の順位とタイム（人には P1〜P4 の札）に加えて、このレースのポイントと合計が出ます。ポイントはグランプリと同じです</li>
+<li><span class="n">2</span>部屋を作った人が「次のレース」を押すと、全員で次のコースへ進みます。入った人の画面には「部屋を作った人のスタートを待っています」と「抜ける」が出ます</li>
+<li><span class="n">3</span>「部屋にもどる」で、全員が部屋の画面に戻ります（ポイントは 0 に戻ります）</li>
+</ol>
+<p>4 レース目のあとは、全員の画面に「表彰式へ」が出て、総合の順位を表彰台で見られます。部屋を作った人は「もう一度」で同じカップを 1 レース目から、「部屋にもどる」で部屋の画面に戻れます。</p>
 <p class="note">部屋が見つからないときは、全員が同じ Wi-Fi につながっているか確かめてください。お店や学校などの Wi-Fi では、スマホどうしの通信が止められていて、つながらないことがあります。そのときは、だれかのテザリングにつなぐか、直接のつながり（許可と Bluetooth）を使ってください。直接のつながりは、Wi-Fi よりも少し動きがなめらかでないことがあります。</p>
 
 <h2 id="battle">9. 旗取りバトル</h2>
-<p>広場「ブロックアリーナ」で、CPU の 1〜3 台と戦います。みんな<strong>旗を 3 本</strong>ずつカートの後ろに立てています。アイテムを当てて相手の旗を取り、最後まで旗が残った人が勝ちです。</p>
+<p>広場「ブロックアリーナ」で、CPU の 1〜3 台や、近くのスマホの人と戦います。みんな<strong>旗を 3 本</strong>ずつカートの後ろに立てています。アイテムを当てて相手の旗を取り、最後まで旗が残った人が勝ちです。</p>
 <h3 id="battle-setup">旗取りバトルの準備</h3>
 <figure>
-<img src="images/manual/battle-setup.jpg" width="540" height="237" alt="旗取りバトルの準備の画面">
-<figcaption><span class="n">1</span>CPU の数 <span class="n">2</span>ひとりで <span class="n">3</span>みんなで対戦（準備中） <span class="n">4</span>つぎへ <span class="n">5</span>もどる</figcaption>
+<img src="images/manual/battle-setup.jpg" width="540" height="270" alt="旗取りバトルの準備の画面">
+<figcaption><span class="n">1</span>CPU の数 <span class="n">2</span>ひとりで <span class="n">3</span>みんなで対戦 <span class="n">4</span>つぎへ <span class="n">5</span>もどる</figcaption>
 </figure>
 <ol>
 <li><span class="n">1</span>いっしょに戦う CPU の数（1〜3 台）を選びます。選んだ数は次も覚えています</li>
 <li><span class="n">2</span>「ひとりで」：CPU と戦います</li>
-<li><span class="n">3</span>「みんなで対戦」：近くのスマホとの旗取りバトルは、いま準備中です</li>
-<li><span class="n">4</span>「つぎへ」でドライバーを選ぶ画面になります。「スタート！」でバトルが始まります</li>
+<li><span class="n">3</span>「みんなで対戦」：近くのスマホの人と戦います（下の「みんなで旗取りバトル」）</li>
+<li><span class="n">4</span>「つぎへ」でドライバーを選ぶ画面になります。ひとりでは「スタート！」でバトルが始まり、みんなで対戦では「つぎへ」で部屋をさがす画面になります</li>
 <li><span class="n">5</span>「もどる」でタイトルに戻ります</li>
 </ol>
 <h3 id="battle-rule">ルール</h3>
 <ul>
 <li>スピンすると（バブルミサイル・どんぐり・スライムなどのアイテムや、相手のバリアに当たると）、旗が 1 本飛んでいきます。カートどうしがぶつかっただけでは減りません</li>
 <li>旗を取られたあとは、少しの間、無敵になります</li>
-<li>旗が 0 本になると脱落です。最後の 1 台になったら勝ち、自分が脱落したらその場で負けです</li>
+<li>旗が 0 本になると脱落です。最後の 1 台になったら勝ち、ひとりで遊ぶときは自分が脱落したらその場で負けです</li>
 <li>3 分たったら、旗の多い順で順位が決まります</li>
 <li>アイテムは順位に関係なく出ます（ねらい星とねむり雲は出ません）。バブルミサイルは前の近い相手をねらいます</li>
 <li>広場は低い壁で囲まれていて、落ちることはありません。四すみのブロックやまん中の十字の壁を回りこんで、アイテムボックスやダッシュ板を使いましょう</li>
@@ -413,6 +423,19 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">3</span>「もう一度」で同じ人数でもう一度戦います</li>
 <li><span class="n">4</span>「タイトルへ」でタイトルに戻ります</li>
 </ol>
+<h3 id="battle-versus">みんなで旗取りバトル</h3>
+<figure>
+<img src="images/manual/versus-battle-lobby.jpg" width="540" height="237" alt="旗取りバトルの部屋">
+<figcaption><span class="n">1</span>旗取りバトルの部屋 <span class="n">2</span>CPU の数</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>旗取りバトルの準備で「みんなで対戦」を選び、ドライバーを選んで「つぎへ」を押すと、部屋をさがす画面になります。部屋の作り方・入り方は<a href="#versus-rooms">みんなで対戦</a>と同じです</li>
+<li><span class="n">2</span>部屋を作った人が、いっしょに戦う CPU の数を選びます。人と CPU を合わせて 4 台までです（0 にすると人だけで戦います）</li>
+</ol>
+<ul>
+<li>自分が脱落しても、ほかの人が残っていればバトルは続き、「脱落しました。みんなの戦いを見ています」と出ます。人が全員脱落したら、そこで終わります</li>
+<li>結果のあと、部屋を作った人は「もう一度」と「部屋にもどる」を押せます。入った人は待つか「抜ける」を押します</li>
+</ul>
 
 <h2 id="settings">10. 設定</h2>
 <figure>
