@@ -80,7 +80,7 @@
       }
     },
     {
-      id: 'tabi-log', category: 'tool', icon: true, manual: true,
+      id: 'tabi-log', category: 'tool', icon: true, manual: true, play: 'jp.dngg.tabilog',
       shots: [['1', '経路と写真の地図', 'Route and photos on a map'], ['2', '旅のスライドショー', 'Trip slideshow'], ['3', 'その日の移動の全体', 'The day at a glance'], ['4', '立ち寄りと滞在時間', 'Stops and length of stay']], enShots: true,
       name: { ja: 'たびログ', en: 'TabiLog' },
       desc: {
@@ -161,7 +161,7 @@
       }
     },
     {
-      id: 'tetogravity', category: 'game', icon: true, manual: true,
+      id: 'tetogravity', category: 'game', icon: true, manual: true, play: 'jp.dngg.tetogravity',
       shots: [['1', 'とことんテトグラ', 'Endless mode'], ['2', 'お城防衛', 'Castle defense'], ['3', '木を育てよう', 'Grow a tree'], ['4', '3 つのモード', '3 modes']], enShots: true,
       name: { ja: 'TETOGRAVITY（テトグラビティ）', en: 'TETOGRAVITY' },
       desc: {
