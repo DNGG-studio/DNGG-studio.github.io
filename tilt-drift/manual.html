@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>遊び方 - ジャイロカート</title>
-<meta name="description" content="ジャイロカート の遊び方。画面の画像つきで、グランプリ（つむじ風カップ）とポイント、ボタンと傾け方、ドリフトとターボ、アイテム、4 つのコース、レース中の画面の見方、設定を説明します。">
+<meta name="description" content="ジャイロカート の遊び方。画面の画像つきで、グランプリ（4 つのカップ）とポイント、ボタンと傾け方、ドリフトとターボ、アイテム、16 のコース、レース中の画面の見方、設定を説明します。">
 <link rel="icon" href="images/icon.png">
 <style>
 body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
@@ -28,7 +28,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h1>ジャイロカート の遊び方</h1>
 <p>ジャイロカート は、スマホをハンドルのように傾けて曲がり、左右 2 つのボタンで加速とドリフトをするカートレースです。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
 <p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
-<p class="note">この説明は バージョン 0.1.2 の画面に合わせています（2026年12月13日）。画面はこれから変わることがあります。</p>
+<p class="note">この説明は バージョン 0.1.2 の画面に合わせています（2026年12月14日）。画面はこれから変わることがあります。</p>
 
 <ol class="toc">
 <li><a href="#start">はじめに：タイトル・グランプリ・カップ／コース・ドライバー・遊び方</a></li>
@@ -36,7 +36,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><a href="#drift">ドリフトとターボ</a></li>
 <li><a href="#screen">レース中の画面の見方</a></li>
 <li><a href="#item">アイテムとトリック</a></li>
-<li><a href="#course">コース（かもめ岬サーキット・そよかぜ高原・しおだまり入り江・ながれるプール・コースアウトと逆走）</a></li>
+<li><a href="#course">コース（つむじ風カップ・コンパスカップ・ギアカップ・つばさカップの 16 コース・コースアウトと逆走）</a></li>
 <li><a href="#result">一時停止・結果・表彰式</a></li>
 <li><a href="#versus">みんなで対戦（近くのスマホと）</a></li>
 <li><a href="#battle">旗取りバトル</a></li>
@@ -62,7 +62,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figcaption><span class="n">1</span>グランプリ（CPU 8台） <span class="n">2</span>タイムアタック <span class="n">3</span>みんなで対戦 <span class="n">4</span>もどる</figcaption>
 </figure>
 <ol>
-<li><span class="n">1</span>「グランプリ（CPU 8台）」：CPU の 8 台と、4 つのコースを続けて走る「つむじ風カップ」で競います（各 3 周）。順位でポイントをもらい、合計で総合の順位が決まります</li>
+<li><span class="n">1</span>「グランプリ（CPU 8台）」：CPU の 8 台と、4 つのコースを続けて走るカップで競います（各 3 周）。カップは 4 つあります。順位でポイントをもらい、合計で総合の順位が決まります</li>
 <li><span class="n">2</span>「タイムアタック」：1 人で 3 周を走ってタイムを縮めます。はじめからダッシュ用のロケットを 3 つ持っています。ベストの走りは「ゴースト」（半透明のカート）になって、次から一緒に走ります。右上には、いま選んでいるコースのタイムアタックのベストタイムが出ます（ベストとゴーストはコースごと）</li>
 <li><span class="n">3</span>「みんなで対戦」：近くのスマホ 2〜4 台で、グランプリのカップを競います（<a href="#versus">8. みんなで対戦</a>）</li>
 <li><span class="n">4</span>「もどる」でタイトルに戻ります</li>
@@ -72,13 +72,14 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h3 id="cup-select">カップを選ぶ（グランプリ）</h3>
 <figure>
 <img src="images/manual/cup-select.jpg" width="540" height="237" alt="カップを選ぶ画面">
-<figcaption><span class="n">1</span>つむじ風カップ <span class="n">2</span>走る順の 4 コース <span class="n">3</span>つぎへ <span class="n">4</span>もどる</figcaption>
+<figcaption><span class="n">1</span>カップのタブ <span class="n">2</span>カップの名前 <span class="n">3</span>走る順の 4 コース <span class="n">4</span>つぎへ <span class="n">5</span>もどる</figcaption>
 </figure>
 <ol>
-<li><span class="n">1</span>カップの名前とマークです。一度走ると、右上にいちばんよい総合の順位（「最高 1 位」など）が出ます</li>
-<li><span class="n">2</span>カップで走る 4 コースと、その順番です：1 かもめ岬サーキット → 2 そよかぜ高原 → 3 しおだまり入り江 → 4 ながれるプール。だんだんむずかしくなります。つむじ風カップは、ドリフトのリズムで差がつくカップです</li>
-<li><span class="n">3</span>「つぎへ」で、ドライバーを選ぶ画面になります</li>
-<li><span class="n">4</span>「もどる」でタイトルにもどります</li>
+<li><span class="n">1</span>4 つのカップのタブです。押すとそのカップになります：<strong>つむじ風カップ</strong>（ドリフトのリズム）・<strong>コンパスカップ</strong>（みち選び）・<strong>ギアカップ</strong>（動くしかけを読む）・<strong>つばさカップ</strong>（高さと空中）。カップごとに、差がつく腕前がちがいます</li>
+<li><span class="n">2</span>選んでいるカップの名前とマークです。一度走ると、右上にそのカップのいちばんよい総合の順位（「最高 1 位」など）が出ます</li>
+<li><span class="n">3</span>カップで走る 4 コースと、その順番です。どのカップも、だんだんむずかしくなります（コースは <a href="#course">6. コース</a>）</li>
+<li><span class="n">4</span>「つぎへ」で、ドライバーを選ぶ画面になります</li>
+<li><span class="n">5</span>「もどる」でタイトルにもどります</li>
 </ol>
 <p>1 レースが終わるごとに、順位でポイントがもらえます（下の表）。4 レースの合計がいちばん多い人が総合優勝です（同じ点なら、最後のレースで前だった人が上）。CPU の 8 台はカップの間ずっと同じ顔ぶれで、2 レース目からは総合の順位が上の CPU ほど前からスタートします。</p>
 <table>
@@ -89,12 +90,13 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h3 id="course-select">コースを選ぶ（タイムアタック）</h3>
 <figure>
 <img src="images/manual/course-select.jpg" width="540" height="237" alt="コースを選ぶ画面">
-<figcaption><span class="n">1</span>かもめ岬サーキット <span class="n">2</span>そよかぜ高原 <span class="n">3</span>しおだまり入り江 <span class="n">4</span>ながれるプール <span class="n">5</span>つぎへ <span class="n">6</span>もどる</figcaption>
+<figcaption><span class="n">1</span>カップのタブ <span class="n">2</span>〜<span class="n">5</span>そのカップの 4 コース <span class="n">6</span>つぎへ <span class="n">7</span>もどる</figcaption>
 </figure>
 <ol>
-<li><span class="n">1</span>〜<span class="n">4</span>コースのカードを押すと、そのコースになります（黄色のふちが選んでいるコース）。カードには、コースのひとこと・形と、タイムアタックのベストタイムが出ます。選んだコースは次に開いたときも残ります</li>
-<li><span class="n">5</span>「つぎへ」で、ドライバーを選ぶ画面になります</li>
-<li><span class="n">6</span>「もどる」でタイトルにもどります</li>
+<li><span class="n">1</span>カップのタブを押すと、そのカップの 4 コースが並びます（16 コースから選べます）</li>
+<li><span class="n">2</span>〜<span class="n">5</span>コースのカードを押すと、そのコースになります（黄色のふちが選んでいるコース）。カードには、コースのひとこと・形と、タイムアタックのベストタイムが出ます。選んだコースは次に開いたときも残ります</li>
+<li><span class="n">6</span>「つぎへ」で、ドライバーを選ぶ画面になります</li>
+<li><span class="n">7</span>「もどる」でタイトルにもどります</li>
 </ol>
 <p>コースのちがいは <a href="#course">6. コース</a> を見てください。</p>
 
@@ -221,7 +223,10 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <div class="tip">アクセルを押したまま、別の指で画面のまん中や上をタッチすると、走りながらアイテムを使えます。長く触ったまま（0.8 秒より長く）離したときは使いません。</div>
 
 <h2 id="course">6. コース</h2>
-<p>コースは 4 つ。どれも 3 周です。グランプリ（つむじ風カップ）では、かもめ岬サーキット → そよかぜ高原 → しおだまり入り江 → ながれるプールの順に走ります。どのコースにも、周ごとに変わるしかけ（風・潮・流れ）があります。</p>
+<p>コースは 4 つのカップに 4 つずつ、ぜんぶで 16。どれも 3 周です。どのコースにも周ごとに変わるしかけがあり、変わるときは画面に知らせが出ます。</p>
+<h3 id="cup-tsumuji">つむじ風カップ（ドリフトのリズム）</h3>
+<p>かもめ岬サーキット → そよかぜ高原 → しおだまり入り江 → ながれるプールの順に走ります。風・潮・流れのしかけがあります。</p>
+
 <h3 id="cape">かもめ岬サーキット</h3>
 <figure>
 <img src="images/manual/cape.jpg" width="540" height="237" alt="かもめ岬サーキットの海辺の直線。遠くに灯台が見える">
@@ -266,6 +271,149 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>1 周 1053 m。丘の上の塔まで登り、<strong>巨大なウォータースライダー</strong>をくねくねと駆け下ります</li>
 <li>スライダーは<strong>半円の形</strong>で、カーブでは壁を高く駆け上がって曲がれます。底の水の流れに乗ると加速します（最後の周は流れが強くなります）</li>
 <li>スライダーの最後は大ジャンプで、プールの向こう岸へ飛びこえます。遅いとプールに落ちて戻されます</li>
+</ul>
+
+<h3 id="cup-compass">コンパスカップ（みち選び）</h3>
+<p>どのコースにも分かれ道があり、周ごと・場面ごとに、どの道が速いかが変わります。</p>
+
+<h3 id="acornwood">どんぐりの大樹の森</h3>
+<figure>
+<img src="images/manual/acornwood.jpg" width="540" height="237" alt="どんぐりの大樹の根もとで道が分かれるところ">
+<figcaption>大樹の前で、道が 3 本に分かれます。</figcaption>
+</figure>
+<ul>
+<li>1 周 1205 m。森の大樹の前で道が <strong>3 本</strong>に分かれます：根の上（細くて高い。いちばん短い）・木のうろのトンネル（アイテムボックスが多い）・地面（広い。ダッシュ板がある）</li>
+<li>根の上は道が細く、落ちると下の道に戻ります。うろの中では光るきのこが道しるべ</li>
+<li>3 周目は<strong>どんぐりが落ちてきます</strong>（「どんぐりが落ちてきた！」）。地面の赤い影が落ちる場所の合図で、当たるとスピンします</li>
+</ul>
+
+<h3 id="ruins">わすれられた遺跡</h3>
+<figure>
+<img src="images/manual/ruins.jpg" width="540" height="237" alt="砂漠の遺跡のピラミッドの横を走るところ">
+<figcaption>遺跡のピラミッドと、扉のある 2 本の道。</figcaption>
+</figure>
+<ul>
+<li>1 周 1103 m。砂漠の遺跡をぬける 2 本の近道に<strong>石の扉</strong>があります</li>
+<li>開く扉は周ごとに入れかわります：1 周目は西の扉、2 周目は東の扉（「開く扉が入れかわった！」）、3 周目は両方（「両方の扉が開いた！」）。扉の上の灯りが<strong>緑なら開いている</strong>、赤なら閉まっています</li>
+<li>扉が閉まっている道に入ると行き止まり。CPU も開いている扉の道だけを使います</li>
+</ul>
+
+<h3 id="gorge">きりの渓流くだり</h3>
+<figure>
+<img src="images/manual/gorge.jpg" width="540" height="237" alt="渓流の道の左側を流れる川の帯">
+<figcaption>道の左の水色の帯が川です。</figcaption>
+</figure>
+<ul>
+<li>1 周 1102 m。山の上から渓谷を下っていきます。道の左側の<strong>水色の帯は川</strong>で、流れに乗ると速くなりますが、岩が転がっています</li>
+<li>周ごとに<strong>霧が濃く</strong>なります（「霧が濃くなってきた！」）。道ぞいの灯籠が道しるべです</li>
+<li>滝と吊り橋、ふもとの村が見えます</li>
+</ul>
+
+<h3 id="dunes">ほしふる砂丘ラリー</h3>
+<figure>
+<img src="images/manual/dunes.jpg" width="540" height="237" alt="夕暮れの砂丘の道と光る旗のゲート">
+<figcaption>白線も縁石もない、広い砂の道。</figcaption>
+</figure>
+<ul>
+<li>1 周 1281 m。夕暮れの砂漠を走るラリーです。道は広い砂で、白線も縁石もありません。<strong>光る旗のゲート</strong>と、地面の光る矢印をたどります</li>
+<li>道には斜めに並ぶ<strong>砂丘のこぶ</strong>があり、速く走ると浮きます。こぶの少ない筋を見つけましょう</li>
+<li>3 周目は<strong>砂嵐</strong>（「砂嵐だ！」）で遠くが見えなくなります。オアシスのそばも通ります</li>
+</ul>
+
+<h3 id="cup-gear">ギアカップ（動くしかけを読む）</h3>
+<p>動くしかけは、どれも決まったリズムで動きます。灯り・信号・矢印をよく見て、先を読みましょう。</p>
+
+<h3 id="tramtown">坂の街と路面電車</h3>
+<figure>
+<img src="images/manual/tramtown.jpg" width="540" height="237" alt="坂の街の道の右の車線を走る赤い路面電車">
+<figcaption>右の車線を、赤い路面電車が走っています。</figcaption>
+</figure>
+<ul>
+<li>1 周 1143 m。港の広場から、家の並ぶ急な坂をのぼって下る街のコースです</li>
+<li>道の右の車線を<strong>路面電車</strong>がカートよりゆっくり走っています。ぶつかると止められますが、<strong>すぐ後ろにつくと風よけで速く</strong>なります</li>
+<li>3 周目は左の車線にも青い電車が走ります（「電車が 2 両になった！」）。CPU も電車をよけて走ります</li>
+</ul>
+
+<h3 id="clockwork">からくり時計工場</h3>
+<figure>
+<img src="images/manual/clockwork.jpg" width="540" height="237" alt="からくり時計工場の 3 列のコンベア">
+<figcaption>3 列のコンベア。左は進む向き、右は逆向きに流れます。</figcaption>
+</figure>
+<ul>
+<li>1 周 1120 m。歯車の工場の中を走ります</li>
+<li>道に埋めこまれた<strong>大歯車の床</strong>が回っていて、乗ると回る向きへ運ばれます。光る矢印が回る向きです</li>
+<li><strong>コンベア</strong>は 3 列：左は進む向き（速い）、まん中は止まっていて、右は逆向き（遅い）</li>
+<li>道をまたぐ門から<strong>振り子</strong>がゆれています。当たるとスピンするので、通りすぎた後ろをぬけましょう</li>
+<li>内側の大時計の穴は、チクタク回る<strong>針が橋になったときだけ</strong>渡れる近道。針が動きだすと穴に落ちて戻されます</li>
+</ul>
+
+<h3 id="nightpark">よるの遊園地</h3>
+<figure>
+<img src="images/manual/nightpark.jpg" width="540" height="237" alt="夜の遊園地のコースターの道とネオン">
+<figcaption>夜の遊園地。道の線がネオンで光ります。</figcaption>
+</figure>
+<ul>
+<li>1 周 1051 m。夜の遊園地です。入場ゲートを出ると、<strong>コースターのレール</strong>の坂をのぼって一気に下り、大きく傾いたカーブを回ります</li>
+<li><strong>コーヒーカップの広場</strong>は床ごと回っていて、カップが動く障害物になります</li>
+<li>お化け屋敷のトンネルをぬけ、観覧車の下を通ってゴール。3 周目は<strong>花火</strong>が上がります（「花火が上がった！」）</li>
+</ul>
+
+<h3 id="harbor">はね橋の港</h3>
+<figure>
+<img src="images/manual/harbor.jpg" width="540" height="237" alt="夕暮れの港の岸壁のクレーン">
+<figcaption>夕暮れの港。南の岸壁にクレーンが並びます。</figcaption>
+</figure>
+<ul>
+<li>1 周 1200 m。夕暮れの港町を回ります。東の倉庫街の回り道のかわりに、船だまりを渡る 2 本の近道に<strong>跳ね橋</strong>があります</li>
+<li>跳ね橋は上がったり下がったりをくり返し、信号で教えてくれます：<strong>緑</strong>は下がっていて渡れる、<strong>黄</strong>は坂になっていて<strong>大ジャンプ</strong>できる、<strong>赤</strong>は上がりきって通れない（回り道へ）</li>
+<li>3 周目は跳ね橋の動きが速くなります（「跳ね橋が速くなった！」）</li>
+</ul>
+
+<h3 id="cup-wing">つばさカップ（高さと空中）</h3>
+<p>落ちたら戻される高いところを、速いまま走りきるカップです。</p>
+
+<h3 id="volcano">かざんの火口</h3>
+<figure>
+<img src="images/manual/volcano.jpg" width="540" height="237" alt="火口のふちの道と、落ちてくる噴石">
+<figcaption>火口のふち。噴石が落ちてきます。</figcaption>
+</figure>
+<ul>
+<li>1 周 942 m。ふもとから尾根をのぼり、<strong>柵のない火口のふち</strong>を回ります。内側は溶岩で、落ちると戻されます</li>
+<li>ふちでは<strong>噴石</strong>が落ちてきます。地面の赤い影が合図で、当たるとスピンします。3 周目は噴石が増えます（「噴石が増えた！」）</li>
+</ul>
+
+<h3 id="icetower">こおりの塔</h3>
+<figure>
+<img src="images/manual/icetower.jpg" width="540" height="237" alt="雪の野原と、遠くの氷の塔">
+<figcaption>雪の野原の向こうに、氷の塔が見えます。</figcaption>
+</figure>
+<ul>
+<li>1 周 1260 m。氷の塔のまわりを<strong>らせんで約 300 度</strong>のぼり、塔の上から<strong>氷のすべり台</strong>で一気に下ります</li>
+<li>すべり台と<strong>凍った湖</strong>の上はすべります。曲がる前に早めに向きを変えましょう</li>
+<li>3 周目は<strong>吹雪</strong>（「吹雪が強くなった！」）で、遠くが見えなくなります</li>
+</ul>
+
+<h3 id="skyport">くもの発着場</h3>
+<figure>
+<img src="images/manual/skyport.jpg" width="540" height="237" alt="雲の上の島の道と、下に広がる海">
+<figcaption>雲の上に浮かぶ島の道。道の外は落ちます。</figcaption>
+</figure>
+<ul>
+<li>1 周 1178 m。雲の上に浮かぶ島をつなぐ道です。<strong>道の外は落ちて</strong>戻されます</li>
+<li>島と島の間は<strong>大ジャンプ</strong>で飛びこえます（2 か所）。ダッシュ板で勢いをつけましょう</li>
+<li>道に浮かぶ<strong>光る輪</strong>をくぐると加速します。空には飛行機が飛んでいます</li>
+<li>3 周目は滑走路に<strong>追い風</strong>が吹きます（「追い風が吹いてきた！」）</li>
+</ul>
+
+<h3 id="gyroring">ジャイロの輪</h3>
+<figure>
+<img src="images/manual/gyroring.jpg" width="540" height="237" alt="宇宙に浮かぶ輪の道と、輪のある惑星">
+<figcaption>宇宙に浮かぶ輪。遠くに輪のある惑星。</figcaption>
+</figure>
+<ul>
+<li>1 周 1313 m。宇宙に浮かぶ輪のコースです。<strong>重力が弱く</strong>、ジャンプが長くふわっと飛びます</li>
+<li>両はしは大きく傾いた半円。東の半円は、<strong>こまの軸</strong>（光る縁の細い橋）でまっすぐ近道できますが、落ちると戻されます</li>
+<li>道をよこぎって回る<strong>光る輪</strong>をくぐると加速。3 周目は輪の回転が速くなります（「輪の回転が速くなった！」）</li>
 </ul>
 
 <h3 id="courseout">コースアウトと逆走</h3>
