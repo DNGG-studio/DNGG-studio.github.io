@@ -37,7 +37,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><a href="#screen">レース中の画面の見方（後方の小窓）</a></li>
 <li><a href="#item">アイテムとトリック</a></li>
 <li><a href="#course">コース（10 カップの 40 コース・立体交差・コースアウトと逆走）</a></li>
-<li><a href="#result">一時停止・結果・表彰式</a></li>
+<li><a href="#result">一時停止・結果・振り返り・表彰式</a></li>
 <li><a href="#versus">みんなで対戦（近くのスマホと）</a></li>
 <li><a href="#battle">旗取りバトル</a></li>
 <li><a href="#settings">設定</a></li>
@@ -538,7 +538,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">1</span>道を逆向きに走ると、すぐに画面の上のほうに<strong>赤い丸の U ターンの矢印と「逆走！」</strong>が出て、ピッポッと警告音が鳴ります。逆を向いたまま止まっても出たままです。道の向きへ向き直して走り出すと消えます</li>
 </ul>
 
-<h2 id="result">7. 一時停止・結果・表彰式</h2>
+<h2 id="result">7. 一時停止・結果・振り返り・表彰式</h2>
 <p>ゴールしたあとは、カートが自動でコースをゆっくり走り続けます。ほかのカートがゴールするまで、まわりを回るカメラで見られます。</p>
 <p>レース中に右上の<span class="n">8</span>（<a href="#screen">4.</a> の画像）を押すと一時停止します。</p>
 <figure>
@@ -553,26 +553,39 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 </ol>
 <figure>
 <img src="images/manual/results.jpg" width="540" height="237" alt="グランプリの結果">
-<figcaption><span class="n">1</span>順位とタイム <span class="n">2</span>このレースのポイント <span class="n">3</span>合計 <span class="n">4</span>次のレース／表彰式へ <span class="n">5</span>タイトルへ</figcaption>
+<figcaption><span class="n">1</span>順位（1〜3 位はメダルつき） <span class="n">2</span>このレースのポイント <span class="n">3</span>合計 <span class="n">4</span>次のレース／表彰式へ <span class="n">5</span>タイトルへ</figcaption>
 </figure>
 <ol>
-<li><span class="n">1</span>グランプリでは、全員の順位とゴールのタイムが出ます。上にはカップの名前と「レース 4/4」のような何レース目かが出ます</li>
+<li><span class="n">1</span>上の大きな札に自分の順位が出ます（1〜3 位は金・銀・銅のメダルと札の色）。その下にカップの名前・「レース 1/4」のような何レース目か・コースの名前が出ます。表には全員の順位とゴールのタイムが並び、自分の行は黄色です</li>
 <li><span class="n">2</span>このレースでもらったポイントです（<a href="#cup-select">ポイントの表</a>）</li>
 <li><span class="n">3</span>ここまでのポイントの合計です</li>
-<li><span class="n">4</span>「次のレース」で次のコースへ進みます（コースを作る間、少し「読み込み中」になります）。4 レース目のあとは「表彰式へ」になります</li>
+<li><span class="n">4</span>「次のレース」で次のコースへ進みます（コースを作る間、少し「読み込み中」になります）。4 レース目のあとは「表彰式へ」になり、押すと<a href="#replay">カップの振り返り</a>が始まります</li>
 <li><span class="n">5</span>「タイトルへ」でタイトルに戻ります（カップはそこで終わりです）</li>
 </ol>
-<p>タイムアタックでは、タイムと各周のタイム、ベストタイムが出ます（ベストを縮めると「ベスト更新！」）。「もう一度」で同じコースをもう一度走ります。</p>
+<p>タイムアタックでは、上の札にタイム、その下に各周のタイムとベストタイムが出ます（ベストを縮めると「ベスト更新！」）。「もう一度」で同じコースをもう一度走ります。</p>
+
+<h3 id="replay">カップの振り返り（グランプリ）</h3>
+<p>表彰式の前に、カップの 4 レースの中から自分のいい走りを 3 場面（1 場面 10 秒、ぜんぶで 30 秒ほど）選んで、リプレイで流します。抜いた・トップに立った・スーパー／ウルトラミニターボ・大ジャンプ・トリック・アイテムを当てた・ゴールした場面が選ばれやすくなります。</p>
+<figure>
+<img src="images/manual/replay.jpg" width="540" height="237" alt="カップの振り返り（リプレイ）">
+<figcaption><span class="n">1</span>リプレイの印 <span class="n">2</span>だれの、どんな場面か <span class="n">3</span>何場面目か <span class="n">4</span>とばす</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>リプレイの間は、映画のように上下に黒い帯が出ます。カメラはうしろ・道ばた・前・まわりと切りかわります</li>
+<li><span class="n">2</span>ドライバーの顔と名前、場面の題（「2 台抜き！」「トップに立った！」など）、何レース目のどのコースかが出ます</li>
+<li><span class="n">3</span>何場面目か（「1/3」）です。レースが変わるところでは「リプレイ」の札が出て、その間にコースを用意します</li>
+<li><span class="n">4</span>「とばす」（または戻るボタン）で、振り返りをとばして表彰式へ進みます</li>
+</ol>
 
 <h3 id="awards">表彰式（グランプリ）</h3>
 <figure>
 <img src="images/manual/awards.jpg" width="540" height="237" alt="表彰式">
-<figcaption><span class="n">1</span>自分の総合の順位 <span class="n">2</span>表彰台（1〜3 位） <span class="n">3</span>4 位から下 <span class="n">4</span>もう一度 <span class="n">5</span>タイトルへ</figcaption>
+<figcaption><span class="n">1</span>自分の総合の順位 <span class="n">2</span>表彰台（1〜3 位） <span class="n">3</span>4 位から下（左右） <span class="n">4</span>もう一度 <span class="n">5</span>タイトルへ</figcaption>
 </figure>
 <ol>
-<li><span class="n">1</span>カップでの自分の総合の順位です。いちばんよい順位はカップを選ぶ画面に残ります</li>
-<li><span class="n">2</span>総合の 1〜3 位が、顔とポイントつきで表彰台に上がります</li>
-<li><span class="n">3</span>4 位から下の順位とポイントです（自分は黄色）</li>
+<li><span class="n">2</span>はじめは表彰台が「?」になっていて、3 位 → 2 位 → 1 位の順に、顔と名前・ポイントつきで発表されます。1 位の発表で歓声と紙ふぶき</li>
+<li><span class="n">1</span>最後に、カップでの自分の総合の順位が判のように押されて決まります。いちばんよい順位はカップを選ぶ画面に残ります。次のカップが選べるようになったときは、その下に出ます</li>
+<li><span class="n">3</span>4 位から下の順位とポイントです（左右に並びます。自分は黄色）。発表の途中で画面を押すと、最後の形まで飛ばせます</li>
 <li><span class="n">4</span>「もう一度」で同じカップを 1 レース目から走ります</li>
 <li><span class="n">5</span>「タイトルへ」でタイトルに戻ります</li>
 </ol>
