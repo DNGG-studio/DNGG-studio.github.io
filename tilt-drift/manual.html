@@ -32,7 +32,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 
 <ol class="toc">
 <li><a href="#start">はじめに：タイトル・グランプリ・カップ／コース・ドライバー・遊び方</a></li>
-<li><a href="#control">ボタンと傾け方</a></li>
+<li><a href="#control">ボタンと傾け方（操作のタイプ 2 通り）</a></li>
 <li><a href="#drift">ドリフトとターボ・スリップストリーム</a></li>
 <li><a href="#screen">レース中の画面の見方（後方の小窓）</a></li>
 <li><a href="#item">アイテムとトリック</a></li>
@@ -53,7 +53,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">1</span>「グランプリ」：レースのモードを選ぶ画面を開きます（下の「グランプリの中」）</li>
 <li><span class="n">2</span>「旗取りバトル」：広場で CPU と旗を取りあいます（<a href="#battle">9. 旗取りバトル</a>）</li>
 <li><span class="n">3</span>「遊び方」で、操作とレースのこつをまとめた画面を開きます（下の「遊び方の画面」）</li>
-<li><span class="n">4</span>遊び方の隣の「設定」で、傾きの強さ・向き・音・言語を変えられます（<a href="#settings">10. 設定</a>）</li>
+<li><span class="n">4</span>遊び方の隣の「設定」で、操作のタイプ・傾きの強さ・向き・音・言語を変えられます（<a href="#settings">10. 設定</a>）</li>
 <li><span class="n">5</span>いちばん下の「DNGG-studio のほかのアプリ」で、ほかのアプリの一覧を端末のブラウザで開きます</li>
 </ol>
 <h3 id="grandprix-menu">グランプリの中</h3>
@@ -138,7 +138,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figcaption><span class="n">1</span>操作 <span class="n">2</span>レースのこつ <span class="n">3</span>もどる <span class="n">4</span>詳しい遊び方（Web ページ）</figcaption>
 </figure>
 <ol>
-<li><span class="n">1</span>ボタンと傾け方・タッチのまとめです（くわしくは <a href="#control">2.</a>）</li>
+<li><span class="n">1</span>ボタンと傾け方・タッチのまとめです。設定で選んでいる操作のタイプの説明が出ます（くわしくは <a href="#control">2.</a>）</li>
 <li><span class="n">2</span>ターボ・アイテム・エネルギーボトル・ロケットスタートのこつです</li>
 <li><span class="n">3</span>「もどる」でタイトルに戻ります</li>
 <li><span class="n">4</span>このページを端末のブラウザで開きます</li>
@@ -149,7 +149,9 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 </figure>
 
 <h2 id="control">2. ボタンと傾け方</h2>
-<p>画面の左半分と右半分が、それぞれ大きなボタンです（下の角の丸い印は目印です。画面の左右どこを押してもかまいません）。</p>
+<p>画面の左半分と右半分が、それぞれ大きなボタンです（下の角の丸い印は目印です。画面の左右どこを押してもかまいません）。ハンドルはどちらもスマホの傾きです。</p>
+<p>操作のタイプは 2 通りあり、<a href="#settings">設定</a>か、レース中のアイテムの右のボタンで選べます（はじめは「左右ボタン」）。</p>
+<h3 id="control-sides">タイプ 1：左右ボタン</h3>
 <table>
 <tr><th>操作</th><th>動き</th></tr>
 <tr><td>左右を両方押す</td><td>まっすぐ加速</td></tr>
@@ -158,7 +160,25 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <tr><td>片方を押して、同じ向きに傾ける</td><td>ドリフト（<a href="#drift">3. ドリフトとターボ</a>）</td></tr>
 <tr><td>何も押さない</td><td>アクセルを離して、だんだん遅くなります</td></tr>
 </table>
-<div class="tip">スタートのカウントダウンで、GO の直前に両方押すと「ロケットスタート！」。早く押しすぎると「エンスト…」で出遅れます。</div>
+<h3 id="control-accel">タイプ 2：アクセル＋ドリフト</h3>
+<figure>
+<img src="images/manual/control-type.jpg" width="540" height="237" alt="アクセル＋ドリフトのボタンと、操作のタイプの切り替えボタン">
+<figcaption><span class="n">1</span>ドリフトのボタン（水色） <span class="n">2</span>アクセルのボタン（緑） <span class="n">3</span>操作のタイプの切り替え</figcaption>
+</figure>
+<p>片側がアクセル、もう片側がドリフトのボタンになります。アクセルを右・左のどちらにするかは<a href="#settings">設定</a>の「アクセルの側」で選びます（画像はアクセルが右）。</p>
+<table>
+<tr><th>操作</th><th>動き</th></tr>
+<tr><td><span class="n">2</span>アクセルを押している間</td><td>ずっとアクセルを踏んだまま、まっすぐ加速します（タイプ 1 の両押しと同じ）</td></tr>
+<tr><td>スマホを傾ける</td><td>ハンドル（タイプ 1 と同じ）</td></tr>
+<tr><td><span class="n">1</span>ドリフトを押して、曲がる向きに傾ける</td><td>傾けた向きへドリフト。向きはドリフトを押している間は変わりません。少し傾けてから押しても、押してから傾けてもかまいません</td></tr>
+<tr><td>ドリフトのボタンを離す</td><td>ドリフトが終わり、ためた分のミニターボ（<a href="#drift">3. ドリフトとターボ</a>）</td></tr>
+<tr><td>何も押さない</td><td>アクセルを離して、だんだん遅くなります</td></tr>
+</table>
+<ul>
+<li><span class="n">3</span>アイテムの右の上のボタンを押すたびに、「左右ボタン」→「アクセル＋ドリフト（アクセルは右）」→「アクセル＋ドリフト（アクセルは左）」と切りかわり、画面のまん中に名前が出ます。ボタンの絵は、左右のボタンの色（黄色と黄色＝左右ボタン、緑＝アクセル・水色＝ドリフト）と数字の 1・2 で今のタイプを表します</li>
+<li>選んだタイプは保存され、設定の画面と同じものになります</li>
+</ul>
+<div class="tip">スタートのカウントダウンで、GO の直前にアクセル（タイプ 1 では両方）を押すと「ロケットスタート！」。早く押しすぎると「エンスト…」で出遅れます。</div>
 
 <h2 id="drift">3. ドリフトとターボ</h2>
 <figure>
@@ -186,29 +206,30 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h2 id="screen">4. レース中の画面の見方</h2>
 <figure>
 <img src="images/manual/race-hud.jpg" width="540" height="237" alt="レース中の画面">
-<figcaption><span class="n">1</span>左のボタン <span class="n">2</span>右のボタン <span class="n">3</span>ハンドルの傾きと速さ <span class="n">4</span>アイテム <span class="n">5</span>周回とタイム <span class="n">6</span>順位 <span class="n">7</span>ミニマップ <span class="n">8</span>一時停止 <span class="n">9</span>エネルギーボトル</figcaption>
+<figcaption><span class="n">1</span>左のボタン <span class="n">2</span>右のボタン <span class="n">3</span>ハンドルの傾きと速さ <span class="n">4</span>アイテム <span class="n">5</span>周回とタイム <span class="n">6</span>順位 <span class="n">7</span>ミニマップ <span class="n">8</span>一時停止 <span class="n">9</span>エネルギーボトル <span class="n">10</span>操作のタイプと後方の小窓のボタン</figcaption>
 </figure>
 <ul>
-<li><span class="n">1</span><span class="n">2</span>押しているボタンはオレンジ色になって沈みます</li>
+<li><span class="n">1</span><span class="n">2</span>押しているボタンはオレンジ色になって沈みます（アクセル＋ドリフトのときは、緑のアクセルと水色のドリフトで、押すと白っぽくなって沈みます）</li>
 <li><span class="n">3</span>ハンドルの絵が、今のスマホの傾きに合わせて回ります。下は速さ（km/h）。ブースト中はオレンジ色になります</li>
 <li><span class="n">4</span>持っているアイテム。アイテムボックスを取ると、ルーレットが回って決まります</li>
 <li><span class="n">5</span>旗の絵の白い札が何周目か（2/3 なら 3 周のうちの 2 周目）、となりの紺の札がスタートからのタイム</li>
 <li><span class="n">6</span>今の順位のメダル（グランプリだけ）。1 位は金・2 位は銀・3 位は銅・4 位から下は青で、順位が上がると緑、下がると赤に一瞬光ります。横の「/9」は走っている台数です。タイムアタックでは、ここにベストタイムが出ます</li>
 <li><span class="n">7</span>コースの形と、みんなの位置。大きい白ふちの点が自分です。黄色の点線は近道です</li>
 <li><span class="n">8</span>押すと一時停止します</li>
+<li><span class="n">10</span>アイテムの右に縦に並んだ小さなボタン。上は操作のタイプの切り替え（<a href="#control-accel">タイプ 2</a>）、下は後方の小窓を出す・消す（下の説明）</li>
 <li><span class="n">9</span>エネルギーボトルの数（10 個まで）。満タンになると光ります。0 個のときは赤く点滅します（<a href="#bottle">下の説明</a>）</li>
 </ul>
 
 <h3 id="rearview">後方の小窓</h3>
 <figure>
-<img src="images/manual/rear-view.jpg" width="540" height="237" alt="左上の後方の小窓と、出す・消すのボタン">
+<img src="images/manual/rear-view.jpg" width="540" height="237" alt="アイテムの右の、後方の小窓を出す・消すボタンと、左上の後方の小窓">
 <figcaption><span class="n">1</span>後方の小窓のボタン <span class="n">2</span>後方の小窓（後ろから来るカートやアイテムが見えます）</figcaption>
 </figure>
 <ul>
-<li>左上の<span class="n">1</span>のボタンを押すたびに、後ろを映す小窓<span class="n">2</span>を出す・消すが切りかわります。出しているときはボタンが黄色になります</li>
+<li>アイテムの右の下の段の<span class="n">1</span>のボタンを押すたびに、後ろを映す小窓<span class="n">2</span>を出す・消すが切りかわります。出しているときはボタンが黄色になります</li>
 <li>選んだほうは保存され、次のレースでもそのままです。はじめは消えています</li>
 <li>小窓には自分のカートは映らず、段差やジャンプでも揺れません</li>
-<li>グランプリ・タイムアタック・みんなで対戦のレースと、旗取りバトルで使えます（旗取りバトルでは、左上の残り時間・旗の下に出ます）</li>
+<li>グランプリ・タイムアタック・みんなで対戦のレースと、旗取りバトルで使えます（旗取りバトルでは、左上の残り時間・旗の下に出ます。ボタンはどちらもアイテムの右です）</li>
 </ul>
 
 <h3 id="bottle">エネルギーボトル</h3>
@@ -730,15 +751,17 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h2 id="settings">10. 設定</h2>
 <figure>
 <img src="images/manual/settings.jpg" width="540" height="237" alt="設定の画面">
-<figcaption><span class="n">1</span>傾きの強さ <span class="n">2</span>傾きを反対に <span class="n">3</span>音 <span class="n">4</span>言語 <span class="n">5</span>いまの傾き <span class="n">6</span>もどる</figcaption>
+<figcaption><span class="n">1</span>操作のタイプ <span class="n">2</span>アクセルの側 <span class="n">3</span>傾きの強さ <span class="n">4</span>傾きを反対に <span class="n">5</span>音 <span class="n">6</span>言語 <span class="n">7</span>いまの傾き <span class="n">8</span>もどる</figcaption>
 </figure>
 <ol>
-<li><span class="n">1</span>「−」「＋」で、傾けたときの曲がりやすさを変えます（0.5〜2.5）。少し傾けただけで曲がりすぎるときは小さく、大きく傾けないと曲がらないときは大きくします</li>
-<li><span class="n">2</span>押すたびに「ふつう」と「反対」が入れ替わります。傾けた向きと逆に曲がるときは「反対」にします</li>
-<li><span class="n">3</span>音楽と効果音の「あり」「なし」</li>
-<li><span class="n">4</span>画面の言語を選びます（下の画像）</li>
-<li><span class="n">5</span>今のスマホの傾きの角度です。画面をハンドルのように回して、数字が変わるかを確かめられます</li>
-<li><span class="n">6</span>「もどる」でタイトルに戻ります</li>
+<li><span class="n">1</span>「左右ボタン」か「アクセル＋ドリフト」を選びます（<a href="#control">2. ボタンと傾け方</a>）。選んでいるほうがオレンジ色です</li>
+<li><span class="n">2</span>「アクセル＋ドリフト」のときだけ出ます。アクセルを画面の「左」「右」のどちらにするかを選びます（もう片方がドリフト）。「左右ボタン」のときは、ここに左右ボタンの使い方が短く出ます</li>
+<li><span class="n">3</span>「−」「＋」で、傾けたときの曲がりやすさを変えます（0.5〜2.5）。少し傾けただけで曲がりすぎるときは小さく、大きく傾けないと曲がらないときは大きくします</li>
+<li><span class="n">4</span>押すたびに「ふつう」と「反対」が入れ替わります。傾けた向きと逆に曲がるときは「反対」にします</li>
+<li><span class="n">5</span>音楽と効果音の「あり」「なし」</li>
+<li><span class="n">6</span>画面の言語を選びます（下の画像）</li>
+<li><span class="n">7</span>今のスマホの傾きの角度です。画面をハンドルのように回して、数字が変わるかを確かめられます</li>
+<li><span class="n">8</span>「もどる」でタイトルに戻ります</li>
 </ol>
 <figure>
 <img src="images/manual/language.jpg" width="540" height="237" alt="言語の一覧">
@@ -747,6 +770,8 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <p>欧州など、広告の同意が必要な地域では、設定に「広告の同意の設定」のボタンが出て、同意の内容を変えられます。設定の「プライバシーポリシー」で、このアプリのプライバシーポリシーを開きます。</p>
 
 <h2 id="faq">11. よくある質問</h2>
+<h3>両方のボタンを押し続けるのがつらい</h3>
+<p>設定の「操作のタイプ」を「アクセル＋ドリフト」にすると、片方の指でアクセルを押しているだけで走り、曲がるときにもう片方でドリフトのボタンを押します（<a href="#control-accel">タイプ 2</a>）。</p>
 <h3>曲がりすぎる・曲がらない</h3>
 <p>設定の「傾きの強さ」を変えてください。逆に曲がるときは「傾きを反対に」を「反対」にします。</p>
 <h3>まっすぐ持っているのに曲がる</h3>
