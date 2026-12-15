@@ -17,6 +17,7 @@ img{max-width:100%;height:auto}
 ol li,ul li{margin:.2em 0}
 figure{margin:12px 0}
 figure img{display:block;width:100%;max-width:540px;border:1px solid #ddd;border-radius:10px}
+.figs{display:flex;flex-wrap:wrap;gap:12px}.figs figure{width:250px;margin:0}
 figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
 .n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
@@ -36,7 +37,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><a href="#drift">ドリフトとターボ・スリップストリーム</a></li>
 <li><a href="#screen">レース中の画面の見方（後方の小窓）</a></li>
 <li><a href="#item">アイテムとトリック</a></li>
-<li><a href="#course">コース（10 カップの 40 コース・立体交差・コースアウトと逆走）</a></li>
+<li><a href="#course">コース（10 カップの 40 コース・立体交差・コースのしかけ・コースアウトと逆走）</a></li>
 <li><a href="#result">一時停止・結果・振り返り・表彰式</a></li>
 <li><a href="#versus">みんなで対戦（近くのスマホと）</a></li>
 <li><a href="#battle">旗取りバトル</a></li>
@@ -593,6 +594,35 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><strong>りゅうせいのらせん</strong>（1 周 1530 m）：高い台から、らせんを 2 周半くだります</li>
 <li><strong>ほうき星の尾</strong>（1 周 1225 m）：三つ葉の結び目の形。3 か所で交差します</li>
 </ul>
+
+<h3 id="gimmick">コースのしかけ（ギミック）</h3>
+<p>多くのコースには、そのコースだけの<strong>しかけ</strong>があります。動くものは決まったリズムで動き、合図（影・灯り・音・波など）が出てから来ます。ぶつかるとはね返されたりスピンしたりしますが、コースアウトにはなりません。CPU もよけて走ります。</p>
+<div class="figs">
+<figure><img src="images/manual/gim-ruins.jpg" width="540" height="304" alt="転がる大岩"><figcaption><strong>わすれられた遺跡</strong>：長い通路を大岩が転がってきます。わきへよけましょう</figcaption></figure>
+<figure><img src="images/manual/gim-dunes.jpg" width="540" height="304" alt="舞い上がる砂"><figcaption><strong>ほしふる砂丘ラリー</strong>：2 周目から砂が舞い、先が見えにくくなります</figcaption></figure>
+<figure><img src="images/manual/gim-chouhills.jpg" width="540" height="304" alt="モグラ"><figcaption><strong>ちょうむすびの丘</strong>：道の穴からモグラが顔を出します。ぶつかるとはね返されます</figcaption></figure>
+<figure><img src="images/manual/gim-spiralpark.jpg" width="540" height="304" alt="回る床"><figcaption><strong>うずまき立体駐車場</strong>：屋上の回る床（ターンテーブル）で、横へ流されます</figcaption></figure>
+<figure><img src="images/manual/gim-overpass.jpg" width="540" height="304" alt="周ごとの別ルート"><figcaption><strong>からまり高架のまち</strong>：1 周目は地上の裏通り、2 周目は高架、3 周目はどちらでも走れます（門が切りかわります）</figcaption></figure>
+<figure><img src="images/manual/gim-mineshaft.jpg" width="540" height="304" alt="石のプレス"><figcaption><strong>こうざんトロッコ坑道</strong>：坑道の石のプレスが上下します。上がっている間にくぐりましょう</figcaption></figure>
+<figure><img src="images/manual/gim-birdcanal.jpg" width="540" height="304" alt="渡し船"><figcaption><strong>わたり鳥の運河</strong>：渡し場を船が行き来して、道を横切ります</figcaption></figure>
+<figure><img src="images/manual/gim-fireflycave.jpg" width="540" height="304" alt="暗くなる区間"><figcaption><strong>ほたる洞くつ</strong>：2 周目から奥の明かりが消え、ほたるの光だけになります</figcaption></figure>
+<figure><img src="images/manual/gim-undergroundlake.jpg" width="540" height="304" alt="揺れるつり橋"><figcaption><strong>地底湖のつり橋</strong>：高いほうのつり橋が左右に揺れ、横へ押されます。まん中は揺れが小さめです</figcaption></figure>
+<figure><img src="images/manual/gim-mushroomroots.jpg" width="540" height="304" alt="はねるきのこ"><figcaption><strong>きのこ谷の根っこ道</strong>：道の上の赤いきのこの傘を踏むと、高くはねて少し加速します</figcaption></figure>
+<figure><img src="images/manual/gim-waterfallgorge.jpg" width="540" height="304" alt="流れてくる丸太"><figcaption><strong>たきつぼ渓谷</strong>：川を丸太が流れてきて道を横切ります。当たるとスピンします</figcaption></figure>
+<figure><img src="images/manual/gim-floatlake.jpg" width="540" height="304" alt="沈む土手"><figcaption><strong>うきはしの湖</strong>：2 周目・3 周目に、湖の中の土手が 1 か所ずつ沈みます。水の中は遅くなります</figcaption></figure>
+<figure><img src="images/manual/gim-raindam.jpg" width="540" height="304" alt="ダムの放水"><figcaption><strong>雨ふりダム</strong>：ダムの上の直線で、放水が順に道を横切ります。水がちょろちょろ出たら合図です</figcaption></figure>
+<figure><img src="images/manual/gim-whirlstrait.jpg" width="540" height="304" alt="うず潮"><figcaption><strong>うずしお海峡</strong>：低い橋の横のうず潮が、カートを引きこみます。外側を走れば安全です</figcaption></figure>
+<figure><img src="images/manual/gim-sakuracastle.jpg" width="540" height="304" alt="おみこしの行列"><figcaption><strong>さくらの城下町</strong>：おみこしの行列がゆっくり道を横切ります。すき間を抜けましょう</figcaption></figure>
+<figure><img src="images/manual/gim-sunflowerbridge.jpg" width="540" height="304" alt="風車の羽根"><figcaption><strong>ひまわりの歩道橋</strong>：道の横の風車の羽根が、道の端をかすめます。羽根の影が合図です</figcaption></figure>
+<figure><img src="images/manual/gim-momijibridge.jpg" width="540" height="304" alt="落ち葉の山"><figcaption><strong>もみじのつり橋</strong>：落ち葉の山に入ると少し遅くなりますが、中にアイテムがあります（1 つの山で 1 周に 1 回）</figcaption></figure>
+<figure><img src="images/manual/gim-snowfestival.jpg" width="540" height="304" alt="凍った池"><figcaption><strong>ゆきまつり広場</strong>：凍った池の上はよくすべります。壁走りでよけることもできます</figcaption></figure>
+<figure><img src="images/manual/gim-subwaystation.jpg" width="540" height="304" alt="踏切の電車"><figcaption><strong>ちかてつの駅</strong>：踏切を電車が通ります。鐘が鳴って遮断機が下りたら、止まるか急いで渡りましょう</figcaption></figure>
+<figure><img src="images/manual/gim-skyroof.jpg" width="540" height="304" alt="ビル風"><figcaption><strong>まてんろうの屋上</strong>：ビルのすき間で、時々強い横風が吹きます。吹き流しが横になびいたら合図です</figcaption></figure>
+<figure><img src="images/manual/gim-constellation.jpg" width="540" height="304" alt="星の加速床"><figcaption><strong>せいざの回廊</strong>：5 か所の交差に星の加速床があります。1 周のうちに 5 つ順に踏むと、大きく加速します</figcaption></figure>
+<figure><img src="images/manual/gim-mooncrater.jpg" width="540" height="304" alt="月面車"><figcaption><strong>つきのクレーター基地</strong>：クレーターの底を月面車が 8 の字に走り回ります</figcaption></figure>
+<figure><img src="images/manual/gim-meteorspiral.jpg" width="540" height="304" alt="流れ星"><figcaption><strong>りゅうせいのらせん</strong>：流れ星が降ってきます。地面の赤い影が合図です。最後の周は数が増えます</figcaption></figure>
+<figure><img src="images/manual/gim-comettail.jpg" width="540" height="304" alt="光の帯"><figcaption><strong>ほうき星の尾</strong>：光の帯に乗っている間は加速します。周ごとに帯の位置が変わります</figcaption></figure>
+</div>
 
 <h3 id="courseout">コースアウトと逆走</h3>
 <ul>
