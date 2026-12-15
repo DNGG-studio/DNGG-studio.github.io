@@ -26,7 +26,7 @@
       }
     },
     {
-      id: 'talking-clock', category: 'tool', icon: true, manual: true,
+      id: 'talking-clock', category: 'tool', icon: true, manual: true, play: 'jp.dngg.talkingclock',
       shots: [['1', 'コーギーの写真の着せ替え', 'Corgi photo theme'], ['2', '夕日の海と針の時計', 'Ocean sunset with an analog face'], ['3', '着せ替えのカテゴリー', 'Theme categories'], ['4', '設定の画面', 'Settings']], enShots: true,
       name: { ja: 'しゃべる時計', en: 'Talking Clock' },
       desc: {
@@ -35,7 +35,7 @@
       }
     },
     {
-      id: 'morning-news', category: 'tool', icon: true, manual: true,
+      id: 'morning-news', category: 'tool', icon: true, manual: true, play: 'jp.dngg.morningnews',
       shots: [['1', '次の再生と予定の一覧', 'Next playback and schedules'], ['2', '再生の画面に重ねる時計と天気', 'Clock and weather over the player'], ['3', 'NAS のフォルダの情報源', 'A NAS folder as a source'], ['4', '時計と天気の設定', 'Clock and weather settings']], enShots: true,
       name: { ja: 'おはようニュースタイマー', en: 'Good Morning News Timer' },
       desc: {
@@ -62,7 +62,7 @@
       }
     },
     {
-      id: 'photo-privacy-share', category: 'tool', icon: true, manual: true,
+      id: 'photo-privacy-share', category: 'tool', icon: true, manual: true, play: 'jp.dngg.photoprivacy',
       shots: [['1', 'はじめの画面', 'Home'], ['2', '位置情報のある写真に赤い札', 'Red badges on photos with location'], ['3', '入っている情報を危ない順に', 'Hidden info, most sensitive first'], ['4', '消した項目にチェック', 'Checks for removed info']], enShots: true,
       name: { ja: '写真の撮影情報削除', en: 'Photo Info Remover' },
       desc: {
@@ -71,7 +71,7 @@
       }
     },
     {
-      id: 'subscription-keeper', category: 'tool', icon: true, manual: true,
+      id: 'subscription-keeper', category: 'tool', icon: true, manual: true, play: 'jp.dngg.subkeeper',
       shots: [['1', '今月の支払いと更新が近い順の一覧', 'This month and upcoming renewals'], ['2', '1 分で入れる契約の登録', 'Add a subscription in a minute'], ['3', '1 年の見込みと 6 か月の支払い', 'The coming year and next 6 months'], ['4', '解約して減った金額', 'Money saved by cancelling']], enShots: true,
       name: { ja: 'サブスク見張り帳', en: 'Subscription Keeper' },
       desc: {
@@ -125,7 +125,7 @@
       }
     },
     {
-      id: 'biribiri-course', category: 'game', icon: true, manual: true,
+      id: 'biribiri-course', category: 'game', icon: true, manual: true, play: 'jp.dngg.biribiri',
       shots: [['1', '鉄に触れずに運べ', 'Don\'t touch the metal'], ['2', '道が下をくぐる立体交差', 'Paths that pass under themselves'], ['3', '動く仕掛け', 'Moving traps'], ['4', '2 つの遊び方', 'Two ways to play']], enShots: true,
       name: { ja: '電流ハラハライライラ棒', en: 'Buzz Path' },
       desc: {
@@ -134,7 +134,7 @@
       }
     },
     {
-      id: 'yubi-racket', category: 'game', icon: true, manual: true,
+      id: 'yubi-racket', category: 'game', icon: true, manual: true, play: 'jp.dngg.yubiracket',
       shots: [['1', '指でなぞってスマッシュ', 'Swipe to smash'], ['2', 'かわいい動物たちとテニス', 'Tennis with cute animals'], ['3', '5 つの大会・30 ぴきのライバル', '5 tournaments, 30 rivals'], ['6', '練習コートで腕みがき', 'Practice court']], enShots: true,
       name: { ja: 'スワイプスマッシュ', en: 'Swipe Smash' },
       desc: {
