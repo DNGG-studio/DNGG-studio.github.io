@@ -120,8 +120,8 @@
       shots: [['1', 'タイトル画面', 'Title screen'], ['2', 'プレイ画面', 'Gameplay'], ['karakuri', 'からくり屋敷のステージ', 'Karakuri house stage'], ['4', '銀河のステージ', 'Galaxy stage']], enShots: true,
       name: { ja: 'Block KUMIKI', en: 'Block KUMIKI' },
       desc: {
-        ja: 'ピースを置いて、そろえて、消す。木のぬくもりのブロックパズル。',
-        en: 'Place, line up and clear! A warm wooden block puzzle.'
+        ja: '木のブロックパズル。ピースを置いて、縦か横の列をそろえて消そう。',
+        en: 'Wooden block puzzle: place pieces, fill rows or columns, and clear the lines!'
       }
     },
     {
