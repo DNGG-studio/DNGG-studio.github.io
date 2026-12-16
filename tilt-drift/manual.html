@@ -753,6 +753,11 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">4</span>2 人以上そろうと、部屋を作った人の画面に「スタート！」が出ます（それまでは「2 人そろうとスタートできます」）。押すと全員のスマホでコースを作り、1 レース目が始まります</li>
 <li><span class="n">5</span>「もどる」で部屋を閉じます。入った人の画面では、ここが「抜ける」で、ほかの人はそのまま残ります。入った人の画面には「部屋を作った人のスタートを待っています」と出ます</li>
 </ol>
+<figure>
+<img src="images/manual/versus-lobby-record.jpg" width="540" height="270" alt="前に対戦した人の枠に出る勝ち負け">
+<figcaption><span class="n">1</span>前に対戦した人の枠には、ドライバーと型のかわりに、その人との勝ち負け（「0勝 1敗」など）が黄色で出ます</figcaption>
+</figure>
+<p>勝ち負けは、設定の「<a href="#records">記録とデータ</a>」でも見られます。</p>
 <h3 id="versus-race">対戦のレース</h3>
 <figure>
 <img src="images/manual/versus-race.jpg" width="540" height="304" alt="対戦のレース中の画面">
@@ -876,6 +881,32 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 </figure>
 <p>欧州など、広告の同意が必要な地域では、設定に「広告の同意の設定」のボタンが出て、同意の内容を変えられます。設定の「プライバシーポリシー」で、このアプリのプライバシーポリシーを開きます。</p>
 
+<h3 id="records">記録とデータ（対戦の記録・記録を消す）</h3>
+<figure>
+<img src="images/manual/settings-records.jpg" width="540" height="270" alt="設定の右上の「記録とデータ」">
+<figcaption><span class="n">1</span>設定の右上の「記録とデータ」で開きます</figcaption>
+</figure>
+<figure>
+<img src="images/manual/records.jpg" width="540" height="270" alt="記録とデータの画面">
+<figcaption><span class="n">1</span>対戦の記録 <span class="n">2</span>対戦の記録を消す <span class="n">3</span>グランプリの記録を消す <span class="n">4</span>タイムアタックの記録を消す <span class="n">5</span>もどる</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>みんなで対戦（<a href="#versus">8.</a>・<a href="#battle-versus">みんなで旗取りバトル</a>）で戦った相手ごとに、何勝何敗かが出ます。最後に対戦した人が上です（6 人ずつ。多いときは ◀▶ でページをめくります）。上の右は全員との合計です。
+<ul>
+<li>1 レース・1 回のバトルごとに数えます。自分より順位が上の人には負け、下の人には勝ちです。旗取りバトルの時間切れで、どちらも残っていて旗の数が同じなら引き分け（「分」）です。CPU は数えません</li>
+<li>相手は「スマホ」と「名前」の組で分けます。同じスマホでも名前を変えると別の相手になります（スマホの見分けには、アプリが最初に作る番号を使います。電話番号や端末の番号は使いません）</li>
+</ul></li>
+<li><span class="n">2</span>対戦の記録をすべて消します</li>
+<li><span class="n">3</span>グランプリの記録（カップごとの総合のいちばんよい順位）を消します。解放したカップとスピード（200CC・300CC）も最初にもどります</li>
+<li><span class="n">4</span>タイムアタックの記録（コースごとのベストタイム・ベストラップ）とゴーストを消します</li>
+<li><span class="n">5</span>「もどる」で設定に戻ります</li>
+</ol>
+<figure>
+<img src="images/manual/records-reset.jpg" width="540" height="270" alt="記録を消す前の確認">
+<figcaption><span class="n">1</span>消す <span class="n">2</span>やめる</figcaption>
+</figure>
+<p>消すボタンを押すと、何が消えるかと「消した記録はもとにもどせません。消しますか？」が出ます。<span class="n">1</span>「消す」で消え、ボタンの下に「消しました」と出ます。<span class="n">2</span>「やめる」なら何も消えません。</p>
+
 <h2 id="faq">11. よくある質問</h2>
 <h3>両方のボタンを押し続けるのがつらい</h3>
 <p>設定の「操作のタイプ」を「アクセル＋ドリフト」にすると、片方の指でアクセルを押しているだけで走り、曲がるときにもう片方でドリフトのボタンを押します（<a href="#control-accel">タイプ 2</a>）。</p>
@@ -886,7 +917,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h3>ドリフトが始まらない</h3>
 <p>時速 65 km ほどより遅いときは、ドリフトになりません。速く走りながら、片方のボタンを押して、スマホも曲がる向きに傾けてください。片方のボタンだけでは、曲がるだけでドリフトにはなりません。</p>
 <h3>データはどこに保存されますか</h3>
-<p>設定とベストタイム・ゴーストは、スマホの中のこのアプリ専用の場所にだけ保存されます。アプリを削除すると消えます。運営者が集めることはありません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<p>設定とベストタイム・ゴースト・グランプリの順位・対戦の記録は、スマホの中のこのアプリ専用の場所にだけ保存されます。アプリを削除すると消えます。設定の「<a href="#records">記録とデータ</a>」で、記録だけを消すこともできます。運営者が集めることはありません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
 <h3>インターネットは必要ですか</h3>
 <p>いりません。インターネットにつながっているときだけ、広告が出ます。みんなで対戦は、インターネットではなく、同じ Wi-Fi か Bluetooth などでスマホどうしが直接つながります。</p>
 <h3>みんなで対戦で部屋が見つからない</h3>
