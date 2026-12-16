@@ -152,6 +152,15 @@
       }
     },
     {
+      id: 'umineko-marche', category: 'game', icon: true, manual: true,
+      shots: [['1', '島の港町', 'A harbor town on an island'], ['2', '思い出を覚えている住民', 'Residents who remember you'], ['5', '家具を DIY', 'Craft furniture'], ['6', '町をよみがえらせる', 'Revive the town']], enShots: true,
+      name: { ja: 'うみねこマルシェへようこそ', en: 'Welcome to Umineko Marche' },
+      desc: {
+        ja: 'さびれた港町に移り住み、思い出を覚えている住民たちと町をよみがえらせる 3D スローライフ。',
+        en: 'Revive a sleepy harbor town with residents who remember you. A 3D slow life game.'
+      }
+    },
+    {
       id: 'flick-fishing', category: 'game', icon: true, manual: true,
       shots: [['1', 'フリックで打って巻く', 'Flick-type to reel in'], ['2', '魚が休んだら一気に', 'Reel when the fish rests'], ['3', '30 種類の魚', '30 kinds of fish'], ['4', '5 つの釣り場で大会', 'Contests at 5 spots']], enShots: true,
       name: { ja: 'フリックつり', en: 'Flick Fishing' },
