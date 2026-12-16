@@ -1000,6 +1000,31 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">3</span>「もう一度」で同じ人数でもう一度戦います</li>
 <li><span class="n">4</span>「タイトルへ」でタイトルに戻ります</li>
 </ol>
+<h3 id="battle-replay">旗取りバトルのリプレイ</h3>
+<p><a href="#battle-versus">みんなで旗取りバトル</a>で、だれかが<strong>人の旗をうばった場面</strong>があると、結果が出たあとにリプレイが流れます。うばった瞬間の 4 秒前から 1 秒後までを、うばった人のうしろから見せます。CPU が当てた場面や、CPU に当てた場面は入りません（ひとりで遊ぶ旗取りバトルにはリプレイはありません）。</p>
+<figure>
+<img src="images/manual/battle-replay.jpg" width="540" height="270" alt="旗取りバトルのリプレイ">
+<figcaption><span class="n">1</span>リプレイ <span class="n">2</span>何場面目か <span class="n">3</span>うばった人と、だれからうばったか <span class="n">4</span>とばす（右の「うばわれた側の視点」はデバッグ版だけ）</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>リプレイを流している間は、左上に「リプレイ」の札、上下に黒い帯が出ます</li>
+<li><span class="n">2</span>いま流している場面と、全部の場面の数です。1 人 3 場面まで（最後の旗をうばって脱落させた場面が先）、全員で 12 場面までを、起きた順に流します</li>
+<li><span class="n">3</span>うばった人の顔と名前、「旗をうばった！」と、うばわれた人の名前（「〇〇 から」）です。旗が飛んでいくところも見られます</li>
+<li><span class="n">4</span>「とばす」（またはスマホの戻るボタン）で、リプレイを終えて結果の画面へ進みます</li>
+</ol>
+<ul>
+<li>リプレイは、それぞれのスマホが自分で記録したものを流します。部屋を作った人が結果の画面で「もう一度」を押すと、流している途中でも次のバトルが始まります</li>
+<li>結果の画面の右上の「リプレイ」で、もう一度見られます（下の絵）</li>
+</ul>
+<figure>
+<img src="images/manual/battle-results-replay.jpg" width="540" height="270" alt="結果の画面のリプレイのボタン">
+<figcaption><span class="n">1</span>リプレイ（もう一度見る）</figcaption>
+</figure>
+<figure>
+<img src="images/manual/battle-replay-victim.jpg" width="540" height="270" alt="うばわれた側の視点のリプレイ（デバッグ版）">
+<figcaption><span class="n">1</span>うばわれた側の視点 <span class="n">2</span>視点を切りかえるボタン</figcaption>
+</figure>
+<p>確認用のデバッグ版だけ、「とばす」の上に「うばわれた側の視点」のボタンが出ます。押すと、旗をうばわれた人のうしろからのカメラに切りかわり、右上に「うばわれた側の視点」と出ます。もう一度押す（「うばった側の視点」）ともどります。Google Play で配るアプリには出ません。</p>
 <h3 id="battle-versus">みんなで旗取りバトル</h3>
 <figure>
 <img src="images/manual/versus-battle-lobby.jpg" width="540" height="270" alt="旗取りバトルの部屋">
@@ -1014,6 +1039,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <ul>
 <li>ミニマップでは、人のカートの点の上に「P1」「P2」などの札が出ます（自分も）</li>
 <li>自分が脱落しても、ほかの人が残っていればバトルは続き、「脱落しました。みんなの戦いを見ています」と出ます。人が全員脱落したら、そこで終わります</li>
+<li>人どうしで旗をうばった場面があれば、結果のあとに<a href="#battle-replay">リプレイ</a>が流れます</li>
 <li>結果のあと、部屋を作った人は「もう一度」と「部屋にもどる」を押せます。入った人は待つか「抜ける」を押します</li>
 </ul>
 
