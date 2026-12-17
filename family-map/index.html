@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>かぞくマップ</title>
+<meta name="description" content="家族の居場所を地図で確認し、自宅や学校への到着・出発を知らせる Android アプリ。位置は各自の Google ドライブに暗号化して置きます。">
+<link rel="icon" href="images/icon.png">
+<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.1em;margin-top:2em}img{max-width:100%;height:auto}.feature{display:block;border-radius:8px}.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:1em 0}.shots img{display:block;border-radius:8px;border:1px solid #ddd}.note{font-size:.9em;color:#555}</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+<img class="feature" src="images/featureGraphic.png" width="1024" height="500" alt="かぞくマップ">
+<h1>かぞくマップ</h1>
+<p>家族の居場所を地図で確かめ、自宅や学校に「着いた」「出た」を知らせる Android アプリです。</p>
+<p>Google Play で配信準備中です。</p>
+
+<p>家族のグループを作ると、おたがいの位置が Google マップの上に写真や名前で出ます。自宅や学校などの地点を登録しておくと、家族がその範囲に入ったとき・出たときに通知が届きます。位置は各自の Google ドライブに家族の鍵で暗号化して置くので、運営者のサーバーには残りません。</p>
+
+<div class="shots">
+<img src="images/manual/01-map.jpg" width="540" height="1080" loading="lazy" alt="家族の位置と地点の円が出る地図">
+<img src="images/manual/02-notices.jpg" width="540" height="1080" loading="lazy" alt="家族から届いたお知らせの一覧">
+<img src="images/manual/03-history.jpg" width="540" height="1080" loading="lazy" alt="1 日の移動経路">
+<img src="images/manual/04-places.jpg" width="540" height="1080" loading="lazy" alt="登録した地点の一覧">
+</div>
+
+<h2>できること</h2>
+<ul>
+<li><strong>地図で居場所を確認：</strong>家族一人ひとりの位置が、写真（または名前の 1 文字）で出ます。いつの位置か・電池の残りも一目でわかります</li>
+<li><strong>到着・出発の通知：</strong>自宅・学校・駅などを登録しておくと、家族がその範囲（半径 50〜1000 m）に入ったとき・出たときに通知が届きます</li>
+<li><strong>もしものときの知らせ：</strong>家族が位置の共有を止めた・スマホの位置情報が切られた・電池が 15% を切ったときも知らせます</li>
+<li><strong>移動経路：</strong>本人が「移動経路を家族に見せる」をオンにしている間だけ、1 日の経路を時刻つきで残します（30 日分）</li>
+<li><strong>QR で家族に入る：</strong>家族のスマホに出る QR を読むだけ。パスワードはいりません</li>
+<li>画面のモード（通常・ダーク）、12 言語に対応</li>
+</ul>
+
+<h2>使い方</h2>
+<p><a href="manual.html">使い方のページを読む</a>（はじめ方・家族の増やし方・地点の登録・お知らせ・移動経路・設定）</p>
+
+<h2>位置情報とプライバシー</h2>
+<p>本アプリは、家族の地図にあなたの位置を出し、地点への到着・出発を家族に知らせるために、<strong>アプリを閉じているときや使っていないときも</strong>位置情報を使います。共有中は常に通知が出て、設定からいつでも止められます（止めたことは家族に知らせます）。</p>
+<p>位置・名前・写真などは、あなたの Google ドライブ（本アプリが作ったファイルだけ）に家族の鍵で暗号化して置き、家族だけが読めます。通知は、何も保存しない中継のしくみを通して届けます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<p class="note">本アプリは保護者向け（18 歳以上）です。お子さまの端末で使うときは、保護者が説明して設定してください。本アプリは Google の公式アプリではありません。Google ドライブ・Google マップは Google LLC の商標です。</p>
+
+<h2>プライバシーポリシー</h2>
+<p><a href="privacy.html">プライバシーポリシーを読む</a></p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="family-map" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+
+<hr>
+<!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
+<div lang="en">
+<img class="feature" src="images/en/featureGraphic.png" width="1024" height="500" loading="lazy" alt="Family Map">
+<h1>Family Map</h1>
+<p>An Android app to see where your family is and get alerts when they arrive at or leave home, school and other places.</p>
+<p>Coming soon to Google Play.</p>
+
+<p>Create a family group and everyone's location appears on Google Maps with their photo or name. Save places like home or school, and you'll be notified when a family member enters or leaves them. Locations are encrypted with your family's key and stored in each member's own Google Drive, never on our servers.</p>
+
+<h2>Features</h2>
+<ul>
+<li><strong>See everyone on the map:</strong> each family member is shown with their photo (or initial), how recent the location is, and their battery level</li>
+<li><strong>Arrival and departure alerts:</strong> save places (radius 50–1000 m) and get notified when family members enter or leave them</li>
+<li><strong>Safety alerts:</strong> you're also told when someone stops sharing, turns off location, or their battery drops below 15%</li>
+<li><strong>Route history:</strong> only while a member turns on "Let family see my route", their daily route is kept with times (30 days)</li>
+<li><strong>Join with a QR code:</strong> just scan the code shown on a family member's phone. No passwords</li>
+<li>Light and dark mode, 12 languages</li>
+</ul>
+
+<h2>User guide</h2>
+<p><a href="manual.html">Read the user guide</a> (Japanese only for now)</p>
+
+<h2>Location and privacy</h2>
+<p>To show you on your family's map and tell your family when you arrive at or leave places, the App uses your location <strong>even when it is closed or not in use</strong>. A notification is always shown while sharing, and you can stop at any time in Settings (your family is told when you do).</p>
+<p>Your location, name, photo and other data are encrypted with your family's key and stored in your own Google Drive (only files the App creates), so only your family can read them. Alerts are delivered through a relay that stores nothing. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+<p class="note">The App is intended for parents and guardians (18+). When used on a child's device, a parent should explain it and set it up. This app is not made by Google. Google Drive and Google Maps are trademarks of Google LLC.</p>
+
+<h2>Privacy Policy</h2>
+<p><a href="privacy.html">Read the privacy policy</a></p>
+
+<h2>Contact</h2>
+<p>DNGG-studio: <a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+</div>
+<section class="dngg-apps" data-mode="others" data-current="family-map" data-lang="en">
+<p><a href="../">Apps by DNGG-studio</a></p>
+</section>
+<script src="../apps.js" defer></script>
+<!-- lang-switch --><script>(function(){if(location.hash)return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^ja/i.test(l))return;var e=document.getElementById("en");if(!e)return;e.scrollIntoView();history.replaceState(null,"","#en");addEventListener("load",function(){if(location.hash==="#en")e.scrollIntoView();});})();</script><!-- /lang-switch -->
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - かぞくマップ</title>
+<meta name="description" content="かぞくマップの使い方。画面の画像つきで、家族の作り方・QR での入り方、地図の見方、地点の登録、お知らせ、移動経路、設定を説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:230px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">かぞくマップの紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>かぞくマップの使い方</h1>
+<p>かぞくマップは、家族のグループでおたがいの位置を地図で確かめ、自宅や学校などへの「着いた」「出た」を知らせ合うアプリです。位置などは各自の Google ドライブに家族の鍵で暗号化して置き、家族だけが読めます。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月17日）。画面はこれから変わることがあります。画像の家族・場所・アカウントはすべて見本です。</p>
+
+<ol class="toc">
+<li><a href="#start">はじめに：ログインして家族を作る</a></li>
+<li><a href="#location">位置情報の説明と許可</a></li>
+<li><a href="#join">家族を増やす（QR で入ってもらう）</a></li>
+<li><a href="#map">地図の見方</a></li>
+<li><a href="#places">地点を登録する</a></li>
+<li><a href="#notices">お知らせ（家族からの知らせ）</a></li>
+<li><a href="#history">移動経路</a></li>
+<li><a href="#settings">設定（共有を止める・家族を抜けるなど）</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに：ログインして家族を作る</h2>
+<p>家族のうち 1 人が「家族を作る」を行い、ほかの人はその人の QR を読んで入ります（<a href="#join">3.</a>）。</p>
+<div class="figs">
+<figure><img src="images/manual/10-login.jpg" width="540" height="1080" loading="lazy" alt="はじめての画面。Google でログインのボタン"><figcaption>「Google でログイン」を押し、使う Google アカウントを選んで許可します</figcaption></figure>
+<figure><img src="images/manual/12-create.jpg" width="540" height="1080" loading="lazy" alt="名前と写真、家族を作るの画面"><figcaption>写真と名前を決め、「家族を作る」を選んで家族の名前を入れ、「家族を作る」を押します</figcaption></figure>
+</div>
+<ol>
+<li>「Google でログイン」を押し、Google アカウントを選びます。Google ドライブの許可を求める画面が出たら、内容を確かめて許可します</li>
+<li>「写真を選ぶ」で写真を選び（選ばなくても名前の 1 文字が出ます）、「あなたの名前」に家族に見せる名前を入れます</li>
+<li>上の切り替えで「家族を作る」を選び、「家族の名前」（例：なかよし家族）を入れて「家族を作る」を押します</li>
+</ol>
+<ul>
+<li>アプリが使うのは、このアプリが Google ドライブに作ったファイル（名前が「familymap-」で始まるもの）だけです。ドライブのほかのファイルは見ません</li>
+<li>家族を作ると地図の画面になり、次に位置情報の説明が出ます（<a href="#location">2.</a>）</li>
+</ul>
+<div class="warn"><strong>「Google はこのアプリを確認していません」と出たとき：</strong>Google の確認がまだ終わっていないために出る画面です。左下の「詳細」を押し、下に出る「（アプリ名）に移動」を押すと先へ進めます。</div>
+
+<h2 id="location">2. 位置情報の説明と許可</h2>
+<p>家族に位置を共有するには、位置情報の許可が必要です。許可を求める前に、位置情報をどう使うかの説明が出ます。</p>
+<div class="figs">
+<figure><img src="images/manual/13-disclosure.jpg" width="540" height="1080" loading="lazy" alt="位置情報の使い方の説明"><figcaption>説明を読み、「同意して続ける」を押します</figcaption></figure>
+<figure><img src="images/manual/14-permission.jpg" width="540" height="1080" loading="lazy" alt="Android の位置情報の許可"><figcaption>Android の許可の画面で、位置情報を許可します</figcaption></figure>
+</div>
+<ol>
+<li>説明を読み、「同意して続ける」を押します。「同意しない」を押すと位置は共有されません（地図の上の「説明を見る」から、あとで同意できます）</li>
+<li>Android の画面で位置情報を許可します。Android 13 以降では、通知の許可も求められるので許可してください（到着・出発の知らせに使います）</li>
+<li>地図の上に「アプリを閉じている間も共有するには…」と出たら「許可する」を押し、位置情報を<strong>「常に許可」</strong>にします。アプリを閉じているあいだも、地点の出入りを判定して家族に知らせられるようになります</li>
+</ol>
+<div class="tip">位置を共有しているあいだは、通知欄に「家族に位置を共有しています」が出ます。これは消せません。共有を止めるときは設定で止めます（<a href="#settings">8.</a>）。</div>
+
+<h2 id="join">3. 家族を増やす（QR で入ってもらう）</h2>
+<p>家族を作った人（またはすでに家族に入っている人）のスマホに招待の QR を出し、入る人がそれを読みます。</p>
+<h3>家族にいる人のスマホ</h3>
+<div class="figs">
+<figure><img src="images/manual/05-menu.jpg" width="540" height="1080" loading="lazy" alt="地図の右上のメニュー"><figcaption>地図の右上の「︙」から「家族」を開きます</figcaption></figure>
+<figure><img src="images/manual/15-invite.jpg" width="540" height="1080" loading="lazy" alt="招待の QR"><figcaption>「家族を増やす」を押すと招待の QR が出ます（2 分で消えます）</figcaption></figure>
+</div>
+<h3>入る人のスマホ</h3>
+<div class="figs">
+<figure><img src="images/manual/11-start.jpg" width="540" height="1080" loading="lazy" alt="家族に入るの画面"><figcaption>ログインして名前を入れ、「家族に入る」→「QR を読む」で招待の QR を読みます</figcaption></figure>
+<figure><img src="images/manual/06-family.jpg" width="540" height="1080" loading="lazy" alt="家族の一覧とあなたの QR"><figcaption>入ると家族の一覧に加わります。家族の画面の下には「あなたの QR」が出ます</figcaption></figure>
+</div>
+<ol>
+<li>家族にいる人が、地図の右上の「︙」→「家族」→「家族を増やす」を押します</li>
+<li>入る人は、かぞくマップでログインして名前を入れ、「家族に入る」→「QR を読む」で、その QR を読みます</li>
+<li>入ると、家族全員に「○○さんが家族に入りました」と知らせが届き、自動で家族の一覧に加わります</li>
+</ol>
+<ul>
+<li>招待の QR には家族の鍵が入っています。写真に撮って送ったりせず、その場で読んでもらってください。2 分たつと消えます（「もう一度出す」で出し直せます）</li>
+<li>知らせが届かなかったなどで、家族の一覧にあなたが出ていない人がいたら、その人の「QR を読む」で、あなたの家族の画面の「あなたの QR」を読んでもらいます</li>
+</ul>
+
+<h2 id="map">4. 地図の見方</h2>
+<div class="figs">
+<figure><img src="images/manual/01-map.jpg" width="540" height="1080" loading="lazy" alt="家族の位置が出た地図"><figcaption>家族の位置（丸い写真）と、登録した地点（緑のピンと円）が出ます。下は家族の一覧です</figcaption></figure>
+</div>
+<ul>
+<li><strong>上の帯：</strong>左から「お知らせ」（ベル）・「移動経路」・「地点」・「︙」（家族・設定）</li>
+<li><strong>下の家族の一覧：</strong>名前・いつの位置か（「3 分前」など）・電池の残り。電池が 15% 以下だと赤く出ます。押すと、その人の位置に地図が動きます</li>
+<li>地図を開いているあいだは、家族の位置を 30 秒ごとに読み直します。30 分より古い位置は、ピンが薄くなります</li>
+<li>位置の共有を止めている人は「共有停止中」と出ます</li>
+</ul>
+
+<h2 id="places">5. 地点を登録する</h2>
+<p>自宅・学校・駅などを登録しておくと、家族がその範囲に入ったとき・出たときに知らせが届きます。</p>
+<div class="figs">
+<figure><img src="images/manual/09-addplace.jpg" width="540" height="1080" loading="lazy" alt="地点を登録の窓"><figcaption>地図を長押しすると「地点を登録」が出ます。名前を入れ、範囲を決めて「保存」</figcaption></figure>
+<figure><img src="images/manual/04-places.jpg" width="540" height="1080" loading="lazy" alt="地点の一覧"><figcaption>上の帯の「地点」で一覧が出ます。右下の「いまいる場所を登録」でも登録できます</figcaption></figure>
+</div>
+<ol>
+<li>地図で登録したい場所を長押しします（いまいる場所なら、「地点」の画面の「いまいる場所を登録」）</li>
+<li>「地点の名前」（例：自宅、学校）を入れ、つまみで範囲（半径 50〜1000 m）を決めて「保存」を押します</li>
+</ol>
+<ul>
+<li>地点は家族全員で使います。直したり消したりできるのは、登録した人だけです（一覧で押すと直せます。家族が登録した地点には「○○さんが登録」と出ます）</li>
+<li>出入りは、動いている人のスマホが判定して知らせます。範囲の境目でふらついて何度も知らせないよう、出たと判定するのは範囲より 30 m 外に出たときです。位置の精度が悪いとき（150 m より悪いとき）は判定しません</li>
+<li>登録したときにすでに中にいる人には、「着きました」は出ません</li>
+</ul>
+
+<h2 id="notices">6. お知らせ（家族からの知らせ）</h2>
+<div class="figs">
+<figure><img src="images/manual/02-notices.jpg" width="540" height="1080" loading="lazy" alt="お知らせの一覧"><figcaption>上の帯のベルで、届いた知らせの一覧が出ます（新しい順）</figcaption></figure>
+</div>
+<p>次のときに、ほかの家族のスマホに通知が届きます。</p>
+<ul>
+<li>家族が地点に着いた・出た</li>
+<li>家族に新しい人が入った</li>
+<li>家族が位置の共有を止めた・再開した</li>
+<li>家族のスマホの位置情報が切られた</li>
+<li>家族のスマホの電池が 15% を切った（充電中は知らせません。1 日 1 回まで）</li>
+</ul>
+<p>届いた知らせは、このスマホの中に 30 日分（200 件まで）残ります。</p>
+
+<h2 id="history">7. 移動経路</h2>
+<p>「移動経路を家族に見せる」をオンにした人だけ、1 日の経路を残します。家族はあとで日ごとに見られます。</p>
+<div class="figs">
+<figure><img src="images/manual/08-settings2.jpg" width="540" height="1080" loading="lazy" alt="移動経路を家族に見せるのスイッチ"><figcaption>設定の「移動経路を家族に見せる」をオンにします</figcaption></figure>
+<figure><img src="images/manual/03-history.jpg" width="540" height="1080" loading="lazy" alt="移動経路の画面"><figcaption>上の帯の「移動経路」で、人と日を選びます。点を押すと時刻が出ます。下はその日の地点の出入りです</figcaption></figure>
+</div>
+<ul>
+<li>点を残すのは、50 m 以上動いたとき（止まっているときは 30 分ごと）です</li>
+<li>残すのは 30 日分です。古い日の経路は自動で消えます</li>
+<li>オフにすると、これまでの経路もすべて消えます</li>
+</ul>
+
+<h2 id="settings">8. 設定（共有を止める・家族を抜けるなど）</h2>
+<p>地図の右上の「︙」→「設定」で開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/07-settings.jpg" width="540" height="1080" loading="lazy" alt="設定の画面の上"><figcaption>プロフィール（写真・名前）と、共有の設定</figcaption></figure>
+<figure><img src="images/manual/08-settings2.jpg" width="540" height="1080" loading="lazy" alt="設定の画面の下"><figcaption>画面のモード・言語・使い方・プライバシーポリシー・家族を抜ける</figcaption></figure>
+</div>
+<ul>
+<li><strong>位置を共有する：</strong>切ると、家族の地図にあなたの新しい位置が出なくなります。切ったこと・入れ直したことは家族に知らせます</li>
+<li><strong>移動経路を家族に見せる：</strong><a href="#history">7.</a> のとおり</li>
+<li><strong>画面のモード：</strong>通常モードとダークモード（地図も暗い色になります）</li>
+<li><strong>言語：</strong>12 言語から選べます。「自動」は端末の言語に合わせます</li>
+<li><strong>家族を抜ける：</strong>あなたが Google ドライブに置いたファイル（位置・プロフィール・地点・移動経路）をすべて消し、家族から見えなくなります。もう一度入るには、招待の QR を読み直します</li>
+</ul>
+
+<h2 id="faq">9. よくある質問</h2>
+<h3>家族の位置が古いまま・知らせが届かない</h3>
+<ul>
+<li>その人のスマホで、位置情報が「常に許可」になっているか、位置の共有を止めていないかを確かめてください</li>
+<li>省電力の設定でアプリが止められていることがあります。端末の設定で、かぞくマップの電池の使い方を「制限なし」（「最適化しない」）にしてください</li>
+<li>その人が新しい版のアプリを一度開くと、知らせの宛先が家族に伝わります</li>
+</ul>
+<h3>運営者に位置を見られることはありますか</h3>
+<p>ありません。位置などは家族の鍵で暗号化して各自の Google ドライブに置くので、運営者は読めません。知らせを届ける中継のしくみも、暗号化した中身を受け渡すだけで、何も保存しません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<h3>子どものスマホで使えますか</h3>
+<p>使えます。本アプリは保護者向けのアプリなので、保護者が子どもに位置を共有することを説明し、保護者が設定してください。共有中は子どものスマホにも常に通知が出ます。</p>
+<h3>アプリを消すとどうなりますか</h3>
+<p>このスマホの中の情報は消えますが、Google ドライブのファイルは残ります。先に設定の「家族を抜ける」を行ってください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="family-map" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
