@@ -107,6 +107,15 @@
       }
     },
     {
+      id: 'family-map', category: 'tool', icon: true, manual: true,
+      shots: [['01-map', '家族の位置と地点の地図', 'Family and places on the map'], ['04-places', '登録した地点', 'Saved places'], ['03-history', '1 日の移動経路', 'Daily route'], ['02-notices', '家族からのお知らせ', 'Family alerts']], enShots: false,
+      name: { ja: 'かぞくマップ', en: 'Family Map' },
+      desc: {
+        ja: '家族の居場所を地図で確認。自宅や学校への到着・出発を知らせます。位置は各自のドライブに暗号化。',
+        en: 'See where your family is and get arrival alerts. Locations are encrypted in each member\'s own Drive.'
+      }
+    },
+    {
       id: 'silhouette-slide', category: 'game', icon: true, manual: true,
       shots: [['1', 'タイトル', 'Title'], ['2', '板を滑らせて影をそろえる', 'Slide boards to match the shadow'], ['3', '影がそろった', 'Shadow complete'], ['4', '面を選ぶ', 'Levels']], enShots: true,
       name: { ja: '影絵スライド', en: 'Shadow Slide' },

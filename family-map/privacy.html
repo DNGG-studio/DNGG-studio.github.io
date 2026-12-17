@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>かぞくマップ プライバシーポリシー / Privacy Policy</title>
+<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.1em;margin-top:2em}table{border-collapse:collapse;width:100%;font-size:.95em}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f3f5f9}code{font-size:.9em;word-break:break-all}</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
+<p><a href="./">かぞくマップ</a></p>
+<h1>かぞくマップ プライバシーポリシー</h1>
+<p>制定日：2026年12月17日</p>
+<p>DNGG-studio（以下「運営者」）は、Android アプリ「かぞくマップ」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。本アプリは、家族のグループでおたがいの位置を共有するアプリです。<strong>位置などの情報は、利用者それぞれの Google ドライブに家族の鍵で暗号化して置きます。運営者はそれを読むことができず、運営者のもとに保存することもありません。</strong></p>
+
+<h2>1. 集める情報と使い方</h2>
+<table>
+<tr><th>情報</th><th>使い方</th><th>置き場所</th></tr>
+<tr><td>位置情報（正確な位置。<strong>アプリを閉じているときや使っていないときも</strong>集めます）</td><td>家族の地図にあなたの位置を表示する・登録した地点に着いた／出たことを家族に知らせる・「移動経路を家族に見せる」をオンにしたときに移動経路を残す</td><td>あなたの Google ドライブ（暗号化）</td></tr>
+<tr><td>名前・写真（あなたが入力・選択したもの）</td><td>家族の地図と一覧にあなたを表示する</td><td>あなたの Google ドライブ（暗号化）</td></tr>
+<tr><td>登録した地点（名前・場所・範囲）</td><td>家族が地点に着いた・出たことを判定する</td><td>登録した人の Google ドライブ（暗号化）</td></tr>
+<tr><td>電池の残り</td><td>家族の一覧に表示し、15% を切ったときに家族に知らせる</td><td>あなたの Google ドライブ（暗号化）</td></tr>
+<tr><td>移動経路（オンにした人だけ。点と時刻、地点の出入り）</td><td>家族があとで日ごとに見られるようにする。30 日より古いものは本アプリが消します</td><td>あなたの Google ドライブ（暗号化）</td></tr>
+<tr><td>通知の宛先（Firebase Cloud Messaging のトークン）</td><td>家族からの知らせをあなたの端末に届ける</td><td>あなたの Google ドライブ（暗号化）</td></tr>
+<tr><td>Google アカウントのメールアドレス</td><td>ログインしているアカウントを画面に表示する</td><td>あなたの端末の中だけ</td></tr>
+</table>
+<p>位置の共有中は、常に通知を表示します。位置の共有は設定の画面からいつでも止められ、止めたことは家族に知らせます。</p>
+
+<h2>2. 家族との共有と暗号化</h2>
+<ul>
+<li>家族を作ると「家族の鍵」（AES-256-GCM）を作り、1. の情報はすべてこの鍵で暗号化してから、あなたの Google ドライブに保存します</li>
+<li>家族の鍵は、招待の QR（2 分で消えます）を読んで家族に入った人だけが持ちます。端末の中では Android Keystore の鍵で包んで保存します</li>
+<li>ドライブのファイルは、家族が読めるように「リンクを知っている全員が閲覧可」にしますが、中身は暗号化されているため、家族の鍵を持たない人（運営者を含みます）は読めません</li>
+<li>家族は、本アプリの中だけで、あなたの位置・名前・写真・登録した地点・電池の残り・（オンにした場合）移動経路を見られます</li>
+</ul>
+
+<h2>3. Google アカウントから受け取る情報（Google API Services User Data Policy への準拠）</h2>
+<p>本アプリは Google でログインし、Google ドライブの <code>drive.file</code>（<strong>本アプリが作成したファイルだけ</strong>を扱う範囲）を使います。本アプリが作成していないファイルは見られません。</p>
+<p>本アプリが Google API から受け取った情報の使用と他のアプリへの転送は、限定使用の要件を含む <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> に従います。</p>
+<ul>
+<li>Google から受け取った情報は、本アプリの機能（家族との位置の共有）を利用者に提供するためだけに使います</li>
+<li>広告に使いません。販売しません。運営者を含む第三者に転送しません（利用者が家族として共有するものを除きます）</li>
+<li>運営者や他の人が読むことはありません。AI・機械学習モデルの開発や学習には使いません</li>
+</ul>
+
+<h2>4. 家族への知らせ（通知）のしくみ</h2>
+<p>地点に着いた・出た、家族に入った、位置の共有を止めた・再開した、位置情報が切られた、電池が少ない、といった知らせは、運営者が Google Cloud に置いた「中継の関数」から Firebase Cloud Messaging（Google）を通して家族の端末に届けます。</p>
+<ul>
+<li>中継の関数が受け取るのは、宛先（通知の宛先のトークン）・送った人のファイルの ID・<strong>家族の鍵で暗号化した知らせの中身</strong>だけです。中身を開けることはできません</li>
+<li>中継の関数は、受け取ったものを保存しません。記録（ログ）にも宛先や中身を残しません</li>
+<li>いたずらを防ぐため、Firebase App Check（Google Play Integrity）で正規のアプリからの頼みかを確かめます。このとき Google が端末とアプリの正しさを確かめます</li>
+</ul>
+
+<h2>5. 端末の中に保存する情報</h2>
+<p>家族の鍵（Android Keystore で保護）、自分のファイルの ID、家族の一覧、届いた知らせの一覧（30 日・200 件まで）、今日の移動経路、設定（言語・画面のモード）を、本アプリ専用の保存場所に置きます。ほかのアプリからは読めず、アプリを削除すると消えます。</p>
+
+<h2>6. 外部サービスへの送信</h2>
+<table>
+<tr><th>送信先</th><th>送る情報</th><th>目的</th></tr>
+<tr><td>Google（Google Drive API・Google ログイン・Google Play 開発者サービス）</td><td>1. の暗号化した情報と、ログインのための情報</td><td>家族との共有のため</td></tr>
+<tr><td>Google（Google Maps SDK）</td><td>地図を表示する範囲</td><td>地図を表示するため</td></tr>
+<tr><td>Google（Firebase Cloud Messaging・Firebase App Check）と、運営者の中継の関数（Google Cloud）</td><td>4. のとおり</td><td>家族に知らせを届けるため</td></tr>
+</table>
+<p>Google での扱いは <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>に従います。通信はすべて HTTPS（TLS）で暗号化します。本アプリは広告を表示しません。</p>
+
+<h2>7. 第三者への提供</h2>
+<p>運営者が利用者の情報を第三者に提供することはありません（法令に基づく場合を除きます）。運営者は利用者の情報を読めないため、提供することもできません。</p>
+
+<h2>8. 情報の削除と、アクセスの取り消し</h2>
+<ul>
+<li><strong>家族を抜ける：</strong>設定の「家族を抜ける」で、本アプリが Google ドライブに作ったあなたのファイル（位置・プロフィール・地点・移動経路）をすべて消します。家族からはあなたが見えなくなります</li>
+<li><strong>移動経路：</strong>設定で「移動経路を家族に見せる」をオフにすると、これまでの移動経路のファイルを消します</li>
+<li><strong>端末の情報：</strong>本アプリを削除すると、端末に保存した情報が消えます（ドライブのファイルは残るので、先に「家族を抜ける」を行ってください。ドライブから直接「familymap-」で始まるファイルを消すこともできます）</li>
+<li><strong>Google へのアクセスの取り消し：</strong><a href="https://myaccount.google.com/connections">Google アカウントの「サードパーティ製のアプリとサービス」</a>で本アプリを選び、アクセスを削除できます</li>
+</ul>
+
+<h2>9. 子どもの利用</h2>
+<p>本アプリは保護者向け（18 歳以上）のアプリです。子どもの端末で使うときは、保護者が本アプリのしくみ（位置を家族と共有すること・共有中は通知が出ること）を子どもに説明し、保護者が設定してください。運営者は子どもの情報を集めません。</p>
+
+<h2>10. 改定</h2>
+<p>本ポリシーを変更する場合は、このページで告知します。</p>
+
+<h2>11. お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+
+<hr>
+<!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
+<div lang="en">
+<h1>Family Map Privacy Policy</h1>
+<p>Effective date: December 17, 2026</p>
+<p>This policy explains how DNGG-studio ("we") handles information in the Android app "Family Map" (the "App"). The App lets a family share their locations with each other. <strong>Location and other data are encrypted with your family's key and stored in each member's own Google Drive. We cannot read it and do not store it.</strong></p>
+
+<h2>1. What we collect and why</h2>
+<table>
+<tr><th>Data</th><th>Use</th><th>Where it is stored</th></tr>
+<tr><td>Location (precise; collected <strong>even when the App is closed or not in use</strong>)</td><td>Show you on your family's map, tell your family when you arrive at or leave a saved place, and keep your route history if you turn on "Let family see my route"</td><td>Your Google Drive (encrypted)</td></tr>
+<tr><td>Name and photo (that you enter or choose)</td><td>Show you on the family map and list</td><td>Your Google Drive (encrypted)</td></tr>
+<tr><td>Saved places (name, location, radius)</td><td>Detect arrivals and departures</td><td>The Google Drive of the person who saved it (encrypted)</td></tr>
+<tr><td>Battery level</td><td>Show in the family list, and alert your family when it falls below 15%</td><td>Your Google Drive (encrypted)</td></tr>
+<tr><td>Route history (only if turned on; points, times, place arrivals/departures)</td><td>Let your family view it by day. Data older than 30 days is deleted by the App</td><td>Your Google Drive (encrypted)</td></tr>
+<tr><td>Notification address (Firebase Cloud Messaging token)</td><td>Deliver your family's alerts to your device</td><td>Your Google Drive (encrypted)</td></tr>
+<tr><td>Google Account email address</td><td>Show which account is signed in</td><td>Your device only</td></tr>
+</table>
+<p>A notification is always shown while you share your location. You can stop sharing at any time in Settings, and your family is told when you do.</p>
+
+<h2>2. Sharing with your family and encryption</h2>
+<ul>
+<li>Creating a family generates a family key (AES-256-GCM). All data in section 1 is encrypted with this key before it is saved to your Google Drive</li>
+<li>Only people who join by scanning the invitation QR code (which disappears after 2 minutes) get the key. On the device it is protected with Android Keystore</li>
+<li>Drive files are set to "anyone with the link can view" so your family can read them, but the contents are encrypted, so nobody without the family key (including us) can read them</li>
+<li>Your family can see, only inside the App, your location, name, photo, saved places, battery level and (if turned on) route history</li>
+</ul>
+
+<h2>3. Google user data (Google API Services User Data Policy)</h2>
+<p>The App signs in with Google and uses the Google Drive <code>drive.file</code> scope, which covers <strong>only files the App creates</strong>. The App cannot see any other files.</p>
+<p>The App's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We use it only to provide the App's features, never for advertising, never sell it, never transfer it to others (except what you share with your family), never let people read it, and never use it to develop or train AI/ML models.</p>
+
+<h2>4. How family alerts are delivered</h2>
+<p>Alerts (arrived/left a place, joined the family, stopped/resumed sharing, location turned off, low battery) are sent through a relay function we run on Google Cloud and delivered by Firebase Cloud Messaging (Google).</p>
+<ul>
+<li>The relay receives only the recipient's notification token, the sender's file ID, and <strong>the alert encrypted with the family key</strong>. It cannot open the alert</li>
+<li>The relay stores nothing and does not log recipients or contents</li>
+<li>To prevent abuse, Firebase App Check (Google Play Integrity) verifies that requests come from the genuine App; Google checks the integrity of the device and App for this</li>
+</ul>
+
+<h2>5. Data stored on your device</h2>
+<p>The family key (protected by Android Keystore), your file IDs, the family list, received alerts (up to 30 days / 200 items), today's route, and settings are kept in the App's private storage. Other apps cannot read them, and they are deleted when you uninstall the App.</p>
+
+<h2>6. Third-party services</h2>
+<p>Google (Drive API, Google Sign-In, Google Play services, Maps SDK, Firebase Cloud Messaging, Firebase App Check) and our relay function on Google Cloud, as described above. Google handles data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. All connections use HTTPS (TLS). The App shows no ads.</p>
+
+<h2>7. Disclosure to third parties</h2>
+<p>We do not provide your information to third parties (except as required by law). We cannot read your information, so we cannot provide it.</p>
+
+<h2>8. Deleting data and revoking access</h2>
+<ul>
+<li><strong>Leave family:</strong> "Leave family" in Settings deletes all files the App created in your Google Drive (location, profile, places, routes)</li>
+<li><strong>Route history:</strong> turning off "Let family see my route" deletes your route files</li>
+<li><strong>On the device:</strong> uninstalling deletes data stored on the device (Drive files remain, so leave the family first, or delete files starting with "familymap-" from Drive)</li>
+<li><strong>Revoke Google access:</strong> remove the App in <a href="https://myaccount.google.com/connections">Third-party apps &amp; services</a> of your Google Account</li>
+</ul>
+
+<h2>9. Children</h2>
+<p>The App is intended for parents and guardians (18+). When it is used on a child's device, a parent or guardian should explain how it works (location is shared with the family and a notification is shown while sharing) and set it up. We do not collect information about children.</p>
+
+<h2>10. Changes</h2>
+<p>We will post any changes to this policy on this page.</p>
+
+<h2>11. Contact</h2>
+<p>DNGG-studio: <a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+</div>
+</body>
+</html>
