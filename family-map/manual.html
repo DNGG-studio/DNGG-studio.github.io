@@ -146,11 +146,13 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <h2 id="history">7. 移動経路</h2>
 <p>「移動経路を家族に見せる」をオンにした人だけ、1 日の経路を残します。家族はあとで日ごとに見られます。</p>
 <div class="figs">
-<figure><img src="images/manual/08-settings2.jpg" width="540" height="1080" loading="lazy" alt="移動経路を家族に見せるのスイッチ"><figcaption>設定の「移動経路を家族に見せる」をオンにします</figcaption></figure>
-<figure><img src="images/manual/03-history.jpg" width="540" height="1080" loading="lazy" alt="移動経路の画面"><figcaption>上の帯の「移動経路」で、人と日を選びます。点を押すと時刻が出ます。下はその日の地点の出入りです</figcaption></figure>
+<figure><img src="images/manual/07-settings.jpg" width="540" height="900" loading="lazy" alt="移動経路を家族に見せるのスイッチ"><figcaption>設定の「移動経路を家族に見せる」をオンにします</figcaption></figure>
+<figure><img src="images/manual/03-history.jpg" width="540" height="900" loading="lazy" alt="移動経路の画面"><figcaption>上の帯の「移動経路」で、人と日を選びます。上に点の数と最後の時刻が出ます。点を押すと時刻が出ます。下はその日の地点の出入りです</figcaption></figure>
 </div>
 <ul>
-<li>点を残すのは、50 m 以上動いたとき（止まっているときは 30 分ごと）です</li>
+<li>点を残すのは、50 m 以上動いたときと、設定の「移動経路に点を残す間隔」（初めは 5 分ごと）がたったときです</li>
+<li>今日の経路は、開いているあいだも 1 分ごとに読み直します</li>
+<li>点がまだ 1 か所だけのときは、その場所に印が 1 つ出るだけです。動いたり時間がたったりすると、点が増えて線になります</li>
 <li>残すのは 30 日分です。古い日の経路は自動で消えます</li>
 <li>オフにすると、これまでの経路もすべて消えます</li>
 </ul>
@@ -158,12 +160,19 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <h2 id="settings">8. 設定（共有を止める・家族を抜けるなど）</h2>
 <p>地図の右上の「︙」→「設定」で開きます。</p>
 <div class="figs">
-<figure><img src="images/manual/07-settings.jpg" width="540" height="1080" loading="lazy" alt="設定の画面の上"><figcaption>プロフィール（写真・名前）と、共有の設定</figcaption></figure>
-<figure><img src="images/manual/08-settings2.jpg" width="540" height="1080" loading="lazy" alt="設定の画面の下"><figcaption>画面のモード・言語・使い方・プライバシーポリシー・家族を抜ける</figcaption></figure>
+<figure><img src="images/manual/07-settings.jpg" width="540" height="900" loading="lazy" alt="設定の画面の上"><figcaption>プロフィール（写真を押すと選び直せます）・共有の設定・更新の間隔</figcaption></figure>
+<figure><img src="images/manual/08-settings2.jpg" width="540" height="900" loading="lazy" alt="設定の画面の下"><figcaption>画面のモード・言語・使い方・プライバシーポリシー・家族を抜ける</figcaption></figure>
 </div>
 <ul>
 <li><strong>位置を共有する：</strong>切ると、家族の地図にあなたの新しい位置が出なくなります。切ったこと・入れ直したことは家族に知らせます</li>
 <li><strong>移動経路を家族に見せる：</strong><a href="#history">7.</a> のとおり</li>
+<li><strong>更新の間隔：</strong>右の値を押すと選べます
+<ul>
+<li><strong>位置を家族に送る間隔</strong>（1・3・5・10・15・30 分。初めは 5 分）：止まっていても、この間隔で位置を送り直します。30 m 以上動いたときは待たずに送ります</li>
+<li><strong>家族の位置を読む間隔</strong>（15・30 秒、1・3・5 分。初めは 30 秒）：地図を開いているあいだだけ、家族の位置を読み直します</li>
+<li><strong>移動経路に点を残す間隔</strong>（1・3・5・10・15・30 分。初めは 5 分）：50 m 以上動いたときも点を残します</li>
+<li>短くすると、電池と通信を多く使います</li>
+</ul></li>
 <li><strong>画面のモード：</strong>通常モードとダークモード（地図も暗い色になります）</li>
 <li><strong>言語：</strong>12 言語から選べます。「自動」は端末の言語に合わせます</li>
 <li><strong>家族を抜ける：</strong>あなたが Google ドライブに置いたファイル（位置・プロフィール・地点・移動経路）をすべて消し、家族から見えなくなります。もう一度入るには、招待の QR を読み直します</li>
