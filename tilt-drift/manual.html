@@ -39,7 +39,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><a href="#item">アイテムとトリック</a></li>
 <li><a href="#course">コース（10 カップの 40 コース・立体交差・コースのしかけ・コースアウトと逆走）</a></li>
 <li><a href="#result">一時停止・結果・振り返り・表彰式</a></li>
-<li><a href="#versus">みんなで対戦（近くのスマホと）</a></li>
+<li><a href="#versus">みんなで対戦（近くのスマホと・チーム対抗）</a></li>
 <li><a href="#battle">旗取りバトル</a></li>
 <li><a href="#settings">設定</a></li>
 <li><a href="#faq">よくある質問</a></li>
@@ -909,6 +909,43 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">3</span>「部屋にもどる」で、全員が部屋の画面に戻ります（ポイントは 0 に戻ります）</li>
 </ol>
 <p>4 レース目のあとは、全員の画面に「表彰式へ」が出ます。押すと、まず<a href="#replay">カップの振り返り</a>で、遊んだ人全員のいい場面を 1 人 3 場面ずつ（P1・P2 の印つき）流し、そのあと総合の順位を表彰台で発表します。振り返りはそれぞれのスマホで流れ、「とばす」もそのスマホだけに効きます。部屋を作った人は「もう一度」で同じカップを 1 レース目から、「部屋にもどる」で部屋の画面に戻れます。</p>
+<h3 id="versus-teams">チーム対抗（赤チームと青チーム）</h3>
+<p>グランプリのカップも旗取りバトルも、<strong>赤チームと青チームに分かれて</strong>戦えます。同じチームの人にはアイテムもぶつかりも当たらないので、味方と協力して相手のチームをねらいます。勝ち負けは<strong>チームの合計</strong>で決まり、一人ひとりの順位もこれまでどおり出ます。</p>
+<figure>
+<img src="images/manual/team-lobby.jpg" width="540" height="304" alt="チーム対抗の部屋（赤チームと青チームの札）">
+<figcaption><span class="n">1</span>チームの色の札 <span class="n">2</span>入れかえの案内とチームの人数 <span class="n">3</span>チーム対抗のあり・なし</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>部屋に入った人の札が、赤チームか青チームの色になります。札の左はしの色の帯と、下の「赤チーム・ポチ・バランス型」のような文字でもわかります</li>
+<li><span class="n">2</span>入った順に赤・青・赤…と、人数の少ないチームへ自動で分かれます。部屋を作った人が<strong>札を押すと、その人のチームが入れかわります</strong>（入った人の画面では押せません）。右に「赤チーム 1：1 青チーム」と人数が出ます</li>
+<li><span class="n">3</span>部屋を作った人が「チーム対抗：あり／なし」を押して切りかえます。切りかえると、もう一度入った順に分けなおします（カップのポイントは 0 に戻ります）</li>
+</ol>
+<ul>
+<li>CPU も人数の少ないチームへ入って、両方のチームが同じ台数になるようにします。そのため、チーム対抗では台数が偶数になります（グランプリの「CPU：あり」は 9 台ではなく 8 台。旗取りバトルは CPU を 1 台足すか減らします）。「CPU：なし」で人数が奇数のときは、1 人多いチームができます</li>
+<li>カップの間は、同じチームのまま 4 レースを走ります</li>
+</ul>
+<figure>
+<img src="images/manual/team-race.jpg" width="540" height="304" alt="チーム対抗のレース中（カートの下の色の輪と名前の札）">
+<figcaption><span class="n">1</span>チームの色の名前の札 <span class="n">2</span>相手チームのカートの輪（青） <span class="n">3</span>自分のチームの輪（赤）</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>ほかの人の名前の札が、その人のチームの色になります</li>
+<li><span class="n">2</span><span class="n">3</span>CPU もふくめて、全部のカートの下にチームの色の輪が出ます。走りながらでも、敵か味方かがすぐわかります</li>
+</ol>
+<p><strong>味方には当たらないもの</strong>：ミサイル・オイル・鉄球（まわりを回るもの・投げたもの）・雷・霧・爆弾・バッテリーでしびれさせること・ぶつかったときのエネルギーのうばい合い。ミサイル・オイル・鉄球は味方をすりぬけて、相手のチームのカートにだけ当たります。雷は相手のチームでいちばん前のカートに落ち、霧も相手のチームだけを包みます。CPU も味方はねらいません（爆弾は、置いた自分には当たります）。</p>
+<figure>
+<img src="images/manual/team-results.jpg" width="540" height="304" alt="チーム対抗のレースの結果（チームの合計ポイント）">
+<figcaption><span class="n">1</span>チームのポイント（カップの合計と、このレースの分） <span class="n">2</span>チームの色の帯</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>グランプリでは、<strong>チームの全員（CPU もふくむ）のポイントの合計</strong>がチームの点です。「赤チーム 15 pt（+15）」のように、カップの合計と、かっこの中にこのレースで取った分が出ます</li>
+<li><span class="n">2</span>一人ひとりの順位・タイム・ポイントもこれまでどおり出て、左はしの帯でチームがわかります</li>
+</ol>
+<figure>
+<img src="images/manual/team-awards.jpg" width="540" height="304" alt="チーム対抗の表彰式（勝ったチーム）">
+<figcaption><span class="n">1</span>チームの合計ポイント <span class="n">2</span>勝ったチーム</figcaption>
+</figure>
+<p>4 レースのあとの表彰式では、総合の順位の表のほかに、<span class="n">1</span>チームのカップの合計と、<span class="n">2</span>「赤チームの勝ち！」のように勝ったチームが出ます（同じ点なら「引き分け」）。相手ごとの勝ち負けの記録（<a href="#records">記録とデータ</a>）は、相手のチームの人とだけ、チームの勝ち負けで数えます（味方は数えません）。</p>
 <p class="note">部屋が見つからないときは、全員が同じ Wi-Fi につながっているか確かめてください。お店や学校などの Wi-Fi では、スマホどうしの通信が止められていて、つながらないことがあります。そのときは、だれかのテザリングにつなぐか、直接のつながり（許可と Bluetooth）を使ってください。直接のつながりは、Wi-Fi よりも少し動きがなめらかでないことがあります。</p>
 
 <h2 id="battle">9. 旗取りバトル</h2>
@@ -1064,6 +1101,24 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>人どうしで旗をうばった場面があれば、結果のあとに<a href="#battle-replay">リプレイ</a>が流れます</li>
 <li>結果のあと、部屋を作った人は「もう一度」と「部屋にもどる」を押せます。入った人は待つか「抜ける」を押します</li>
 </ul>
+<h3 id="battle-teams">チーム対抗の旗取りバトル</h3>
+<p>部屋で「チーム対抗：あり」にすると、赤チームと青チームに分かれて旗をうばい合います（分かれ方と、味方に当たらないことは<a href="#versus-teams">みんなで対戦のチーム対抗</a>と同じです）。</p>
+<figure>
+<img src="images/manual/team-battle.jpg" width="540" height="304" alt="チーム対抗の旗取りバトル（チームごとの旗の数）">
+<figcaption><span class="n">1</span>チームごとの残りの旗の合計 <span class="n">2</span>チームの色の旗と輪</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>右上の一覧はチームごとにまとまり、見出しにチームの<strong>残りの旗の合計</strong>が出ます</li>
+<li><span class="n">2</span>カートの後ろの旗、カートの下の輪、カートの上のマークがチームの色になります</li>
+</ol>
+<ul>
+<li><strong>相手のチームの全員が脱落したら</strong>、そこで終わって残ったチームの勝ちです</li>
+<li>時間切れのときは、<strong>残りの旗の合計が多いチーム</strong>の勝ちです（同じ数なら引き分け）</li>
+</ul>
+<figure>
+<img src="images/manual/team-battle-results.jpg" width="540" height="304" alt="チーム対抗の旗取りバトルの結果">
+<figcaption><span class="n">1</span>勝ったチーム <span class="n">2</span>チームの残りの旗の合計</figcaption>
+</figure>
 
 <h2 id="settings">10. 設定</h2>
 <figure>
