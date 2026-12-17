@@ -1001,7 +1001,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">4</span>「タイトルへ」でタイトルに戻ります</li>
 </ol>
 <h3 id="battle-replay">旗取りバトルのリプレイ</h3>
-<p><a href="#battle-versus">みんなで旗取りバトル</a>で、だれかが<strong>人の旗をうばった場面</strong>があると、結果が出たあとにリプレイが流れます。うばった瞬間の 4 秒前から 1 秒後までを、うばった人のうしろから見せます。CPU が当てた場面や、CPU に当てた場面は入りません（ひとりで遊ぶ旗取りバトルにはリプレイはありません）。</p>
+<p><a href="#battle-versus">みんなで旗取りバトル</a>で、だれかが<strong>人の旗をうばった場面</strong>があると、結果が出たあとにリプレイが流れます。うばった瞬間の 4 秒前から 1 秒後までを、うばった人のうしろから見せます。CPU が当てた場面や、CPU に当てた場面は入りません（ひとりで遊ぶ旗取りバトルにはリプレイはありません。確認用のデバッグ版だけは例外で、このページの下のほうの、デバッグ版の説明を見てください）。</p>
 <figure>
 <img src="images/manual/battle-replay.jpg" width="540" height="270" alt="旗取りバトルのリプレイ">
 <figcaption><span class="n">1</span>リプレイ <span class="n">2</span>何場面目か <span class="n">3</span>うばった人と、だれからうばったか <span class="n">4</span>とばす（右の「うばわれた側の視点」はデバッグ版だけ）</figcaption>
@@ -1025,6 +1025,11 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figcaption><span class="n">1</span>うばわれた側の視点 <span class="n">2</span>視点を切りかえるボタン</figcaption>
 </figure>
 <p>確認用のデバッグ版だけ、「とばす」の上に「うばわれた側の視点」のボタンが出ます。押すと、旗をうばわれた人のうしろからのカメラに切りかわり、右上に「うばわれた側の視点」と出ます。もう一度押す（「うばった側の視点」）ともどります。Google Play で配るアプリには出ません。</p>
+<figure>
+<img src="images/manual/battle-replay-solo-debug.jpg" width="540" height="324" alt="デバッグ版の、ひとりの旗取りバトルのリプレイ">
+<figcaption><span class="n">1</span>CPU がうばった場面（デバッグ版だけ）</figcaption>
+</figure>
+<p>また、デバッグ版では<strong>CPU との奪い合い</strong>（自分が CPU からうばった場面と、CPU に自分の旗をうばわれた場面）もリプレイに入るので、ひとりで遊ぶ旗取りバトルでも、結果のあとにリプレイが流れます。CPU がうばった場面では、CPU の顔と名前が出ます。CPU どうしの奪い合いは入りません。</p>
 <h3 id="battle-versus">みんなで旗取りバトル</h3>
 <figure>
 <img src="images/manual/versus-battle-lobby.jpg" width="540" height="270" alt="旗取りバトルの部屋">
