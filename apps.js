@@ -17,7 +17,7 @@
 (function () {
   var APPS = [
     {
-      id: 'calendar-plus', category: 'tool', icon: true, manual: true,
+      id: 'calendar-plus', category: 'tool', icon: true, manual: true, play: 'jp.dngg.calendarplus',
       shots: [['1', '天気が予定の横に並ぶ 3 週の表示', '3-week view with weather'], ['3', '画像と添付ファイルの付いた予定', 'Event with images and files'], ['4', 'やることと予定のウィジェット', 'Widget with to-dos'], ['5', '天気の詳しい予報', 'Detailed forecast']], enShots: false,
       name: { ja: 'カレンダープラスα', en: 'Calendar Plus α' },
       desc: {
