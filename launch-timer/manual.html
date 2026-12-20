@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - アプリ起動タイマー（App Launch Timer）</title>
+<meta name="description" content="アプリ起動タイマー（App Launch Timer）の使い方。使う前の準備（ユーザー補助・アラーム・自動起動）、予定の足し方、電源を入れたとき・決めた時刻に開く、強制停止、これまでの動き、設定、うまく動かないとき。">
+<link rel="icon" href="images/icon.png">
+<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.2em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.5em}img{max-width:100%;height:auto}.shot{display:block;max-width:240px;border-radius:8px;border:1px solid #ddd;margin:12px 0}.pair{display:flex;flex-wrap:wrap;gap:12px}.pair .shot{margin:0}.toc{background:#f1f5fb;border-radius:8px;padding:12px 16px 12px 36px}.note{font-size:.9em;color:#555}.tip{background:#eef3fb;border-left:4px solid #1f5faf;padding:8px 12px;margin:12px 0}.warn{background:#fff6e5;border-left:4px solid #c77700;padding:8px 12px;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:.95em}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eef2f8}ol li,ul li{margin:.2em 0}</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">アプリ起動タイマー の紹介ページへ戻る</a></p>
+<h1>アプリ起動タイマー の使い方</h1>
+<p>アプリ起動タイマー（App Launch Timer）は、電源を入れたときや決めた時刻に、選んだアプリを自動で開いたり、強制停止したりするアプリです。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月20日）。画面はこれから変わることがあります。</p>
+
+<ol class="toc">
+<li><a href="#setup">使う前の準備</a></li>
+<li><a href="#add">予定を足す</a></li>
+<li><a href="#boot">電源を入れたときに開く</a></li>
+<li><a href="#stop">決めた時刻に強制停止する</a></li>
+<li><a href="#list">予定の一覧・直す・消す</a></li>
+<li><a href="#history">これまでの動き</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#faq">うまく動かないとき</a></li>
+</ol>
+
+<h2 id="setup">1. 使う前の準備</h2>
+<p>アプリを開くと、一覧の上に「使う前の準備」のカードが出ます。まだ済んでいない準備だけが出て、済むと消えます。</p>
+<img class="shot" src="images/manual/home.jpg" width="540" height="1230" loading="lazy" alt="一覧の上の「使う前の準備」のカード。ユーザー補助をオンにする・自動起動を許可する">
+
+<h3>ユーザー補助をオンにする</h3>
+<p>強制停止と、裏から選んだアプリを前に出すのに使います。オフのままだと、開けないことがあり、強制停止もできません。</p>
+<ol>
+<li>カードの「ユーザー補助をオンにする」の「設定を開く」を押します</li>
+<li>「ユーザー補助の使い方」の説明が出ます。読んで「同意して設定を開く」を押します</li>
+<li>端末のユーザー補助の設定が開きます。「ダウンロードしたアプリ」（機種により「インストール済みのアプリ」）の「アプリ起動タイマー」を選び、オンにします</li>
+<li>戻るでアプリに戻ると、カードの項目が消えます</li>
+</ol>
+<img class="shot" src="images/manual/consent.jpg" width="540" height="900" loading="lazy" alt="「ユーザー補助の使い方」の説明と、「同意しない」「同意して設定を開く」のボタン">
+<div class="tip">画面の内容を読むのは、強制停止のボタンを探す間だけです。読んだ内容やほかのアプリでの操作を保存したり、外に送ったりはしません。</div>
+<div class="warn"><strong>オンにできないとき（Android 13 から）：</strong>Google Play 以外から入れたときは「制限付き設定」でオンにできないことがあります。端末の設定の「アプリ」で「アプリ起動タイマー」の「アプリ情報」を開き、右上の︙から「制限付き設定を許可」を選んでから、もう一度オンにしてください。</div>
+
+<h3>時刻ぴったりに動かす許可（アラームとリマインダー）</h3>
+<p>カードに「時刻ぴったりに動かす許可」が出たときは、「設定を開く」を押して「アラームとリマインダーの設定を許可」をオンにします。許可しなくても動きますが、数分ずれることがあります。</p>
+
+<h3>バックグラウンドでポップアップを表示する許可（Xiaomi・Redmi・POCO）</h3>
+<p>Xiaomi などの機種では、ユーザー補助がオンでも、この許可がないと裏からアプリや「アプリ情報」の画面を開けません。</p>
+<ol>
+<li>カードの「バックグラウンドでポップアップを表示する許可」の「設定を開く」を押します</li>
+<li>このアプリの権限の画面が開きます。「バックグラウンドでポップアップウィンドウを表示」（機種により「バックグラウンドで実行中に新しいウィンドウを開く」）を押して「許可」にします</li>
+<li>戻るでアプリに戻ると、カードの項目が消えます</li>
+</ol>
+<img class="shot" src="images/manual/popup.jpg" width="540" height="400" loading="lazy" alt="Xiaomi の権限の画面。「バックグラウンドで実行中に新しいウィンドウを開く」">
+
+<h3>自動起動を許可する（Xiaomi・OPPO・vivo・Huawei など）</h3>
+<p>これらの機種では、端末の「自動起動」でこのアプリをオンにしないと、電源を入れたときに動きません。「設定を開く」を押して、自動起動の画面でアプリ起動タイマーをオンにし、アプリに戻って「オンにした」を押します（アプリからは確かめられないため、押すとカードから消えます）。</p>
+
+<h2 id="add">2. 予定を足す</h2>
+<ol>
+<li>一覧の右下の「＋」を押します</li>
+<li>「アプリ」の「アプリを選ぶ」を押し、開く・止めるアプリを一覧から選びます（上の欄で名前を探せます）</li>
+<li>「すること」で「開く」か「強制停止」を選びます</li>
+<li>「いつ」で「電源を入れたとき」か「決めた時刻」を選びます</li>
+<li>決めた時刻のときは、「時刻」の大きな数字を押して時刻を選び、「曜日」で動かす曜日を選びます（色の付いた曜日に動きます）</li>
+<li>下の「今すぐ試す」を押すと、保存の前に 1 回動かして確かめられます</li>
+<li>「保存」を押します</li>
+</ol>
+<div class="pair">
+<img class="shot" src="images/manual/new.jpg" width="540" height="1230" loading="lazy" alt="予定を足す画面。アプリを選ぶ・すること・いつ・時刻・曜日">
+<img class="shot" src="images/manual/edit.jpg" width="540" height="1230" loading="lazy" alt="YouTube を毎日 7:00 に開く予定">
+</div>
+<p class="note">画面がロックされているときに「開く」の時刻になったときは、ロックを外すと前に出ています。</p>
+
+<h2 id="boot">3. 電源を入れたときに開く</h2>
+<p>「いつ」で「電源を入れたとき」を選ぶと、「電源を入れてから待つ時間」（5・10・30・60・120・300 秒）を選べます。端末が立ち上がってユーザー補助がつながるのを待つため、初めは 10 秒です。開くのが早すぎてうまくいかないときは、長くしてください。</p>
+<img class="shot" src="images/manual/boot.jpg" width="540" height="1230" loading="lazy" alt="電源を入れたとき、30 秒待ってから「しゃべる時計」を開く予定">
+<div class="tip">電源を入れたときの予定は、端末のロックを外したあと（ロックを使っていなければ立ち上がったあと）に動きます。</div>
+
+<h2 id="stop">4. 決めた時刻に強制停止する</h2>
+<p>「すること」で「強制停止」を選びます。強制停止は「決めた時刻」だけ選べます。</p>
+<img class="shot" src="images/manual/stop.jpg" width="540" height="1230" loading="lazy" alt="YouTube を 8:00 に強制停止する予定">
+<p>時刻になると、次のように動きます。</p>
+<ol>
+<li>止めるアプリの「アプリ情報」の画面が開きます</li>
+<li>「強制停止」と、確認の「OK」が自動で押されます</li>
+<li>元の画面に戻ります</li>
+</ol>
+<ul>
+<li>止めるアプリが動いていなかったときは、何もせず「動いていなかった」と残します</li>
+<li><strong>画面がロックされているとき</strong>は「強制停止」を押せないため、裏に回っている分だけ先に終わらせ、ロックを外したときに強制停止します（6 時間を過ぎたら止めません）</li>
+<li>使っている途中で時刻になると、一瞬「アプリ情報」の画面が出て戻ります</li>
+</ul>
+
+<h2 id="list">5. 予定の一覧・直す・消す</h2>
+<ul>
+<li>一覧は「電源を入れたとき」と「決めた時刻」に分かれて並びます</li>
+<li>右のスイッチで、予定を消さずに止めたり、また使ったりできます</li>
+<li>予定を押すと「予定を直す」の画面が開きます。右上のごみ箱で消せます</li>
+</ul>
+
+<h2 id="history">6. これまでの動き</h2>
+<p>一覧の右上の時計のボタンで開きます。動いた結果を新しい順に 100 件まで残します。右上の「履歴を消す」で消せます。</p>
+<img class="shot" src="images/manual/history.jpg" width="540" height="1230" loading="lazy" alt="これまでの動き。強制停止・電卓、開く・電卓と、その結果">
+<table>
+<tr><th>出る文</th><th>意味と直し方</th></tr>
+<tr><td>開きました／強制停止しました</td><td>うまく動きました</td></tr>
+<tr><td>動いていませんでした</td><td>止めるアプリが動いていなかったので、何もしませんでした</td></tr>
+<tr><td>開こうとしました（ユーザー補助がオフのため…）／ユーザー補助がオフのため、裏に回っている分だけ終わらせました</td><td>ユーザー補助をオンにしてください（<a href="#setup">1.</a>）</td></tr>
+<tr><td>この機種の「バックグラウンドでポップアップを表示」の許可がないため、開けませんでした</td><td>Xiaomi などで、ポップアップの許可をしてください（<a href="#setup">1.</a>）</td></tr>
+<tr><td>「強制停止」のボタンが見つかりませんでした</td><td>機種によって「アプリ情報」の画面の作りが違い、「強制停止」を見つけられませんでした。<a href="mailto:dngg.studio@gmail.com">お問い合わせ</a>から機種名をお知らせください</td></tr>
+<tr><td>ロック中のため、ロックを外したときに止めます</td><td>画面がロックされていたので、ロックを外したときに止めます</td></tr>
+<tr><td>アプリが入っていません</td><td>選んだアプリが削除されています。予定を直してください</td></tr>
+</table>
+
+<h2 id="settings">7. 設定</h2>
+<p>一覧の右上の歯車のボタンで開きます。</p>
+<img class="shot" src="images/manual/settings.jpg" width="540" height="1230" loading="lazy" alt="設定。画面のモード・言語・端末の設定・このアプリについて">
+<table>
+<tr><th>項目</th><th>内容</th></tr>
+<tr><td>画面のモード</td><td>「通常モード」（明るい画面）か「ダークモード」（暗い画面）。初めは通常モードです。端末のダークモードの設定には合わせません</td></tr>
+<tr><td>言語</td><td>「自動（端末の言語）」か、12 の言語から選べます</td></tr>
+<tr><td>端末の設定</td><td>ユーザー補助・時刻ぴったりに動かす許可・ポップアップの許可（Xiaomi など）・自動起動の設定を開きます。準備のカードを消したあとに直したいときに使います</td></tr>
+<tr><td>このアプリについて</td><td>このページ・プライバシーポリシー・DNGG-studio のほかのアプリ・バージョン</td></tr>
+</table>
+
+<h2 id="faq">8. うまく動かないとき</h2>
+<h3>決めた時刻に動かない・遅れる</h3>
+<ul>
+<li>「時刻ぴったりに動かす許可」を確かめてください（<a href="#setup">1.</a>）</li>
+<li>端末の「バッテリー」の設定で、このアプリを「制限なし」（機種により「最適化しない」）にすると安定します</li>
+<li>予定のスイッチがオンか、曜日に色が付いているかを確かめてください</li>
+</ul>
+<h3>電源を入れたときに開かない</h3>
+<ul>
+<li>Xiaomi・OPPO・vivo・Huawei などでは「自動起動」を許可してください</li>
+<li>「電源を入れてから待つ時間」を長くしてみてください</li>
+</ul>
+<h3>強制停止されない</h3>
+<ul>
+<li>「これまでの動き」で理由を確かめてください（<a href="#history">6.</a>）</li>
+<li>アプリを更新したあとなどに、ユーザー補助が自動でオフになる機種があります。オンになっているか確かめてください</li>
+</ul>
+<h3>データの扱いを知りたい</h3>
+<p>予定とこれまでの動きは、この端末の中だけに保存します。インターネットにはつながりません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p><a href="./">紹介ページへ戻る</a></p>
+<section class="dngg-apps" data-mode="others" data-current="launch-timer" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>

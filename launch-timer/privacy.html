@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>アプリ起動タイマー（App Launch Timer）プライバシーポリシー / Privacy Policy</title>
+<link rel="icon" href="images/icon.png">
+<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.1em;margin-top:2em}table{border-collapse:collapse;width:100%;font-size:.95em}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eef2f8}code{font-size:.9em;word-break:break-all}</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
+<p><a href="./">アプリ起動タイマー（App Launch Timer）</a></p>
+<h1>アプリ起動タイマー（App Launch Timer）プライバシーポリシー</h1>
+<p>制定日：2026年12月20日</p>
+<p>DNGG-studio（以下「運営者」）は、Android アプリ「アプリ起動タイマー（App Launch Timer）」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。本アプリは、電源を入れたときや決めた時刻に、利用者が選んだアプリを開いたり強制停止したりするアプリです。<strong>本アプリは、利用者の情報を運営者や第三者に送りません。インターネットにもつながりません。</strong></p>
+
+<h2>1. 端末の中に保存する情報</h2>
+<p>次の情報を、利用者の端末の中だけに保存します。端末の外には送りません。アプリを削除すると消えます。</p>
+<ul>
+<li>予定（選んだアプリのパッケージ名と名前・開くか強制停止か・時刻と曜日・電源を入れてから待つ時間・使うかどうか）</li>
+<li>これまでの動き（いつ・どのアプリに・何をして・どうなったか。100 件まで）</li>
+<li>設定（画面のモード・言語・準備の確認の状態）と、レビューの依頼の時期を決めるための回数と日付</li>
+</ul>
+
+<h2>2. 端末にあるアプリの一覧</h2>
+<p>予定に使うアプリを選べるように、ホーム画面に出るアプリ（名前・アイコン・パッケージ名）の一覧を、選ぶ画面を開いたときに端末の中で読みます。保存するのは利用者が選んだアプリだけで、一覧を端末の外に送ることはありません。</p>
+
+<h2>3. ユーザー補助（Accessibility Service）の使い方</h2>
+<p>本アプリは、Android のユーザー補助の機能（AccessibilityService API）を、次の目的だけに使います。利用者がアプリの中の説明を読んで同意し、端末の設定でオンにしたときだけ動きます。</p>
+<ul>
+<li><strong>決めた時刻にアプリを強制停止するため：</strong>そのアプリの「アプリ情報」の画面を開き、画面の中の「強制停止」と確認の「OK」のボタンを探して押し、元の画面に戻ります</li>
+<li><strong>選んだアプリを前に出すため：</strong>電源を入れたときや決めた時刻に、裏から選んだアプリを開きます</li>
+</ul>
+<p>画面の内容を読むのは、強制停止のボタンを探す間（「アプリ情報」の画面）だけです。読んだ画面の内容や、ほかのアプリでの操作・入力した文字を保存したり、運営者や第三者に送ったりはしません。ユーザー補助は、端末の設定からいつでもオフにできます。</p>
+
+<h2>4. 使う権限</h2>
+<table>
+<tr><th>権限</th><th>使い方</th></tr>
+<tr><td>電源を入れたときの知らせ（<code>RECEIVE_BOOT_COMPLETED</code>）</td><td>電源を入れたときの予定を動かし、時刻の予約を入れ直すため</td></tr>
+<tr><td>アラームとリマインダー（<code>SCHEDULE_EXACT_ALARM</code>）</td><td>決めた時刻ぴったりに動かすため（許可がなくても、少しずれて動きます）</td></tr>
+<tr><td>スリープの解除（<code>WAKE_LOCK</code>）</td><td>動かす間、端末が眠らないようにするため</td></tr>
+<tr><td>ほかのアプリのプロセスを終了（<code>KILL_BACKGROUND_PROCESSES</code>）</td><td>画面がロックされている間に、裏に回っているアプリを先に終わらせるため</td></tr>
+</table>
+
+<h2>5. Google Play のアプリ内レビュー</h2>
+<p>本アプリは、Google Play のアプリ内レビューの機能を使って、レビューをお願いする画面を出すことがあります（インストールから日数がたち、何度か使った人に、2 回まで）。この画面は Google Play が出すもので、本アプリはレビューの内容や、レビューしたかどうかを受け取りません。Google の情報の扱いは <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>をご覧ください。</p>
+
+<h2>6. 広告・解析</h2>
+<p>本アプリは広告を表示しません。利用の解析やクラッシュの報告のためのツールも使いません。</p>
+
+<h2>7. 子どもの情報</h2>
+<p>本アプリは子ども向けではありません。また、年齢にかかわらず、利用者の個人情報を集めません。</p>
+
+<h2>8. このポリシーの変更</h2>
+<p>このポリシーを変えるときは、このページで知らせます。</p>
+
+<h2>9. お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+
+<hr>
+<!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
+<div lang="en">
+<h1>App Launch Timer (アプリ起動タイマー) Privacy Policy</h1>
+<p>Effective date: December 20, 2026</p>
+<p>DNGG-studio ("we") describes here how the Android app "App Launch Timer" ("the app") handles your information. The app opens or force stops the apps you choose when the device starts or at a set time. <strong>The app does not send any of your information to us or to third parties, and it never connects to the internet.</strong></p>
+
+<h2>1. Information stored on your device</h2>
+<p>The following is stored only on your device and never sent anywhere. It is deleted when you uninstall the app.</p>
+<ul>
+<li>Schedules (package name and name of the app you chose, open or force stop, time and days, wait time after start, on/off)</li>
+<li>Activity log (when, which app, what was done and the result; up to 100 entries)</li>
+<li>Settings (display mode, language, setup checks) and the counts and dates used to decide when to ask for a review</li>
+</ul>
+
+<h2>2. List of installed apps</h2>
+<p>So that you can choose an app for a schedule, the app reads the list of apps shown on the home screen (name, icon and package name) on your device when you open the picker. Only the apps you choose are saved, and the list is never sent off the device.</p>
+
+<h2>3. How the Accessibility Service is used</h2>
+<p>The app uses Android's accessibility features (AccessibilityService API) only for the purposes below, and only after you read the in-app explanation, agree, and turn it on in your device settings.</p>
+<ul>
+<li><strong>To force stop an app at the time you set:</strong> it opens that app's "App info" screen, finds and taps the "Force stop" and "OK" buttons, and goes back</li>
+<li><strong>To bring the app you chose to the front:</strong> it opens the app from the background when the device starts or at the time you set</li>
+</ul>
+<p>The screen content is read only while looking for the force stop button (on the "App info" screen). We never save or send what is on the screen, what you do in other apps, or what you type. You can turn the accessibility service off at any time in your device settings.</p>
+
+<h2>4. Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Use</th></tr>
+<tr><td>Run at startup (<code>RECEIVE_BOOT_COMPLETED</code>)</td><td>To run start-up schedules and reschedule timed ones</td></tr>
+<tr><td>Alarms &amp; reminders (<code>SCHEDULE_EXACT_ALARM</code>)</td><td>To run at the exact time (without it, schedules may run a little late)</td></tr>
+<tr><td>Prevent sleep (<code>WAKE_LOCK</code>)</td><td>To keep the device awake while running a schedule</td></tr>
+<tr><td>Close other apps (<code>KILL_BACKGROUND_PROCESSES</code>)</td><td>To end an app in the background first while the screen is locked</td></tr>
+</table>
+
+<h2>5. Google Play In-App Review</h2>
+<p>The app may show Google Play's in-app review prompt (after some days and several uses, at most twice). The prompt is shown by Google Play; the app does not receive your review or whether you reviewed. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+
+<h2>6. Ads and analytics</h2>
+<p>The app shows no ads and uses no analytics or crash reporting tools.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed at children, and it does not collect personal information from anyone.</p>
+
+<h2>8. Changes</h2>
+<p>We will post any changes to this policy on this page.</p>
+
+<h2>9. Contact</h2>
+<p>DNGG-studio: <a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+</div>
+<!-- lang-switch --><script>(function(){if(location.hash)return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^ja/i.test(l))return;var e=document.getElementById("en");if(!e)return;e.scrollIntoView();history.replaceState(null,"","#en");addEventListener("load",function(){if(location.hash==="#en")e.scrollIntoView();});})();</script><!-- /lang-switch -->
+</body>
+</html>

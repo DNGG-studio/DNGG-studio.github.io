@@ -62,6 +62,15 @@
       }
     },
     {
+      id: 'launch-timer', category: 'tool', icon: true, manual: true,
+      shots: [['1', '電源を入れたとき・決めた時刻の予定', 'Start-up and timed schedules'], ['2', '開くアプリと時刻・曜日', 'App, time and days to open'], ['3', '決めた時刻に強制停止', 'Force stop at a set time'], ['4', '開いた・止めたの記録', 'Log of what was opened and stopped']], enShots: false,
+      name: { ja: 'アプリ起動タイマー', en: 'App Launch Timer' },
+      desc: {
+        ja: '電源を入れたときや決めた時刻に、選んだアプリを自動で開く・強制停止する。',
+        en: 'Opens the apps you choose on start-up or at a set time, and force stops them on schedule.'
+      }
+    },
+    {
       id: 'photo-privacy-share', category: 'tool', icon: true, manual: true, play: 'jp.dngg.photoprivacy',
       shots: [['1', 'はじめの画面', 'Home'], ['2', '位置情報のある写真に赤い札', 'Red badges on photos with location'], ['3', '入っている情報を危ない順に', 'Hidden info, most sensitive first'], ['4', '消した項目にチェック', 'Checks for removed info']], enShots: true,
       name: { ja: '写真の撮影情報削除', en: 'Photo Info Remover' },
