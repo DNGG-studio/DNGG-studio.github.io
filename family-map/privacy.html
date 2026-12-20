@@ -10,7 +10,7 @@
 <!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
 <p><a href="./">かぞくマップ</a></p>
 <h1>かぞくマップ プライバシーポリシー</h1>
-<p>制定日：2026年12月17日／改定日：2026年12月18日（自分の移動経路を端末に残すようにしました）</p>
+<p>制定日：2026年12月17日／改定日：2026年12月20日（移動手段を家族に見せるようにしました）</p>
 <p>DNGG-studio（以下「運営者」）は、Android アプリ「かぞくマップ」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。本アプリは、家族のグループでおたがいの位置を共有するアプリです。<strong>位置などの情報は、利用者それぞれの Google ドライブに家族の鍵で暗号化して置きます。運営者はそれを読むことができず、運営者のもとに保存することもありません。</strong></p>
 
 <h2>1. 集める情報と使い方</h2>
@@ -20,7 +20,8 @@
 <tr><td>名前・写真（あなたが入力・選択したもの）</td><td>家族の地図と一覧にあなたを表示する</td><td>あなたの Google ドライブ（暗号化）</td></tr>
 <tr><td>登録した地点（名前・場所・範囲）</td><td>家族が地点に着いた・出たことを判定する</td><td>登録した人の Google ドライブ（暗号化）</td></tr>
 <tr><td>電池の残り</td><td>家族の一覧に表示し、15% を切ったときに家族に知らせる</td><td>あなたの Google ドライブ（暗号化）</td></tr>
-<tr><td>移動経路（点と時刻、地点の出入り）</td><td>あなたがあとで日ごとに見られるようにする（端末の中だけ）。「移動経路を家族に見せる」をオンにした人は、オンにしてからの分を家族も見られるようにする。30 日より古いものは本アプリが消します</td><td>あなたの端末の中・オンにした人はあなたの Google ドライブ（暗号化）にも</td></tr>
+<tr><td>移動手段（歩き・自転車・車・電車・飛行機。位置の速さと、アプリに入っている線路の情報から端末の中で決めるもの）と速さ</td><td>家族の地図のピンと移動経路に、どうやって動いているかを表示する</td><td>あなたの Google ドライブ（暗号化）・移動経路と同じ場所</td></tr>
+<tr><td>移動経路（点と時刻、地点の出入り、移動手段と速さ）</td><td>あなたがあとで日ごとに見られるようにする（端末の中だけ）。「移動経路を家族に見せる」をオンにした人は、オンにしてからの分を家族も見られるようにする。30 日より古いものは本アプリが消します</td><td>あなたの端末の中・オンにした人はあなたの Google ドライブ（暗号化）にも</td></tr>
 <tr><td>通知の宛先（Firebase Cloud Messaging のトークン）</td><td>家族からの知らせをあなたの端末に届ける</td><td>あなたの Google ドライブ（暗号化）</td></tr>
 <tr><td>Google アカウントのメールアドレス</td><td>ログインしているアカウントを画面に表示する</td><td>あなたの端末の中だけ</td></tr>
 </table>
@@ -31,7 +32,7 @@
 <li>家族を作ると「家族の鍵」（AES-256-GCM）を作り、1. の情報はすべてこの鍵で暗号化してから、あなたの Google ドライブに保存します</li>
 <li>家族の鍵は、招待の QR（2 分で消えます）を読んで家族に入った人だけが持ちます。端末の中では Android Keystore の鍵で包んで保存します</li>
 <li>ドライブのファイルは、家族が読めるように「リンクを知っている全員が閲覧可」にしますが、中身は暗号化されているため、家族の鍵を持たない人（運営者を含みます）は読めません</li>
-<li>家族は、本アプリの中だけで、あなたの位置・名前・写真・登録した地点・電池の残り・（オンにした場合）移動経路を見られます</li>
+<li>家族は、本アプリの中だけで、あなたの位置・名前・写真・登録した地点・電池の残り・移動手段・（オンにした場合）移動経路を見られます</li>
 </ul>
 
 <h2>3. Google アカウントから受け取る情報（Google API Services User Data Policy への準拠）</h2>
