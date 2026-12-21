@@ -235,14 +235,15 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h3 id="driver">ドライバーを選ぶ</h3>
 <figure>
 <img src="images/manual/driver-select.jpg" width="540" height="237" alt="ドライバーを選ぶ画面">
-<figcaption><span class="n">1</span>ドライバーの一覧 <span class="n">2</span>選んだカート <span class="n">3</span>型と能力値 <span class="n">4</span>スタート！ <span class="n">5</span>もどる</figcaption>
+<figcaption><span class="n">1</span>ドライバーの一覧 <span class="n">2</span>選んだカート <span class="n">3</span>型と能力値 <span class="n">4</span>スタート！ <span class="n">5</span>もどる <span class="n">6</span>まだ仲間になっていない人</figcaption>
 </figure>
 <ol>
-<li><span class="n">1</span>動物のドライバー 13 人が、顔・名前・型つきで並んでいます。押すと、そのドライバーになります</li>
+<li><span class="n">1</span>動物のドライバーが、顔・名前・型つきで並んでいます。はじめは 13 人で、カップを 1 位でクリアするたびに <a href="#cup-friends">1 人ずつ増えます</a>（全部で 23 人）。押すと、そのドライバーになります</li>
 <li><span class="n">2</span>選んだドライバーのカートが回ります</li>
-<li><span class="n">3</span>選んだドライバーの名前・型と、<strong>同じ型の中での得意（+）と苦手（-）</strong>です。その下の棒は、加速・最高速・曲がり・ミニターボ・草地・重さです（13 人の中でいちばん高い人が満タン）</li>
+<li><span class="n">3</span>選んだドライバーの名前・型と、<strong>同じ型の中での得意（+）と苦手（-）</strong>です。その下の棒は、加速・最高速・曲がり・ミニターボ・草地・重さです（全員の中でいちばん高い人が満タン）</li>
 <li><span class="n">4</span>「スタート！」でレースが始まります。選んだドライバーは次も覚えています（みんなで対戦では「つぎへ」で部屋をさがす画面、旗取りバトルでは「スタート！」でバトルが始まります）</li>
 <li><span class="n">5</span>「もどる」でカップを選ぶ画面（グランプリ）・コースを選ぶ画面（タイムアタック）・旗取りバトルの画面に戻ります。スマホの戻るボタンでも戻れます</li>
+<li><span class="n">6</span>カップの印と鍵の絵は、まだ仲間になっていない人です。押すと、どのカップで 1 位になればよいかが出ます</li>
 </ol>
 <h3 id="class">ドライバーの型</h3>
 <p>ドライバーは 3 つの型に分かれていて、型ごとにカートの形と走り方がちがいます。同じ型でも、1 人ずつ得意と苦手がちがいます（次の表）。だれを選んでも 1 周のタイムは近くなるようにしてあるので、好きなドライバーを選んでください。</p>
@@ -261,16 +262,40 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <tr><td>ポンタ（タヌキ）</td><td>バランス型</td><td>草地・重さ</td><td>曲がり</td></tr>
 <tr><td>ペン（ペンギン）</td><td>バランス型</td><td>最高速</td><td>加速・草地</td></tr>
 <tr><td>モンタ（サル）</td><td>バランス型</td><td>加速・曲がり</td><td>最高速</td></tr>
-<tr><td>ピョン（ウサギ）</td><td>ダッシュ型</td><td>加速（13 人でいちばん）</td><td>曲がり・ミニターボ</td></tr>
-<tr><td>クルミ（リス）</td><td>ダッシュ型</td><td>曲がり（13 人でいちばん）・加速</td><td>重さ・風への強さ</td></tr>
-<tr><td>ミケ（ネコ）</td><td>ダッシュ型</td><td>ミニターボ（13 人でいちばん）・最高速</td><td>草地</td></tr>
-<tr><td>ケロ（カエル）</td><td>ダッシュ型</td><td>草地（13 人でいちばん）・重さ</td><td>加速</td></tr>
+<tr><td>ピョン（ウサギ）</td><td>ダッシュ型</td><td>加速（はじめの 13 人でいちばん）</td><td>曲がり・ミニターボ</td></tr>
+<tr><td>クルミ（リス）</td><td>ダッシュ型</td><td>曲がり（はじめの 13 人でいちばん）・加速</td><td>重さ・風への強さ</td></tr>
+<tr><td>ミケ（ネコ）</td><td>ダッシュ型</td><td>ミニターボ（はじめの 13 人でいちばん）・最高速</td><td>草地</td></tr>
+<tr><td>ケロ（カエル）</td><td>ダッシュ型</td><td>草地（はじめの 13 人でいちばん）・重さ</td><td>加速</td></tr>
 <tr><td>クマタ（クマ）</td><td>パワー型</td><td>草地</td><td>最高速</td></tr>
 <tr><td>ゴンザ（ゴリラ）</td><td>パワー型</td><td>加速</td><td>最高速</td></tr>
-<tr><td>パオ（ゾウ）</td><td>パワー型</td><td>最高速・重さ（どちらも 13 人でいちばん）</td><td>加速・曲がり</td></tr>
+<tr><td>パオ（ゾウ）</td><td>パワー型</td><td>最高速・重さ（どちらもはじめの 13 人でいちばん）</td><td>加速・曲がり</td></tr>
 <tr><td>ブーブ（ブタ）</td><td>パワー型</td><td>ミニターボ</td><td>重さ</td></tr>
 </table>
-<p>ダッシュ板・ミニターボ・アイテムで加速しているあいだの最高速は、どの型も同じです。グランプリの CPU の 8 台は、ほかの 12 人から毎回ちがう顔ぶれが選ばれます。</p>
+<p>ダッシュ板・ミニターボ・アイテムで加速しているあいだの最高速は、どの型も同じです。グランプリの CPU の 8 台は、ほかの選べるドライバーから毎回ちがう顔ぶれが選ばれます。</p>
+<h3 id="cup-friends">カップの仲間（1 位でクリアすると増えるドライバー）</h3>
+<figure>
+<img src="images/manual/new-driver.jpg" width="540" height="237" alt="新しい仲間の画面">
+<figcaption><span class="n">1</span>仲間になったドライバー <span class="n">2</span>型と能力値 <span class="n">3</span>OK</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>カップを<strong>総合 1 位</strong>でクリアすると、表彰式のあとに「新しい仲間！」と出て、そのカップの仲間を選べるようになります。スピード（100CC・200CC・300CC）はどれでもかまいません</li>
+<li><span class="n">2</span>カップの仲間は、はじめの 13 人より<strong>少しだけ強く</strong>、苦手がありません</li>
+<li><span class="n">3</span>「OK」で表彰式に戻ります。次からドライバーを選ぶ画面で選べます。みんなで対戦や旗取りバトルでも使えます</li>
+</ol>
+<table>
+<tr><th>1 位になるカップ</th><th>仲間</th><th>型</th><th>同じ型の中での得意</th></tr>
+<tr><td>つむじ風カップ</td><td>ソラ（カモメ）</td><td>ダッシュ型</td><td>最高速・曲がり・風への強さ</td></tr>
+<tr><td>コンパスカップ</td><td>ホウ（フクロウ）</td><td>バランス型</td><td>最高速・曲がり・草地</td></tr>
+<tr><td>ギアカップ</td><td>ハリー（ハリネズミ）</td><td>ダッシュ型</td><td>加速・最高速・草地</td></tr>
+<tr><td>つばさカップ</td><td>ドラン（ドラゴン）</td><td>パワー型</td><td>ミニターボ・加速・最高速</td></tr>
+<tr><td>むすびめカップ</td><td>モコ（ヒツジ）</td><td>バランス型</td><td>重さ・ミニターボ・最高速</td></tr>
+<tr><td>ランタンカップ</td><td>コモリ（コウモリ）</td><td>ダッシュ型</td><td>曲がり・ミニターボ・最高速</td></tr>
+<tr><td>しぶきカップ</td><td>ワニオ（ワニ）</td><td>パワー型</td><td>草地・重さ・最高速</td></tr>
+<tr><td>こよみカップ</td><td>カエデ（シカ）</td><td>バランス型</td><td>草地・加速・最高速</td></tr>
+<tr><td>ネオンカップ</td><td>リンリン（パンダ）</td><td>パワー型</td><td>加速・曲がり・最高速</td></tr>
+<tr><td>ほうき星カップ</td><td>レオ（ライオン）</td><td>バランス型</td><td>最高速・加速・曲がり・ミニターボ</td></tr>
+</table>
+<p>仲間が増えるのは、カップごとに 1 人です。同じカップでもう一度 1 位になっても増えません。前に 1 位になったことがあるカップの仲間は、はじめから選べます。設定でグランプリの記録を消すと、仲間も最初にもどります。</p>
 <h3 id="howto">遊び方の画面</h3>
 <figure>
 <img src="images/manual/howto.jpg" width="540" height="270" alt="遊び方の画面">
@@ -834,7 +859,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 </figure>
 <ol>
 <li><span class="n">2</span>はじめは表彰台が「?」になっていて、3 位 → 2 位 → 1 位の順に、顔と名前・ポイントつきで発表されます。1 位の発表で歓声と紙ふぶき</li>
-<li><span class="n">1</span>最後に、カップでの自分の総合の順位が判のように押されて決まります。いちばんよい順位はカップを選ぶ画面に残ります。次のカップが選べるようになったときは、その下に出ます</li>
+<li><span class="n">1</span>最後に、カップでの自分の総合の順位が判のように押されて決まります。いちばんよい順位はカップを選ぶ画面に残ります。次のカップが選べるようになったときは、その下に出ます。総合 1 位なら、<a href="#cup-friends">新しい仲間</a>の画面も出ます</li>
 <li><span class="n">3</span>4 位から下の順位とポイントです（左右に並びます。自分は黄色）。発表の途中で画面を押すと、最後の形まで飛ばせます</li>
 <li><span class="n">4</span>「カップを選ぶ」でカップを選ぶ画面に移ります。次のカップや、同じカップをもう一度選べます</li>
 <li><span class="n">5</span>「タイトルへ」でタイトルに戻ります</li>
@@ -1201,7 +1226,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>相手は「スマホ」と「名前」の組で分けます。同じスマホでも名前を変えると別の相手になります（スマホの見分けには、アプリが最初に作る番号を使います。電話番号や端末の番号は使いません）</li>
 </ul></li>
 <li><span class="n">2</span>対戦の記録をすべて消します</li>
-<li><span class="n">3</span>グランプリの記録（カップごとの総合のいちばんよい順位）を消します。解放したカップとスピード（200CC・300CC）も最初にもどります</li>
+<li><span class="n">3</span>グランプリの記録（カップごとの総合のいちばんよい順位）を消します。解放したカップとスピード（200CC・300CC）、<a href="#cup-friends">カップの仲間</a>も最初にもどります</li>
 <li><span class="n">4</span>タイムアタックの記録（コースごとのベストタイム・ベストラップ）とゴーストを消します</li>
 <li><span class="n">5</span>「もどる」で設定に戻ります</li>
 </ol>
