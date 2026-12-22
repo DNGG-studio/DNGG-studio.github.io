@@ -443,7 +443,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <ul>
 <li>アイテムを持っているときは、<strong>左右のボタン（アクセル）のまわり以外なら、画面のどこをタッチして離しても使えます</strong>。下へスライドして離すと後ろへ、上へスライドすると前へ使います</li>
 <li>ジャンプ台で飛んでいるときに画面をタッチすると「トリック！」。着地したときにブーストします</li>
-<li><strong>でこぼこ道</strong>（<a href="#course">ほしふる砂丘ラリー</a>の砂丘のこぶ・道の外の草地のこぶ）でも、ほぼ全開の速さ（草地ではブースト中）でこぶの頂上を越えると、ふわっと浮きます。浮いている間に画面をタッチすればトリックが決まり、着地したときに短いブーストがかかります（ジャンプ台のトリックより短め）</li>
+<li><strong>でこぼこ道</strong>（<a href="#rough">土や月の砂の道</a>のこぶ・<a href="#course">ほしふる砂丘ラリー</a>の砂丘のこぶ・道の外の草地のこぶ）でも、速く走って（砂丘はほぼ全開、草地はブースト中）こぶの頂上を越えると、ふわっと浮きます。浮いている間に画面をタッチすればトリックが決まり、着地したときに短いブーストがかかります（ジャンプ台のトリックより短め）</li>
 </ul>
 <figure>
 <img src="images/manual/small-ramp.jpg" width="540" height="304" alt="道の片側に寄せて置かれた小さめのジャンプ台">
@@ -556,11 +556,11 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 
 <h3 id="gorge">きりの渓流くだり</h3>
 <figure>
-<img src="images/manual/gorge.jpg" width="540" height="237" alt="渓流の道の左側を流れる川の帯">
-<figcaption>道の左の水色の帯が川です。</figcaption>
+<img src="images/manual/gorge.jpg" width="540" height="237" alt="道に流れこんだ川の中を走るカート">
+<figcaption>川が道へ流れこみ、舗装をけずって流れています。</figcaption>
 </figure>
 <ul>
-<li>1 周 1102 m。山の上から渓谷を下っていきます。道の左側の<strong>水色の帯は川</strong>で、流れに乗ると速くなりますが、岩が転がっています</li>
+<li>1 周 1102 m。山の上から渓谷を下っていきます。途中で<strong>左から川が流れこみ</strong>、道が土に変わって、道と一緒に流れます。川の中は流れに乗って速く走れますが、岩が転がっています</li>
 <li>周ごとに<strong>霧が濃く</strong>なります（「霧が濃くなってきた！」）。道ぞいの灯籠が道しるべです</li>
 <li>滝と吊り橋、ふもとの村が見えます</li>
 </ul>
@@ -750,6 +750,18 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><strong>ほうき星の尾</strong>（1 周 1225 m）：三つ葉の結び目の形。3 か所で交差します</li>
 </ul>
 
+<h3 id="rough">荒れた道（土・月の砂・川・陥没）</h3>
+<p>灰色の舗装が割れて、土や砂の道に変わる所があります。</p>
+<div class="figs">
+<figure><img src="images/manual/rough-dirt.jpg" width="540" height="237" alt="土のこぶで跳んでトリックを決めるカート"><figcaption><strong>土・砂・火山灰の道</strong>：大きなこぶが続きます。速く走って頂上を越えると跳ぶので、画面をタッチしてトリック。着地でブーストします</figcaption></figure>
+<figure><img src="images/manual/rough-moon.jpg" width="540" height="237" alt="月の砂のこぶを走るカート"><figcaption><strong>月の砂の道</strong>：こぶが大きく重力が弱いので、土の道より長く飛びます</figcaption></figure>
+<figure><img src="images/manual/rough-hole.jpg" width="540" height="304" alt="道の陥没とパイロンと工事の柵"><figcaption><strong>道の陥没</strong>：道の片側に穴が開き、パイロンと工事の柵で囲まれています。反対側を走りましょう。柵に当たると道の中央へ流されます</figcaption></figure>
+</div>
+<ul>
+<li>こぶの道があるコース：どんぐりの大樹の森・わすれられた遺跡・かざんの火口・こうざんトロッコ坑道・きのこ谷の根っこ道・ひまわりの歩道橋・せいざの回廊・つきのクレーター基地・りゅうせいのらせん・ほうき星の尾</li>
+<li>陥没があるコース：きりの渓流くだり・はね橋の港・雨ふりダム・ネオン通り・よふけのベイブリッジ</li>
+<li>川が道へ流れこむコース：きりの渓流くだり・たきつぼ渓谷・わたり鳥の運河</li>
+</ul>
 <h3 id="gimmick">コースのしかけ（ギミック）</h3>
 <p>多くのコースには、そのコースだけの<strong>しかけ</strong>があります。動くものは決まったリズムで動き、合図（影・灯り・音・波など）が出てから来ます。ぶつかるとはね返されたりスピンしたりしますが、コースアウトにはなりません。CPU もよけて走ります。</p>
 <div class="figs">
@@ -757,13 +769,13 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/gim-dunes.jpg" width="540" height="304" alt="舞い上がる砂"><figcaption><strong>ほしふる砂丘ラリー</strong>：2 周目から砂が舞い、先が見えにくくなります</figcaption></figure>
 <figure><img src="images/manual/gim-chouhills.jpg" width="540" height="304" alt="モグラ"><figcaption><strong>ちょうむすびの丘</strong>：道の穴からモグラが顔を出します。ぶつかるとはね返されます</figcaption></figure>
 <figure><img src="images/manual/gim-spiralpark.jpg" width="540" height="304" alt="回る床"><figcaption><strong>うずまき立体駐車場</strong>：屋上の回る床（ターンテーブル）で、横へ流されます</figcaption></figure>
-<figure><img src="images/manual/gim-overpass.jpg" width="540" height="304" alt="周ごとの別ルート"><figcaption><strong>からまり高架のまち</strong>：1 周目は地上の裏通り、2 周目は高架、3 周目はどちらでも走れます（門が切りかわります）</figcaption></figure>
+<figure><img src="images/manual/gim-overpass.jpg" width="540" height="304" alt="周ごとの別ルート"><figcaption><strong>からまり高架のまち</strong>：1 周目は高架へ向かう道が陥没して工事中なので、左の裏通りへ。2 周目は道が直って高架、3 周目はどちらでも走れます</figcaption></figure>
 <figure><img src="images/manual/gim-mineshaft.jpg" width="540" height="304" alt="石のプレス"><figcaption><strong>こうざんトロッコ坑道</strong>：坑道の石のプレスが上下します。上がっている間にくぐりましょう</figcaption></figure>
-<figure><img src="images/manual/gim-birdcanal.jpg" width="540" height="304" alt="渡し船"><figcaption><strong>わたり鳥の運河</strong>：渡し場を船が行き来して、道を横切ります</figcaption></figure>
+<figure><img src="images/manual/gim-birdcanal.jpg" width="540" height="304" alt="渡し船"><figcaption><strong>わたり鳥の運河</strong>：道を横切る川の渡し場を、船が行き来します</figcaption></figure>
 <figure><img src="images/manual/gim-fireflycave.jpg" width="540" height="304" alt="暗くなる区間"><figcaption><strong>ほたる洞くつ</strong>：2 周目から奥の明かりが消え、ほたるの光だけになります</figcaption></figure>
 <figure><img src="images/manual/gim-undergroundlake.jpg" width="540" height="304" alt="揺れるつり橋"><figcaption><strong>地底湖のつり橋</strong>：高いほうのつり橋が左右に揺れ、横へ押されます。まん中は揺れが小さめです</figcaption></figure>
 <figure><img src="images/manual/gim-mushroomroots.jpg" width="540" height="304" alt="はねるきのこ"><figcaption><strong>きのこ谷の根っこ道</strong>：道の上の赤いきのこの傘を踏むと、高くはねて少し加速します</figcaption></figure>
-<figure><img src="images/manual/gim-waterfallgorge.jpg" width="540" height="304" alt="流れてくる丸太"><figcaption><strong>たきつぼ渓谷</strong>：川を丸太が流れてきて道を横切ります。当たるとスピンします</figcaption></figure>
+<figure><img src="images/manual/gim-waterfallgorge.jpg" width="540" height="304" alt="流れてくる丸太"><figcaption><strong>たきつぼ渓谷</strong>：道を横切る川を、丸太が流れてきます。当たるとスピンします</figcaption></figure>
 <figure><img src="images/manual/gim-floatlake.jpg" width="540" height="304" alt="沈む土手"><figcaption><strong>うきはしの湖</strong>：2 周目・3 周目に、湖の中の土手が 1 か所ずつ沈みます。水の中は遅くなります</figcaption></figure>
 <figure><img src="images/manual/gim-raindam.jpg" width="540" height="304" alt="ダムの放水"><figcaption><strong>雨ふりダム</strong>：ダムの上の直線で、放水が順に道を横切ります。水がちょろちょろ出たら合図です</figcaption></figure>
 <figure><img src="images/manual/gim-whirlstrait.jpg" width="540" height="304" alt="うず潮"><figcaption><strong>うずしお海峡</strong>：低い橋の横のうず潮が、カートを引きこみます。外側を走れば安全です</figcaption></figure>
