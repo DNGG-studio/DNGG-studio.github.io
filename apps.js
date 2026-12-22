@@ -234,7 +234,7 @@
     },
     {
       id: 'tilt-drift', category: 'game', icon: true, manual: true,
-      shots: [['1', 'ドリフト', 'Drifting'], ['2', 'ターボとトリック', 'Turbo and tricks'], ['3', 'グランプリの結果', 'Grand Prix results'], ['4', 'タイトル', 'Title']], enShots: true,
+      shots: [['1', '坂の街と路面電車', 'Tram town'], ['2', '大ジャンプ', 'Big jump'], ['3', '火山のコース', 'Volcano course'], ['4', '旗取りバトル', 'Flag Battle']], enShots: true,
       name: { ja: 'ジャイロカート', en: 'GYRO KART' },
       desc: {
         ja: 'スマホを傾けてハンドル、2 つのボタンで加速とドリフト。CPU 8 台と競う 3D カートレース。',
