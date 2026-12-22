@@ -389,7 +389,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><span class="n">4</span>持っているアイテム。アイテムボックスを取ると、ルーレットが回って決まります</li>
 <li><span class="n">5</span>旗の絵の白い札が何周目か（2/3 なら 3 周のうちの 2 周目）、となりの紺の札がスタートからのタイム</li>
 <li><span class="n">6</span>今の順位のメダル（グランプリだけ）。1 位は金・2 位は銀・3 位は銅・4 位から下は青で、順位が上がると緑、下がると赤に一瞬光ります。横の「/9」は走っている台数です。タイムアタックでは、ここにベストタイムが出ます</li>
-<li><span class="n">7</span>コースの形と、みんなの位置。大きい白ふちの点が自分です。黄色の点線は近道です</li>
+<li><span class="n">7</span>コースの形と、みんなの位置。大きい白ふちの点が自分です。黄色の点線は近道です（隠れている近道は出ません）</li>
 <li><span class="n">8</span>押すと一時停止します</li>
 <li><span class="n">10</span>アイテムの右に縦に並んだ小さなボタン。上は操作のタイプの切り替え（<a href="#control-accel">タイプ 2</a>）、下は後方の小窓を出す・消す（下の説明）</li>
 <li><span class="n">11</span>左のボタンの少し上のハンドルの絵のボタン。スマホをいつものまっすぐの持ち方にして押すと、そのときの傾きが「まっすぐ」になり、「いまの持ち方をまっすぐにしました」と出ます</li>
@@ -449,11 +449,15 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <img src="images/manual/small-ramp.jpg" width="540" height="304" alt="道の片側に寄せて置かれた小さめのジャンプ台">
 <figcaption>どのコースにも、道の半分の幅の<strong>小さめのジャンプ台</strong>が 1〜2 台あります。踏むと少し跳ぶので、トリックのチャンスです</figcaption>
 </figure>
-<figure>
-<img src="images/manual/jump-cut.jpg" width="540" height="304" alt="カーブの内側の土の道にある、穴の手前の広いジャンプ台">
-<figcaption>カーブの内側の土の道は<strong>ジャンプ台の近道</strong>。先の穴をジャンプ台で飛び越えます。速さが足りないと穴に落ちて、道に戻されます</figcaption>
-</figure>
-<div class="tip">ジャンプ台の近道があるのは、かもめ岬サーキット・坂の街と路面電車・地底湖のつり橋・もみじのつり橋・ちかてつの駅です。ミニマップの黄色の点線が近道です。</div>
+<h4 id="cuts">カーブの内側の近道</h4>
+<p>19 のコースには、カーブの内側を通る近道があります。形は 5 種類。道のふちから続く<strong>うすいわだち</strong>が目印です。</p>
+<div class="figs">
+<figure><img src="images/manual/cut-mound.jpg" width="540" height="304" alt="草の土手と、その先の谷"><figcaption><strong>草の土手</strong>：土手をまっすぐ駆け上がって、先の谷を跳びこえます（かもめ岬サーキット・しおだまり入り江・ちかてつの駅）</figcaption></figure>
+<figure><img src="images/manual/cut-log.jpg" width="540" height="304" alt="谷にかかる丸太の橋"><figcaption><strong>細い橋</strong>：丸太や石の細い橋を渡ります。横にはみ出すと落ちて、道に戻されます（わすれられた遺跡・地底湖のつり橋・きのこ谷の根っこ道・たきつぼ渓谷・うきはしの湖）</figcaption></figure>
+<figure><img src="images/manual/cut-thicket.jpg" width="540" height="304" alt="背の高い草むら"><figcaption><strong>深い草</strong>：草や雪や砂が深く、ふつうに走ると遅くなります。<strong>ダッシュのアイテムやミニターボ</strong>の勢いで抜けましょう（ほしふる砂丘ラリー・雨ふりダム・もみじのつり橋・ゆきまつり広場）</figcaption></figure>
+<figure><img src="images/manual/cut-hidden.jpg" width="540" height="304" alt="道ばたのしげみ"><figcaption><strong>しげみの隠れ道</strong>：しげみを突っ切ると、奥に道があります。ミニマップには出ません（坂の街と路面電車・どんぐりの大樹の森・さくらの城下町）</figcaption></figure>
+<figure><img src="images/manual/cut-leap.jpg" width="540" height="304" alt="道の右に寄せたジャンプ台と、その先の谷"><figcaption><strong>斜め跳び</strong>：道の上のジャンプ台で、まっすぐではなく<strong>カーブの内側へ向けて</strong>跳ぶと、谷の向こうの道に着きます。着いた先にはダッシュ板があります。ミニマップには出ません（からくり時計工場・よるの遊園地・はね橋の港・ちょうむすびの丘）</figcaption></figure>
+</div>
 <figure>
 <img src="images/manual/wall-entry.jpg" width="540" height="304" alt="道の端と壁ののぼり口の光る矢印と、下の丸い部分の赤白のしま">
 <figcaption>赤白のしまで縁取られた壁は<strong>壁走り</strong>ができる壁。右の次は左のように、2 枚続けて立っています。壁の始まりの、光る矢印と下の丸い部分の赤白のしまがあるところで壁の側の端に寄って速く走ると、壁に乗ります。矢印のないところからは乗れません。遅いと壁には乗れず、道の端で止められて、道に沿って走ります</figcaption>
@@ -498,12 +502,12 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 
 <h3 id="breeze">そよかぜ高原</h3>
 <figure>
-<img src="images/manual/breeze.jpg" width="540" height="237" alt="そよかぜ高原の風車と吹き流し。右に風向きの矢印">
-<figcaption>風車の丘。右のミニマップの下の矢印が、風の向きです。</figcaption>
+<img src="images/manual/breeze.jpg" width="540" height="237" alt="そよかぜ高原の、むらさきの花が咲く牧草地。右に風向きの矢印">
+<figcaption>花の咲く牧草地。右のミニマップの下の矢印が、風の向きです。</figcaption>
 </figure>
 <ul>
-<li>1 周 1109 m。高原に<strong>横風</strong>が吹いていて、カートが横へ流されます。スマホを風上へ傾けて耐えましょう</li>
-<li>風の向きは<strong>周ごとに逆</strong>になります（「風向きが変わった！」と出ます）。ミニマップの下の矢印が風の向きで、長いほど強い風です。道ぞいの吹き流しも風下を向きます</li>
+<li>1 周 1385 m。むらさきの花が咲く高い山の牧草地です。羊がのんびり草を食べています。高原に<strong>横風</strong>が吹いていて、カートが横へ流されます。スマホを風上へ傾けて耐えましょう</li>
+<li>風の向きは<strong>周ごとに逆</strong>になります（「風向きが変わった！」と出ます）。ミニマップの下の矢印が風の向きで、長いほど強い風です。道ぞいの吹き流しも風下を向き、白い綿毛が風の向きに飛びます</li>
 <li>追い風だと最高速が少し上がり、向かい風だと少し下がります。風がいちばん強いのは高い尾根の上。尾根の両わきには柵があるので、落ちることはありません</li>
 <li>軽いカート（ダッシュ型）ほど流されやすく、重いカート（パワー型）は流されにくいです</li>
 </ul>
@@ -594,11 +598,11 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 
 <h3 id="clockwork">からくり時計工場</h3>
 <figure>
-<img src="images/manual/clockwork.jpg" width="540" height="237" alt="からくり時計工場の 3 列のコンベア">
-<figcaption>3 列のコンベア。左は進む向き、右は逆向きに流れます。</figcaption>
+<img src="images/manual/clockwork.jpg" width="540" height="237" alt="煙突から煙ののぼる工場の街">
+<figcaption>煙突の煙と歯車の工場がならぶ街を走ります。</figcaption>
 </figure>
 <ul>
-<li>1 周 1120 m。歯車の工場の中を走ります</li>
+<li>1 周 1120 m。煙突から煙ののぼる、れんがの工場の街を走ります。道ばたから湯気がふき出します（当たりません）</li>
 <li>道に埋めこまれた<strong>大歯車の床</strong>が回っていて、乗ると回る向きへ運ばれます。光る矢印が回る向きです</li>
 <li><strong>コンベア</strong>は 3 列：左は進む向き（速い）、まん中は止まっていて、右は逆向き（遅い）</li>
 <li>道をまたぐ門から<strong>振り子</strong>がゆれています。当たるとスピンするので、通りすぎた後ろをぬけましょう</li>
@@ -607,13 +611,13 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 
 <h3 id="nightpark">よるの遊園地</h3>
 <figure>
-<img src="images/manual/nightpark.jpg" width="540" height="237" alt="夜の遊園地のコースターの道とネオン">
-<figcaption>夜の遊園地。道の線がネオンで光ります。</figcaption>
+<img src="images/manual/nightpark.jpg" width="540" height="237" alt="夜の遊園地の電球の列と観覧車">
+<figcaption>電球の列の向こうに、観覧車が回ります。</figcaption>
 </figure>
 <ul>
 <li>1 周 1051 m。夜の遊園地です。入場ゲートを出ると、<strong>コースターのレール</strong>の坂をのぼって一気に下り、大きく傾いたカーブを回ります</li>
 <li><strong>コーヒーカップの広場</strong>は床ごと回っていて、カップが動く障害物になります</li>
-<li>お化け屋敷のトンネルをぬけ、観覧車の下を通ってゴール。3 周目は<strong>花火</strong>が上がります（「花火が上がった！」）</li>
+<li>お化け屋敷のトンネルをぬけ、光の門をくぐってゴール。観覧車はスタートの直線の先で回っています。3 周目は<strong>花火</strong>が上がります（「花火が上がった！」）</li>
 </ul>
 
 <h3 id="harbor">はね橋の港</h3>
@@ -679,11 +683,11 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <h3 id="cup-musubime">むすびめカップ（立体交差）</h3>
 <p>はじめての立体交差のカップです。下の道と上の橋を、まちがえずに走り分けます。</p>
 <figure>
-<img src="images/manual/chouhills.jpg" width="540" height="237" alt="丘の上の 8 の字の橋">
-<figcaption>8 の字の道が、橋で自分の道を越えます。</figcaption>
+<img src="images/manual/chouhills.jpg" width="540" height="237" alt="チューリップのしまもようの丘とリボンの門">
+<figcaption>ちょうむすびの丘。チューリップの丘と、リボンの門。</figcaption>
 </figure>
 <ul>
-<li><strong>ちょうむすびの丘</strong>（1 周 1209 m）：ちょう結びの形。8 の字の交差を橋で越えます</li>
+<li><strong>ちょうむすびの丘</strong>（1 周 1209 m）：ちょう結びの形の 8 の字の道。交差を橋で越えます。2 つの輪のまん中には、大きなちょうむすびが回っています</li>
 <li><strong>うずまき立体駐車場</strong>（1 周 1284 m）：立体駐車場のらせんをのぼり、屋上から下ります</li>
 <li><strong>からまり高架のまち</strong>（1 周 1313 m）：3 段に重なる高架の道</li>
 <li><strong>わたり鳥の運河</strong>（1 周 1215 m）：運河をいくつもの橋でまたぎます</li>
@@ -788,17 +792,19 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/gim-birdcanal.jpg" width="540" height="304" alt="渡し船"><figcaption><strong>わたり鳥の運河</strong>：道を横切る川の渡し場を、船が行き来します</figcaption></figure>
 <figure><img src="images/manual/gim-fireflycave.jpg" width="540" height="304" alt="ほたるの群れ"><figcaption><strong>ほたる洞くつ</strong>：2 周目から奥の明かりが消えます。ほたるの群れが少し先を飛び、走りやすい線を教えてくれます</figcaption></figure>
 <figure><img src="images/manual/gim-undergroundlake.jpg" width="540" height="304" alt="揺れるつり橋"><figcaption><strong>地底湖のつり橋</strong>：高いほうのつり橋が左右に揺れ、横へ押されます。まん中は揺れが小さめです</figcaption></figure>
-<figure><img src="images/manual/gim-mushroomroots.jpg" width="540" height="304" alt="はねるきのこ"><figcaption><strong>きのこ谷の根っこ道</strong>：3 か所にある赤いきのこの傘を踏むと、高くはねて少し加速します。上の道には、カーブの内側を跳びこえるジャンプ台の近道もあります</figcaption></figure>
+<figure><img src="images/manual/gim-mushroomroots.jpg" width="540" height="304" alt="はねるきのこ"><figcaption><strong>きのこ谷の根っこ道</strong>：3 か所にある赤いきのこの傘を踏むと、高くはねて少し加速します。上の道には、丸太の橋を渡る近道もあります</figcaption></figure>
 <figure><img src="images/manual/gim-waterfallgorge.jpg" width="540" height="304" alt="流れてくる丸太"><figcaption><strong>たきつぼ渓谷</strong>：道を横切る川を、丸太が流れてきます。当たるとスピンします</figcaption></figure>
 <figure><img src="images/manual/gim-floatlake.jpg" width="540" height="304" alt="沈む土手"><figcaption><strong>うきはしの湖</strong>：2 周目・3 周目に、湖の中の土手が 1 か所ずつ沈みます。水の中は遅くなります</figcaption></figure>
 <figure><img src="images/manual/gim-raindam.jpg" width="540" height="304" alt="ダムの放水"><figcaption><strong>雨ふりダム</strong>：ダムの上の直線で、放水が順に道を横切ります。水がちょろちょろ出たら合図です。3 本が順番に出ます</figcaption></figure>
 <figure><img src="images/manual/gim-whirlstrait.jpg" width="540" height="304" alt="大きなうず潮"><figcaption><strong>うずしお海峡</strong>：低い橋の横の大きなうず潮が、カートを引きこみます。右側を走れば安全、左の端の水の流れに乗ると加速します。慣れたら左の端に挑戦しましょう</figcaption></figure>
 <figure><img src="images/manual/gim-sakuracastle.jpg" width="540" height="304" alt="おみこしの行列"><figcaption><strong>さくらの城下町</strong>：花びらの舞う道を、かつぎ手のいるおみこしの行列がゆっくり横切ります。すき間を抜けましょう</figcaption></figure>
 <figure><img src="images/manual/gim-sunflowerbridge.jpg" width="540" height="304" alt="風車の羽根"><figcaption><strong>ひまわりの歩道橋</strong>：道の横の風車の羽根が、道の端をかすめます。羽根の影が合図です</figcaption></figure>
+<figure><img src="images/manual/gim-sunflowerbridge2.jpg" width="540" height="304" alt="道の両側のひまわりの列"><figcaption><strong>ひまわりの歩道橋</strong>：道の両側に、背の高いひまわりの列が続きます。花には当たりませんが、畑の中は草地なので遅くなります</figcaption></figure>
 <figure><img src="images/manual/gim-momijibridge.jpg" width="540" height="304" alt="落ち葉の山"><figcaption><strong>もみじのつり橋</strong>：4 か所にある落ち葉の山に入ると、葉が舞い上がって少し遅くなりますが、中にアイテムがあります（1 つの山で 1 周に 1 回）</figcaption></figure>
 <figure><img src="images/manual/gim-snowfestival.jpg" width="540" height="304" alt="氷の道"><figcaption><strong>ゆきまつり広場</strong>：凍った池と、雪の丘の曲がり角 2 つが滑る氷です。池は壁走りでよけることもできます</figcaption></figure>
 <figure><img src="images/manual/gim-neonstreet.jpg" width="540" height="304" alt="光る床"><figcaption><strong>ネオン通り</strong>：門の信号と同じ色に光っている板を踏むと加速します。色はおよそ 3 秒ごとに変わります</figcaption></figure>
 <figure><img src="images/manual/gim-subwaystation.jpg" width="540" height="304" alt="踏切の電車"><figcaption><strong>ちかてつの駅</strong>：踏切を電車が通ります。鐘が鳴って遮断機が下りたら、止まるか急いで渡りましょう</figcaption></figure>
+<figure><img src="images/manual/gim-subwaystation2.jpg" width="540" height="304" alt="地下鉄のトンネルと柱の列"><figcaption><strong>ちかてつの駅</strong>：スタートの先は、駅のトンネルです。柱の向こうの線路を、電車が追いぬいていきます</figcaption></figure>
 <figure><img src="images/manual/gim-skyroof.jpg" width="540" height="304" alt="ビル風で飛ぶ紙"><figcaption><strong>まてんろうの屋上</strong>：ビルのすき間の 3 か所で、時々強い横風が吹きます。吹き流しが横になびき、紙が飛び、つり看板がはね上がったら合図です</figcaption></figure>
 <figure><img src="images/manual/gim-baybridge.jpg" width="540" height="304" alt="大型トラック"><figcaption><strong>よふけのベイブリッジ</strong>：大型トラックが道の左を走っています。すぐ後ろは風よけになって速く走れます。ぶつからないうちに横へ出て追い抜きましょう</figcaption></figure>
 <figure><img src="images/manual/gim-constellation.jpg" width="540" height="304" alt="星の加速床と星座"><figcaption><strong>せいざの回廊</strong>：5 か所の交差に星の加速床があります。1 周のうちに 5 つ順に踏むと、大きく加速します。空には 6 つの星座が見えます</figcaption></figure>
@@ -825,7 +831,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 </figure>
 <ul>
 <li><span class="n">1</span>道が交わる所や、折り返して近くを通る所では、<strong>2 つの道のあいだの草むらにも、同じ赤白の線と杭</strong>が引いてあります。この線をこえて先の区間の道へ抜けようとすると<strong>コースアウト</strong>になり、道を外れた所へ戻されます。線の内側の草むら（急な曲がりの内側など）は、そのまま走ってかまいません</li>
-<li><strong>用意された近道</strong>（土の道・ジャンプの近道など）には線は引いてありません。<strong>赤白の線がない所は通ってよい所、線がある所はこえてはいけない所</strong>です。壁走り・ジャンプ台もそのまま使えます</li>
+<li><strong>用意された近道</strong>（<a href="#cuts">わだちの続く道</a>など）には線は引いてありません。<strong>赤白の線がない所は通ってよい所、線がある所はこえてはいけない所</strong>です。壁走り・ジャンプ台もそのまま使えます</li>
 </ul>
 <figure>
 <img src="images/manual/wrongway.jpg" width="540" height="237" alt="逆走の知らせ">
