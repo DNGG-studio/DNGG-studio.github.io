@@ -4,6 +4,7 @@
  * shots：トップページの札に並べる画面の画像 [名前, 日本語の説明, 英語の説明]（4 枚まで）。画像は <フォルダ>/images/thumbs/<ja か en>/<名前>.jpg（幅 240px の JPEG）。
  * enShots：英語の画像（thumbs/en/）があれば true。
  * play：Google Play で配信を始めたら、パッケージ名を書く（トップページの札が「配信中」とストアへのリンクになる）。
+ * privacy：プライバシーポリシーがこのサイトの外にあるとき、その URL を書く（ふだんは書かない。<フォルダ>/privacy.html へリンクする）。
  * アプリを足すときは、下の APPS に 1 件足すだけでよい（テンプレート template-android の docs/public-pages-guide.md「アプリの一覧」）。
  *
  * 使い方（ページの側）：
@@ -122,6 +123,15 @@
       desc: {
         ja: '家族の居場所を地図で確認。自宅や学校への到着・出発を知らせます。位置は各自のドライブに暗号化。',
         en: 'See where your family is and get arrival alerts. Locations are encrypted in each member\'s own Drive.'
+      }
+    },
+    {
+      id: 'closed-test', category: 'tool', icon: true, manual: true, privacy: 'https://dngg-closed-test.web.app/privacy',
+      shots: [['1', 'アプリの最初の画面', 'First screen'], ['2', '不具合のレポートの見本', 'Sample issue report'], ['3', '14 日間の進み具合', 'Progress over the 14 days'], ['5', '申請の回答のたたき台', 'Draft answers for the application']], enShots: true,
+      name: { ja: 'クローズドテスト代行', en: 'Closed Test by DNGG STUDIO' },
+      desc: {
+        ja: 'アプリ開発者の方へ。Google Play の 14 日間のクローズドテストをお手伝い。Web 版から申し込めます。',
+        en: 'For app developers: we help with the 14-day closed test on Google Play. Apply on the web (Japanese only).'
       }
     },
     {
@@ -369,10 +379,10 @@
       var links = el('span', 'dngg-app-links');
       var items = [[t.about, app.id + '/']];
       if (app.manual) items.push([t.manual, app.id + '/manual.html']);
-      items.push([t.privacy, app.id + '/privacy.html']);
+      items.push([t.privacy, app.privacy || app.id + '/privacy.html']);
       items.forEach(function (it) {
         var a = el('a', '', it[0]);
-        a.href = base + it[1];
+        a.href = /^https:/.test(it[1]) ? it[1] : base + it[1];
         links.appendChild(a);
       });
       body.appendChild(links);
