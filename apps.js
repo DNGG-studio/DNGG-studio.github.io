@@ -279,6 +279,15 @@
       }
     },
     {
+      id: 'quiz-zukan', category: 'study', icon: true, manual: true,
+      shots: [['1', '13のジャンル', '13 genres'], ['2', '4択の問題', 'Four-choice question'], ['3', '答えの根拠と説明', 'Answer with explanation'], ['6', '図鑑', 'Card collection']], enShots: false,
+      name: { ja: 'なるほど！クイズ大図鑑', en: 'Quiz Zukan' },
+      desc: {
+        ja: '歴史・科学・乗り物からなぞなぞまで13ジャンル。答えの根拠と背景まで読める4択クイズ。',
+        en: 'A Japanese trivia quiz in 13 genres, with the reason and background for every answer.'
+      }
+    },
+    {
       id: 'eiken', category: 'study', icon: true, manual: true, play: 'jp.dngg.eiken.trainer',
       shots: [['1', 'ホーム', 'Home'], ['2', '単語', 'Vocabulary'], ['3', '筆記と解説', 'Reading and explanations'], ['4', 'リスニング', 'Listening']], enShots: true,
       name: { ja: '英検トレーナー', en: 'Eiken Trainer' },
