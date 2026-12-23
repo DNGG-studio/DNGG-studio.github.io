@@ -207,7 +207,7 @@
       }
     },
     {
-      id: 'irodori-survivor', category: 'game', icon: true, manual: false,
+      id: 'irodori-survivor', category: 'game', icon: true, manual: true,
       shots: [['1', 'タイトル', 'Title'], ['2', 'プレイ画面', 'Gameplay'], ['4', '仲間を選ぶ', 'Choose a buddy'], ['5', 'ステージを選ぶ', 'Choose a stage']], enShots: true,
       name: { ja: 'いろどり冒険サバイバー', en: 'IRODORI SURVIVOR' },
       desc: {
