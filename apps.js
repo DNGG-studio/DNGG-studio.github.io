@@ -297,6 +297,15 @@
       }
     },
     {
+      id: 'flashcard', category: 'study', icon: true, manual: true,
+      shots: [['1', '大きな絵とひらがな', 'Big picture and name'], ['2', '12のカテゴリ', '12 categories'], ['3', '名前を読み上げ', 'Names read aloud'], ['4', '速さと枚数を選ぶ', 'Choose speed and count']], enShots: false,
+      name: { ja: 'はじめてのフラッシュカード', en: 'My First Flashcards' },
+      desc: {
+        ja: '絵カードがテンポよくめくれて、名前を読み上げる幼児向けアプリ。テストも広告もなし。',
+        en: 'Japanese picture cards read aloud for toddlers. No tests, no ads.'
+      }
+    },
+    {
       id: 'eiken', category: 'study', icon: true, manual: true, play: 'jp.dngg.eiken.trainer',
       shots: [['1', 'ホーム', 'Home'], ['2', '単語', 'Vocabulary'], ['3', '筆記と解説', 'Reading and explanations'], ['4', 'リスニング', 'Listening']], enShots: true,
       name: { ja: '英検トレーナー', en: 'Eiken Trainer' },
