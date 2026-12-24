@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - 色調合</title>
+<meta name="description" content="色調合の使い方。画面の画像つきで、操作しながら覚える練習、色の混ぜ方、うすめ方、作りたい色の分解、あと何を足すか、近い塗料、手持ちの塗料、写真の色調べと塗り替えを説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:250px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">色調合 の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>色調合 の使い方</h1>
+<p>色調合は、絵の具や塗料を混ぜる前に、だいたいどんな色になるかを確かめるアプリです。アカウントの登録は要らず、広告のほかは通信しなくても使えます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月24日）。画面はこれから変わることがあります。車の写真は見本です。</p>
+
+<ol class="toc">
+<li><a href="#learn">やりたいことから覚える（練習）</a></li>
+<li><a href="#mix">色を混ぜる</a></li>
+<li><a href="#thin">うすめる・下地を変える</a></li>
+<li><a href="#target">作りたい色を決める</a></li>
+<li><a href="#split">何を混ぜればよいかを調べる（色の分解）</a></li>
+<li><a href="#addmore">あと何を足せばよいかを調べる</a></li>
+<li><a href="#near">近い塗料を探す</a></li>
+<li><a href="#paints">塗料の一覧と手持ち</a></li>
+<li><a href="#photo">写真の色を調べる</a></li>
+<li><a href="#repaint">写真の一部を塗り替える</a></li>
+<li><a href="#saved">色と調合を保存する</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="learn">1. やりたいことから覚える（練習）</h2>
+<p>初めて使うときは、ここから始めるのがおすすめです。</p>
+<p>「この色を作りたい」「写真の一部を塗り替えたい」など、やりたいことを 8 つの中から選ぶと、本物の画面をさわりながら覚えられます。練習なので、作りかけの調合や保存した色は変わりません。</p>
+<ol>
+<li>初めて開くと「何をしたいですか？」が出ます。やりたいことを押します</li>
+<li>明るく照らされた所を、説明のとおりに操作します。見るだけのときは「次へ」を押します</li>
+<li>終わると「できました！」が出て、便利な使い方と、次の練習がわかります</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/learn1.jpg" width="540" height="1032" loading="lazy" alt="やりたいことを選ぶ画面"><figcaption><span class="n">1</span> やりたいことを押すと、練習が始まります <span class="n">2</span> 練習をしないで、すぐに使い始めます</figcaption></figure>
+<figure><img src="images/manual/learn2.jpg" width="540" height="1032" loading="lazy" alt="練習の画面"><figcaption><span class="n">1</span> 照らされた所を操作します <span class="n">2</span> 途中でいつでもやめられます</figcaption></figure>
+<figure><img src="images/manual/learn3.jpg" width="540" height="1032" loading="lazy" alt="写真を塗り替える練習"><figcaption>見本の写真で練習するので、写真を用意しなくても試せます。<span class="n">1</span> 車を押すと色が変わります</figcaption></figure>
+<figure><img src="images/manual/learn4.jpg" width="540" height="1032" loading="lazy" alt="練習の終わり"><figcaption><span class="n">1</span> 次の練習に、続けて進めます</figcaption></figure>
+</div>
+<p>練習は、右上の印から開く「設定」の「やりたいことから覚える」で、何度でもやり直せます。</p>
+<h3>まだ使っていない機能のお知らせ</h3>
+<p>2 回目に開いたときからは、まだ使っていない機能があると、画面の上に「こんなこともできます」と出ます（1 日に 1 つまで）。</p>
+<div class="figs">
+<figure><img src="images/manual/tip.jpg" width="540" height="1032" loading="lazy" alt="お知らせの出た画面"><figcaption><span class="n">1</span> 「試す」で、その機能の練習が始まります <span class="n">2</span> × で閉じると、その機能のお知らせはもう出ません</figcaption></figure>
+</div>
+
+<h2 id="mix">2. 色を混ぜる</h2>
+<p>初めは、青と黄を混ぜた見本が入っています。</p>
+<p>「調合」の画面で、混ぜる色と分量を決めます。</p>
+<ol>
+<li>「色を足す」を押して、混ぜたい色を選びます</li>
+<li>つまみを動かすか、数字を押して、分量を決めます</li>
+<li>上の円に、混ぜた色のめやすとカラーコードが出ます。まわりの輪は、混ぜた割合です</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/mix.jpg" width="540" height="1032" loading="lazy" alt="調合の画面"><figcaption><span class="n">1</span> 色を足す <span class="n">2</span> つまみで分量を変える <span class="n">3</span> 分量を数字で入れる <span class="n">4</span> 単位（g・ml・滴など）を変える</figcaption></figure>
+<figure><img src="images/manual/add.jpg" width="540" height="1032" loading="lazy" alt="色を選ぶ画面"><figcaption>基本の色・手持ちの塗料・保存した色から選ぶほか、<span class="n">1</span> メーカーの塗料から選んだり、下の「自分で作る」でカラーコードから作ったりできます</figcaption></figure>
+<figure><img src="images/manual/strength.jpg" width="540" height="1032" loading="lazy" alt="着色力の選択"><figcaption>少しでも強く効く塗料は、色の名前の下の「着色力」を押して、<span class="n">1</span> で「強い」にします</figcaption></figure>
+</div>
+<div class="tip">外したい色は、右の × を押します。「合計」を押すと、割合はそのままで全体の量を変えられます。</div>
+
+<h2 id="thin">3. うすめる・下地を変える</h2>
+<p>「調合」の画面を下へ送ると、うすめ液（水）と下地の色があります。</p>
+<ol>
+<li>「うすめ液（水）」を押して開きます</li>
+<li>つまみか、見本の札を押して、塗料 1 に対する量を決めます</li>
+<li>「塗ったとき」に、下地の透け具合も入れた色が出ます</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/thin0.jpg" width="540" height="1032" loading="lazy" alt="うすめ液の欄"><figcaption><span class="n">1</span> 「うすめ液（水）」を押すと開きます</figcaption></figure>
+<figure><img src="images/manual/thin.jpg" width="540" height="1032" loading="lazy" alt="うすめたときの色"><figcaption><span class="n">1</span> 札を押すと、その濃さになります <span class="n">2</span> 下地の色と、塗る回数を変えられます</figcaption></figure>
+</div>
+
+<h2 id="target">4. 作りたい色を決める</h2>
+<p>「作りたい色」の画面で、目標の色を決めます。</p>
+<ul>
+<li>つまみと ＋ − で細かく変えられます</li>
+<li>「赤み・黄み」「RGB」に切り替えて決めることもできます</li>
+<li>カラーコード（#3F8C86 など）を入れるか、右上のパレットの印から、塗料や保存した色を選べます</li>
+</ul>
+<div class="figs">
+<figure><img src="images/manual/target.jpg" width="540" height="1032" loading="lazy" alt="作りたい色の画面"><figcaption><span class="n">1</span> カラーコード <span class="n">2</span> 決め方の切り替え <span class="n">3</span> 塗料や保存した色から選ぶ</figcaption></figure>
+</div>
+
+<h2 id="split">5. 何を混ぜればよいかを調べる（色の分解）</h2>
+<ol>
+<li>「作りたい色」で色を決めて、「色の分解」を押します</li>
+<li>混ぜずにそのまま使える塗料があれば、いちばん上に出ます</li>
+<li>下へ送ると、混ぜて作るときの割合と量が出ます</li>
+<li>「この分量で混ぜる」を押すと、「調合」に入ります</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/split.jpg" width="540" height="1032" loading="lazy" alt="色の分解の画面"><figcaption><span class="n">1</span> 「色の分解」を押します <span class="n">2</span> 「使う塗料」で、基本の色・手持ち・指定した塗料・メーカーの塗料を選べます</figcaption></figure>
+<figure><img src="images/manual/split2.jpg" width="540" height="1032" loading="lazy" alt="分解の答え"><figcaption>混ぜる色・割合・量が出ます。<span class="n">1</span> で調合に入れます</figcaption></figure>
+</div>
+<div class="tip">手持ちの塗料だけで作りたいときは、先に「塗料」の画面で登録し、「使う塗料」を「手持ちの塗料」にします。</div>
+
+<h2 id="addmore">6. あと何を足せばよいかを調べる</h2>
+<ol>
+<li>「調合」に、いま混ぜてある塗料と量を入れます</li>
+<li>「作りたい色」で目標の色を決め、「あと何を足す？」を押します</li>
+<li>足す塗料と量が「+」つきで出ます。「いまの調合に足す」で調合に入ります</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/addmore.jpg" width="540" height="1032" loading="lazy" alt="あと何を足すの画面"><figcaption><span class="n">1</span> 「あと何を足す？」を押すと、いま入っているものと目標の色の差が出ます</figcaption></figure>
+<figure><img src="images/manual/addmore2.jpg" width="540" height="1032" loading="lazy" alt="足す塗料と量"><figcaption>足す量が出ます。<span class="n">1</span> で調合に足します</figcaption></figure>
+</div>
+
+<h2 id="near">7. 近い塗料を探す</h2>
+<p>混ぜた色・作りたい色・写真の色・保存した色に近い市販の塗料を、色の差が小さい順に出します。</p>
+<div class="figs">
+<figure><img src="images/manual/near.jpg" width="540" height="1032" loading="lazy" alt="近い塗料の画面"><figcaption><span class="n">1</span> 「近い塗料」を押します <span class="n">2</span> メーカーでしぼる <span class="n">3</span> 塗料の種類でしぼる</figcaption></figure>
+</div>
+<p>海外の建築用の塗料は数が多いので、初めは外してあります。見たいときは「建築用」を押してください。</p>
+
+<h2 id="paints">8. 塗料の一覧と手持ち</h2>
+<p>「塗料」の画面で、54 社の塗料の色を見られます。</p>
+<ol>
+<li>メーカーを押すと、色見本が並びます。名前や型番でも探せます</li>
+<li>札を押すと、手持ちに登録・調合に足す・この色を作る・近い塗料を探す、が選べます</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/makers.jpg" width="540" height="1032" loading="lazy" alt="メーカーの一覧"><figcaption><span class="n">1</span> 名前・型番で探す <span class="n">2</span> 種類でしぼる</figcaption></figure>
+<figure><img src="images/manual/swatch.jpg" width="540" height="1032" loading="lazy" alt="色見本の一覧"><figcaption><span class="n">1</span> 札を押すと、塗料の窓が開きます</figcaption></figure>
+<figure><img src="images/manual/paint.jpg" width="540" height="1032" loading="lazy" alt="塗料の窓"><figcaption><span class="n">1</span> 手持ちに登録する・外す（この画像は登録済みの塗料）</figcaption></figure>
+<figure><img src="images/manual/owned.jpg" width="540" height="1032" loading="lazy" alt="手持ちの塗料"><figcaption><span class="n">1</span> 登録した塗料の一覧 <span class="n">2</span> 一覧にない塗料を、自分で色を決めて登録する</figcaption></figure>
+</div>
+
+<h2 id="photo">9. 写真の色を調べる</h2>
+<ol>
+<li>「写真」の画面で「写真を選ぶ」か「カメラで撮る」を押します</li>
+<li>調べたい所を指で押すと、その色が出ます。2 本の指で広げると拡大できます</li>
+<li>「この色で新しく混ぜる」か「いまの調合に足す」で、別の色と混ぜられます</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/photo0.jpg" width="540" height="1032" loading="lazy" alt="写真を選ぶ前の画面"><figcaption><span class="n">1</span> カメラで撮る <span class="n">2</span> 写真を選ぶ</figcaption></figure>
+<figure><img src="images/manual/inspect.jpg" width="540" height="1032" loading="lazy" alt="写真の色を調べる画面"><figcaption><span class="n">1</span> 押した所の色が出ます <span class="n">2</span> 調合に入れます <span class="n">3</span> 照明で黄色っぽい写真は「白を合わせる」を押して、写真の中の白い所を押します</figcaption></figure>
+</div>
+
+<h2 id="repaint">10. 写真の一部を塗り替える</h2>
+<ol>
+<li>「塗り替える」を押し、塗る色を選びます。「いまの調合」を押すと、混ぜた色で塗れます</li>
+<li>塗り替えたい所を押すと、似た色の所が変わります。残った所は、続けて押すと足されます</li>
+<li>はみ出した所は「消しゴム」、足りない所は「ブラシ」で直します</li>
+<li>別の所を別の色にするときは「決定して次の所へ」、終わったら「写真を保存」を押します</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/repaint.jpg" width="540" height="1032" loading="lazy" alt="写真の車を塗り替えた画面"><figcaption><span class="n">1</span> 塗り替える <span class="n">2</span> いまの調合の色で塗る <span class="n">3</span> 自動・ブラシ・消しゴム <span class="n">4</span> 写真を保存</figcaption></figure>
+</div>
+<p>保存した写真は、写真のアプリの Pictures/IroChogo に入ります（Android 9 以前は、保存する場所を選びます）。</p>
+
+<h2 id="saved">11. 色と調合を保存する</h2>
+<p>「調合」の「保存」や、写真の画面の「色を保存」で、名前をつけて残せます。「保存した色」から、いつでも調合を開いたり、作りたい色にしたりできます。</p>
+<div class="figs">
+<figure><img src="images/manual/saved.jpg" width="540" height="1032" loading="lazy" alt="保存した色の画面"><figcaption><span class="n">1</span> 保存した調合を開く <span class="n">2</span> 「保存した色」の画面</figcaption></figure>
+</div>
+
+<h2 id="settings">12. 設定</h2>
+<p>右上の印から、言語（12 言語）・通常モードとダークモードの切り替え・広告をなくす買い切り・練習・使い方・プライバシーポリシー・塗料データの出どころを開けます。</p>
+<div class="figs">
+<figure><img src="images/manual/settings.jpg" width="540" height="1032" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span> 画面のモード <span class="n">2</span> 広告をなくす（買い切り） <span class="n">3</span> 練習（やりたいことから覚える）</figcaption></figure>
+</div>
+
+<h3 id="ads">広告と、広告をなくす買い切り</h3>
+<p>アプリを 15 分ほど使うごとに、画面を切り替えたときや保存したあとに、全画面の広告が 1 回出ます。操作の途中や練習の間には出ません。</p>
+<ol>
+<li>右上の印から「設定」を開き、「広告をなくす（買い切り）」を押します（日本では 300 円。1 回だけの支払いです）</li>
+<li>Google Play の画面で支払うと、「広告なし（購入済み）」に変わり、広告はずっと出なくなります</li>
+<li>機種を変えたときは、同じ Google アカウントで「購入を復元」を押すと、もう一度払わずに戻せます</li>
+</ol>
+
+<h2 id="faq">13. よくある質問</h2>
+<h3>出てきた色と、本物の色が違います</h3>
+<p>表示される色はめやすです。塗料の種類・乾いた後の変化・画面・明かりで変わります。塗る前に試し塗りをしてください。</p>
+<h3>塗料の一覧の色は正確ですか</h3>
+<p>色見本などから取っためやすで、メーカーの公式の値ではありません。</p>
+<h3>種類の違う塗料も混ぜられますか</h3>
+<p>答えは色だけの計算です。水性とラッカーなど、混ぜられない組み合わせがあるので、塗料の説明を確かめてください。スプレー・金属色・透ける色は、分解の計算に入れません。</p>
+<h3>写真やデータはどこに保存されますか</h3>
+<p>すべて端末の中です。写真や調合を外へ送ることはありません（通信するのは、広告と買い切りだけです）。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<h3>機種を変えるときに引き継げますか</h3>
+<p>いまは引き継ぐ機能がありません。アプリを削除すると、保存した色と手持ちの塗料も消えます。「広告をなくす」の買い切りは、同じ Google アカウントなら「購入を復元」で戻せます。</p>
+<h3>買ったのに広告が出ます</h3>
+<p>通信できるところでアプリを開き直し、「設定」の「購入を復元」を押してください。支払いが終わっていない（コンビニ払いなど）間は、広告が出ます。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p class="note">メーカー名・商品名は各社の商標または登録商標です。本アプリは各メーカーとは関係のない、非公式のアプリです。</p>
+
+<section class="dngg-apps" data-mode="others" data-current="irochogo" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>

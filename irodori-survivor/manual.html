@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - いろどり冒険サバイバー</title>
+<meta name="description" content="いろどり冒険サバイバーの遊び方。画面の画像つきで、動かし方、スキルと進化の組み合わせ、宝箱、ボス、拠点の施設、くんれん、きょうのおはなしを説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:228px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+@media (max-width:520px){figure{width:100%;max-width:300px}}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
+<p><a href="./">いろどり冒険サバイバーの紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>いろどり冒険サバイバーの遊び方</h1>
+<p>色をなくした絵本の世界で、仲間を1人選んで30分生きのびるゲームです。操作は歩くだけ。アカウントの登録はいりません。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月23日）。画面はこれから変わることがあります。画像の記録は見本です。</p>
+<ol class="toc">
+<li><a href="#ja-start">はじめに：タイトル画面</a></li>
+<li><a href="#ja-move">動かし方と画面の見方</a></li>
+<li><a href="#ja-grow">星・スキル・宝箱</a></li>
+<li><a href="#ja-evolve">スキルの進化と組み合わせ</a></li>
+<li><a href="#ja-boss">ボスとの戦い</a></li>
+<li><a href="#ja-base">拠点</a></li>
+<li><a href="#ja-go">冒険に出る</a></li>
+<li><a href="#ja-daily">きょうのおはなし</a></li>
+<li><a href="#ja-settings">設定</a></li>
+<li><a href="#ja-faq">よくある質問</a></li>
+</ol>
+
+<h2 id="ja-start">1. はじめに：タイトル画面</h2>
+<p>アプリを開くとタイトル画面が出ます。はじめてのときは、「はじめる」を押すと短いお話が流れ、そのあと最初の冒険へ進みます。お話はタップで進み、右上の「とばす」で飛ばせます。読んだお話は、あとから図書室の「お話」で読み返せます。</p>
+<div class="figs">
+<figure><img src="images/manual/ja/title.jpg" width="540" height="1230" loading="lazy" alt="タイトル画面"><figcaption>「はじめる」で開始。「あそびかた」で短い説明、「設定」で音量などを変えられます</figcaption></figure>
+<figure><img src="images/manual/ja/opening.jpg" width="540" height="1230" loading="lazy" alt="お話の画面"><figcaption>絵本のお話。タップで次へ進みます</figcaption></figure>
+<figure><img src="images/manual/ja/howto.jpg" width="540" height="1230" loading="lazy" alt="ゲームの中のあそびかた"><figcaption>ゲームの中のあそびかた。左右にめくれます</figcaption></figure>
+</div>
+
+<h2 id="ja-move">2. 動かし方と画面の見方</h2>
+<p>操作は「歩く」だけです。攻撃は自動で出ます。</p><ol><li>画面のどこかに指を置くと、そこにスティックが出ます</li><li>行きたい方へ指をすべらせると、その方へ歩きます</li><li>敵にぶつからないように逃げながら、攻撃が当たる位置を取ります</li></ol><p>ゲームの中の時計で30分生きのびると、最後にボスが出ます。ボスを倒せばクリアです（ふつうの速さだと、実際の時間では20分ほど）。</p>
+<div class="figs">
+<figure><img src="images/manual/ja/play.jpg" width="540" height="1230" loading="lazy" alt="冒険中の画面"><figcaption>いちばん上の帯は、次のレベルまでの星。左上に持っているスキル、まん中に時間、右上に速さと一時停止のボタンが出ます</figcaption></figure>
+<figure><img src="images/manual/ja/crowd.jpg" width="540" height="1230" loading="lazy" alt="敵の群れ"><figcaption>群れが来たら、囲まれる前にすき間から抜けましょう</figcaption></figure>
+</div>
+<div class="tip">右上の丸い「x1」のボタンを押すと、x2・x4 の倍速になります。もう一度押していくと x1 に戻ります。</div>
+
+<h2 id="ja-grow">3. 星・スキル・宝箱</h2>
+<ul><li>敵を倒すと星が落ちます。集めるとレベルが上がり、その冒険の間だけ少し強くなります</li><li>スキルのページ（カード）を拾うと、新しいスキルを覚えます。同じページをまた拾うとレベルが上がります</li><li>持てるのは攻撃スキル5つと、補助・防御スキル合わせて5つまでです</li><li>強い敵を倒すと宝箱が出ます。中のスキルが1〜5個、一度に強くなります</li></ul>
+<div class="figs">
+<figure><img src="images/manual/ja/card.jpg" width="540" height="1230" loading="lazy" alt="新しいスキルのカード"><figcaption>まだ持っていないスキルを拾うと、取るかどうかをたずねます。進化の相手も出ます</figcaption></figure>
+<figure><img src="images/manual/ja/chest.jpg" width="540" height="1230" loading="lazy" alt="宝箱"><figcaption>宝箱を開けたところ</figcaption></figure>
+</div>
+
+<h2 id="ja-evolve">4. スキルの進化と組み合わせ</h2>
+<p>攻撃スキルと、決まった相手のスキルを両方ともレベル10まで育てて宝箱を開けると、上位スキルに進化します。組み合わせは「スキル図鑑」で見られます。</p><p>スキル図鑑は、次の3か所から開けます。</p><ol><li>冒険中：右上の一時停止ボタン → 「スキル図鑑と進化を見る」</li><li>拠点の「魔法の図書室」</li><li>拠点の「ボルグの鍛冶場」（ボルグを助けたあと）</li></ol>
+<div class="figs">
+<figure><img src="images/manual/ja/pause.jpg" width="540" height="1230" loading="lazy" alt="一時停止の画面"><figcaption>一時停止。持っているスキルのレベルと、進化までにあといくつ必要かも分かります</figcaption></figure>
+<figure><img src="images/manual/ja/book.jpg" width="540" height="1230" loading="lazy" alt="スキル図鑑の一覧"><figcaption>スキルの一覧。まだ手に入れたことのないものは影になり「未取得」と出ます</figcaption></figure>
+<figure><img src="images/manual/ja/detail.jpg" width="540" height="1230" loading="lazy" alt="スキルの詳細"><figcaption>スキルをタップすると、効果とレベルごとの変化が見られます</figcaption></figure>
+<figure><img src="images/manual/ja/recipes.jpg" width="540" height="1230" loading="lazy" alt="進化の組み合わせ"><figcaption>「進化の組み合わせ」。どれとどれで何になるかを並べています</figcaption></figure>
+</div>
+
+<h2 id="ja-boss">5. ボスとの戦い</h2>
+<p>ボスの大きな攻撃の前には、赤い範囲が出ます。範囲の外へ逃げてから攻めましょう。ボスの登場の場面には、弱点（よく効く攻撃）と耐性（効きにくい攻撃）が出ます。</p>
+<div class="figs">
+<figure><img src="images/manual/ja/boss.jpg" width="540" height="1230" loading="lazy" alt="ボスの登場"><figcaption>ボスの登場。弱点と耐性を見て、タップで戦いが始まります</figcaption></figure>
+</div>
+<div class="tip">負けても経験値はもらえます。同じキャラで同じステージに続けて負けると、しおりさんの応援で少しずつ有利になります。</div>
+
+<h2 id="ja-base">6. 拠点</h2>
+<p>冒険のあとは拠点に戻ります。絵本の中の建物をタップすると入れます。はじめは使えない建物もあり、仲間を助けると開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/ja/base.jpg" width="540" height="1230" loading="lazy" alt="拠点"><figcaption>拠点。上の門から冒険へ出発します</figcaption></figure>
+<figure><img src="images/manual/ja/training.jpg" width="540" height="1230" loading="lazy" alt="くんれん場"><figcaption>くんれん場。ためた経験値で、キャラのステータスを上げます。無料で振り直せます</figcaption></figure>
+<figure><img src="images/manual/ja/library.jpg" width="540" height="1230" loading="lazy" alt="魔法の図書室"><figcaption>魔法の図書室。モンスター図鑑・スキル図鑑・お話（ミミが仲間になると開きます）</figcaption></figure>
+<figure><img src="images/manual/ja/kitchen.jpg" width="540" height="1230" loading="lazy" alt="パティの食堂"><figcaption>パティの食堂。ステージごとに、よく効く攻撃が分かります（パティを助けると開きます）</figcaption></figure>
+<figure><img src="images/manual/ja/plaza.jpg" width="540" height="1230" loading="lazy" alt="仲間の広場"><figcaption>仲間の広場。「！」の付いた人が手がかりを教えてくれます</figcaption></figure>
+<figure><img src="images/manual/ja/record.jpg" width="540" height="1230" loading="lazy" alt="トトの記録の塔"><figcaption>トトの記録の塔。記録と実績が見られます（トトを助けると開きます）</figcaption></figure>
+</div>
+
+<h3>地図や仲間の見つけ方を聞く</h3>
+<p>野原の地図、とらわれた仲間、スキルの進化など、まだ手に入れていないものの手がかりは、仲間が話して教えてくれます。</p>
+<ol><li>拠点の「仲間の広場」に「！」が出ていたら、タップして入ります</li><li>頭に「！」の付いた人をタップします</li><li>手に入れるまでは、何度でも聞けます</li></ol>
+<div class="figs">
+<figure><img src="images/manual/ja/hint-base.jpg" width="540" height="1230" loading="lazy" alt="拠点の仲間の広場に「！」"><figcaption>「仲間の広場」に「！」が出ます</figcaption></figure>
+<figure><img src="images/manual/ja/hint-talk.jpg" width="540" height="1230" loading="lazy" alt="仲間が手がかりを話す"><figcaption>「！」の人が、どこで手に入るかを話します</figcaption></figure>
+<figure><img src="images/manual/ja/hint-arrow.jpg" width="540" height="1230" loading="lazy" alt="見張り番の小屋への矢印"><figcaption>ボルグを助けたあとの野原では、地図のある小屋への矢印が出ます</figcaption></figure>
+</div>
+
+<h2 id="ja-go">7. 冒険に出る</h2>
+<ol><li>拠点の「出発の門」をタップします</li><li>冒険するキャラをタップします。得意な攻撃と苦手な攻撃が、キャラごとに違います</li><li>ステージをタップすると出発します。次のステージは、そのキャラで1つ前をクリアすると開きます</li></ol>
+<div class="figs">
+<figure><img src="images/manual/ja/select.jpg" width="540" height="1230" loading="lazy" alt="キャラ選び"><figcaption>キャラ選び。まだ仲間でない人は影になり、仲間になる条件が出ます</figcaption></figure>
+<figure><img src="images/manual/ja/stages.jpg" width="540" height="1230" loading="lazy" alt="ステージ選び"><figcaption>ステージ選び。全部で8つあります</figcaption></figure>
+</div>
+<div class="tip">冒険中に黄色い矢印が出たら、その先にとらわれた仲間がいます。見張りを全部倒すと助けられます。</div>
+
+<h2 id="ja-daily">8. きょうのおはなし</h2>
+<p>はじまりの野原で10分生きのびるかクリアすると、拠点の下に「きょうのおはなし」が出ます。ステージとキャラと特別なルールが毎日変わります。10分生きのびるとスタンプと経験値がもらえ、7つためると「こんぺいとう」でステータスが1段上がります。休んでもスタンプは減りません。</p>
+<div class="figs">
+<figure><img src="images/manual/ja/daily.jpg" width="540" height="1230" loading="lazy" alt="きょうのおはなし"><figcaption>その日のお題とスタンプカード</figcaption></figure>
+</div>
+
+<h2 id="ja-settings">9. 設定</h2>
+<p>タイトル画面、または拠点の右上の「設定」から開きます。</p>
+<div class="figs">
+<figure><img src="images/manual/ja/settings.jpg" width="540" height="1230" loading="lazy" alt="設定画面"><figcaption>音楽と効果音の入り切りと大きさ、振動、スキルのカードの確認、お知らせ、言語を変えられます</figcaption></figure>
+</div>
+
+<h2 id="ja-faq">10. よくある質問</h2>
+<h3>スキルを取るときの確認を出さないようにできますか？</h3>
+<p>カードの「このステージでは、このカードを確認しない」にチェックを入れるか、設定の「新しいカードの確認」を OFF にします。</p>
+<h3>強くなるには？</h3>
+<p>くんれん場で経験値を使います。1回の冒険で覚えたスキルとレベルは、次の冒険には残りません。</p>
+<h3>通信は必要ですか？</h3>
+<p>いりません。電波のない所でも遊べます。</p>
+<h3>絵はどうやって描いていますか？</h3>
+<p>キャラクターや風景の絵は、画像生成 AI で描き、背景を抜くなどゲーム用に整えたものです。ゲームの中で AI が絵を作ることはなく、入力した内容を送ることもありません。</p>
+
+<section class="dngg-apps" data-mode="others" data-current="irodori-survivor" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+
+<hr>
+<!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
+<div lang="en">
+<p><a href="./#en">Back to the IRODORI SURVIVOR page</a></p>
+<h1>How to play IRODORI SURVIVOR</h1>
+<p>Choose one member of the adventure party and survive 30 minutes in a picture book that has lost its colors. You only walk. No account is needed.</p>
+<p class="note">This guide matches version 0.1.0 (December 23, 2026). Screens may change. Records in the pictures are samples.</p>
+<ol class="toc">
+<li><a href="#en-start">Getting started</a></li>
+<li><a href="#en-move">Moving and reading the screen</a></li>
+<li><a href="#en-grow">Stars, skills and chests</a></li>
+<li><a href="#en-evolve">Evolving skills</a></li>
+<li><a href="#en-boss">Boss fights</a></li>
+<li><a href="#en-base">The base</a></li>
+<li><a href="#en-go">Setting out</a></li>
+<li><a href="#en-daily">Today's Tale</a></li>
+<li><a href="#en-settings">Settings</a></li>
+<li><a href="#en-faq">FAQ</a></li>
+</ol>
+
+<h2 id="en-start">1. Getting started</h2>
+<p>The title screen appears when you open the app. The first time, tap "Start" to watch a short story and begin your first adventure. Tap to move the story forward, or use "Skip" at the top right. You can read the stories again in the library.</p>
+<div class="figs">
+<figure><img src="images/manual/en/title.jpg" width="540" height="1230" loading="lazy" alt="Title screen"><figcaption>Start, How to Play and Settings</figcaption></figure>
+<figure><img src="images/manual/en/opening.jpg" width="540" height="1230" loading="lazy" alt="Story screen"><figcaption>The picture-book story. Tap to continue</figcaption></figure>
+<figure><img src="images/manual/en/howto.jpg" width="540" height="1230" loading="lazy" alt="How to Play"><figcaption>The short in-game guide</figcaption></figure>
+</div>
+
+<h2 id="en-move">2. Moving and reading the screen</h2>
+<p>You only walk. Attacks fire on their own.</p><ol><li>Touch anywhere and a stick appears under your finger</li><li>Slide to walk that way</li><li>Stay away from enemies and let your attacks hit them</li></ol><p>Survive 30 minutes on the game clock and the boss appears. Beat the boss to clear the stage. At normal speed this takes about 20 real minutes.</p>
+<div class="figs">
+<figure><img src="images/manual/en/play.jpg" width="540" height="1230" loading="lazy" alt="Gameplay"><figcaption>The bar at the top shows stars to the next level. Your skills are at the top left, speed and pause at the top right</figcaption></figure>
+<figure><img src="images/manual/en/crowd.jpg" width="540" height="1230" loading="lazy" alt="A pack of enemies"><figcaption>When a pack comes, slip out before you are surrounded</figcaption></figure>
+</div>
+<div class="tip">Tap the round "x1" button for x2 or x4 speed. Keep tapping to return to x1.</div>
+
+<h2 id="en-grow">3. Stars, skills and chests</h2>
+<ul><li>Defeated enemies drop stars. Collect them to level up for this run</li><li>Pick up a skill page to learn it. Pick up the same page again to raise its level</li><li>You can hold 5 attack skills and 5 support or defense skills</li><li>Strong enemies drop chests that power up 1 to 5 skills at once</li></ul>
+<div class="figs">
+<figure><img src="images/manual/en/card.jpg" width="540" height="1230" loading="lazy" alt="A new skill card"><figcaption>A new skill asks whether you want it, and shows its evolution partner</figcaption></figure>
+<figure><img src="images/manual/en/chest.jpg" width="540" height="1230" loading="lazy" alt="A chest"><figcaption>Opening a chest</figcaption></figure>
+</div>
+
+<h2 id="en-evolve">4. Evolving skills</h2>
+<p>Raise an attack skill and its partner skill to level 10, then open a chest to evolve it. The Skill Book lists every pair.</p><p>You can open the Skill Book in three places:</p><ol><li>During a run: pause, then the Skill Book button</li><li>The Magic Library at the base</li><li>Borg's Forge at the base, after you rescue Borg</li></ol>
+<div class="figs">
+<figure><img src="images/manual/en/pause.jpg" width="540" height="1230" loading="lazy" alt="Pause screen"><figcaption>Pause shows your skill levels and what each evolution still needs</figcaption></figure>
+<figure><img src="images/manual/en/book.jpg" width="540" height="1230" loading="lazy" alt="Skill list"><figcaption>Skills you have never had are shown as shadows</figcaption></figure>
+<figure><img src="images/manual/en/detail.jpg" width="540" height="1230" loading="lazy" alt="Skill details"><figcaption>Tap a skill to see its effect at each level</figcaption></figure>
+<figure><img src="images/manual/en/recipes.jpg" width="540" height="1230" loading="lazy" alt="Evolution pairs"><figcaption>Which skills combine into what</figcaption></figure>
+</div>
+
+<h2 id="en-boss">5. Boss fights</h2>
+<p>A red area appears before each big attack. Step out of it, then fight back. The boss intro shows its weakness and resistance.</p>
+<div class="figs">
+<figure><img src="images/manual/en/boss.jpg" width="540" height="1230" loading="lazy" alt="Boss intro"><figcaption>Check the weakness, then tap to fight</figcaption></figure>
+</div>
+<div class="tip">You keep the experience even if you lose. Losing in a row on the same stage with the same character makes you a little stronger there.</div>
+
+<h2 id="en-base">6. The base</h2>
+<p>You return to the base after each run. Tap a building to enter. Some buildings open when you rescue a friend.</p>
+<div class="figs">
+<figure><img src="images/manual/en/base.jpg" width="540" height="1230" loading="lazy" alt="The base"><figcaption>Leave for adventure through the gate at the top</figcaption></figure>
+<figure><img src="images/manual/en/training.jpg" width="540" height="1230" loading="lazy" alt="Training Ground"><figcaption>Spend experience on stats. Resetting is free</figcaption></figure>
+<figure><img src="images/manual/en/library.jpg" width="540" height="1230" loading="lazy" alt="Magic Library"><figcaption>Monster guide, Skill Book and stories (opens when Mimi joins)</figcaption></figure>
+<figure><img src="images/manual/en/kitchen.jpg" width="540" height="1230" loading="lazy" alt="Patty's Kitchen"><figcaption>Shows which attacks work well on each stage (rescue Patty)</figcaption></figure>
+<figure><img src="images/manual/en/plaza.jpg" width="540" height="1230" loading="lazy" alt="Friends' Plaza"><figcaption>Friends with a "!" have a clue for you</figcaption></figure>
+<figure><img src="images/manual/en/record.jpg" width="540" height="1230" loading="lazy" alt="Toto's Record Tower"><figcaption>Records and achievements (rescue Toto)</figcaption></figure>
+</div>
+
+<h3>Asking for clues</h3>
+<p>Your friends tell you how to find things you do not have yet: the meadow map, captured friends, evolved skills and more.</p>
+<ol><li>If the Friends' Plaza shows a "!", tap it to go in</li><li>Tap a friend with a "!" over their head</li><li>You can ask again as often as you like until you have it</li></ol>
+<div class="figs">
+<figure><img src="images/manual/en/hint-base.jpg" width="540" height="1230" loading="lazy" alt="A ! on the Friends' Plaza"><figcaption>The Friends' Plaza shows a "!"</figcaption></figure>
+<figure><img src="images/manual/en/hint-talk.jpg" width="540" height="1230" loading="lazy" alt="A friend giving a clue"><figcaption>They tell you where to find it</figcaption></figure>
+<figure><img src="images/manual/en/hint-arrow.jpg" width="540" height="1230" loading="lazy" alt="Arrow to the watchman's hut"><figcaption>Once Borg is free, an arrow in the meadow leads to the hut with the map</figcaption></figure>
+</div>
+
+<h2 id="en-go">7. Setting out</h2>
+<ol><li>Tap the Departure Gate</li><li>Choose a character. Each one has attacks they are good and bad at</li><li>Choose a stage. The next stage opens when that character clears the one before it</li></ol>
+<div class="figs">
+<figure><img src="images/manual/en/select.jpg" width="540" height="1230" loading="lazy" alt="Character select"><figcaption>Friends who have not joined yet are shadows</figcaption></figure>
+<figure><img src="images/manual/en/stages.jpg" width="540" height="1230" loading="lazy" alt="Stage select"><figcaption>There are eight stages</figcaption></figure>
+</div>
+<div class="tip">A yellow arrow points to a captured friend. Defeat all the guards to free them.</div>
+
+<h2 id="en-daily">8. Today's Tale</h2>
+<p>Survive 10 minutes in the first meadow, or clear it, and Today's Tale appears at the bottom of the base. The stage, character and special rule change every day. Survive 10 minutes for a stamp and experience. Seven stamps raise a stat by one. Missing a day never removes stamps.</p>
+<div class="figs">
+<figure><img src="images/manual/en/daily.jpg" width="540" height="1230" loading="lazy" alt="Today's Tale"><figcaption>Today's challenge and the stamp card</figcaption></figure>
+</div>
+
+<h2 id="en-settings">9. Settings</h2>
+<p>Open Settings from the title screen or the top right of the base.</p>
+<div class="figs">
+<figure><img src="images/manual/en/settings.jpg" width="540" height="1230" loading="lazy" alt="Settings"><figcaption>Music, sound effects, vibration, card confirmation, reminders and language</figcaption></figure>
+</div>
+
+<h2 id="en-faq">10. FAQ</h2>
+<h3>Can I turn off the card confirmation?</h3>
+<p>Tick the box on the card, or turn it off in Settings.</p>
+<h3>How do I get stronger?</h3>
+<p>Spend experience at the Training Ground. Skills and levels from one run do not carry over to the next.</p>
+<h3>Do I need a connection?</h3>
+<p>No. The game works offline.</p>
+<h3>How was the art made?</h3>
+<p>The characters and scenery were drawn with an image-generating AI and then prepared for the game. The game itself does not generate images, and nothing you enter is sent anywhere.</p>
+
+</div>
+<section class="dngg-apps" data-mode="others" data-current="irodori-survivor" data-lang="en">
+<p><a href="../">Apps by DNGG-studio</a></p>
+</section>
+<script src="../apps.js" defer></script>
+<!-- lang-switch --><script>(function(){if(location.hash)return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^ja/i.test(l))return;var e=document.getElementById("en");if(!e)return;e.scrollIntoView();history.replaceState(null,"","#en");addEventListener("load",function(){if(location.hash==="#en")e.scrollIntoView();});})();</script><!-- /lang-switch -->
+</body>
+</html>

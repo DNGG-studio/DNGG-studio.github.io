@@ -26,7 +26,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <p><a href="./">うみねこマルシェへようこその紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
 <h1>うみねこマルシェへようこその遊び方</h1>
 <p>さびれた港町に移り住み、住民たちと仲よくなりながら、町をもう一度にぎやかにしていくゲームです。アカウントの登録はいりません。時間と季節は、現実と同じように進みます。</p>
-<p class="note">この説明は バージョン 0.0.1 の画面に合わせています（2026年12月16日）。画面はこれから変わることがあります。ゲームの中では、設定の「遊び方」でも同じことが見られます。</p>
+<p class="note">この説明は バージョン 0.0.1 の画面に合わせています（2026年12月22日）。画面はこれから変わることがあります。ゲームの中では、設定の「遊び方」でも同じことが見られます。</p>
 
 <ol class="toc">
 <li><a href="#start">はじめに：タイトルと町の画面</a></li>
@@ -55,8 +55,8 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 
 <h2 id="start">1. はじめに：タイトルと町の画面</h2>
 <p>アプリを開くと、島の町の全体が見えるタイトルになります。画面のどこかをタッチすると、町へ降りていきます。遊んだところは自動で保存され、次に開くと続きから始まります。</p>
-<figure><img src="images/manual/title.jpg" width="540" height="304" loading="lazy" alt="タイトル"><figcaption>タイトル。画面をタッチすると町へ。</figcaption></figure>
-<figure><img src="images/manual/town.jpg" width="540" height="304" loading="lazy" alt="町の画面"><figcaption>町の画面。左上に時刻・日付・天気、右上に貝がら（お金）。</figcaption></figure>
+<figure><img src="images/manual/title.jpg" width="540" height="324" loading="lazy" alt="タイトル"><figcaption>タイトル。画面をタッチすると町へ。</figcaption></figure>
+<figure><img src="images/manual/town.jpg" width="540" height="324" loading="lazy" alt="町の画面"><figcaption>町の画面。左上に時刻・日付・天気、右上に貝がら（お金）。</figcaption></figure>
 <table>
 <tr><th>場所</th><th>はたらき</th></tr>
 <tr><td>左下のスティック</td><td>歩く。大きく倒すと走る</td></tr>
@@ -74,23 +74,31 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/map-zoom.jpg" width="540" height="324" loading="lazy" alt="大きくした島の地図"><figcaption>「＋」で大きくすると、住民の家や畑の名前も出ます。</figcaption></figure>
 
 <h3 id="tutorial">はじめの案内</h3>
-<p>初めて町に降りると、屋台のナギが話しかけてきて、町での遊び方を順に教えてくれます。歩く → 浜で拾う → 桟橋で釣る → ナギに売る → ほかの住民と話す → 掲示板を見る、の 6 つです。ナギの話は、会話の枠をタッチすると次へ進みます。</p>
+<p>初めて町に降りると、屋台のナギが話しかけてきて、町での遊び方を順に教えてくれます。歩く → 浜で拾う → つりざおを作る → 桟橋で釣る → ナギに売る → ほかの住民と話す → 掲示板を見る → いすを作る → 家に置く、の 9 つです。つりざおと いすは、ナギに 作り方を教わって、自分で材料を集めて作ります。ナギの話は、会話の枠をタッチすると次へ進みます。</p>
 <figure><img src="images/manual/tutorial-talk.jpg" width="540" height="237" loading="lazy" alt="ナギの話"><figcaption>初めて町に降りたとき。ナギがあいさつして、案内が始まります。</figcaption></figure>
 <p>時計の下の「やること」の札に、いま何をすればよいかが出ます。行き先の上には赤い ▼ が出ます（画面の外にあるときは、画面の端でその方向を指します）。順番どおりでなくてもかまいません。先にしたことは、その番になるとすぐ済みになります。案内がいらなければ札の「とばす」でやめられ、設定の「はじめの案内」からもう一度見られます。</p>
+<p>はじめの案内が おわると、「やること」の札は「次の目当て」に変わります。町を直すのに あと何がいくつ いるか、どこで手に入るかが いつも出ます。札をタッチすると小さくたためます。</p>
 <p>はじめの案内が おわったあとも、畑・料理・眠る・資料館・小島など 町のものに 初めて出会ったときに、ナギが ひとことで遊び方を教えてくれます（1 つにつき 1 回。設定の「はじめの案内」で また見られます）。</p>
 <figure><img src="images/manual/tips.jpg" width="540" height="237" loading="lazy" alt="ナギの ひとこと案内"><figcaption>野菜を持っていると、ナギが 料理のしかたを 教えてくれます。</figcaption></figure>
-<figure><img src="images/manual/tutorial-card.jpg" width="540" height="237" loading="lazy" alt="やることの札と矢印"><figcaption>左上の「やること」の札（2 / 6 は 6 つのうち 2 つめ）と、行き先を指す赤い ▼。</figcaption></figure>
+<h3 id="help">困ったときは</h3>
+<p>道具がなくて できないことがあると、近くの住民が かけよってきて、作り方と 材料のある所を教えてくれます（道具ごとに 1 回）。</p>
+<figure><img src="images/manual/help-teach.jpg" width="540" height="237" loading="lazy" alt="ミオが あみの作り方を教える"><figcaption>あみを持たずに 虫をとろうとしたとき。ミオが いる材料を教えてくれます。</figcaption></figure>
+<p>教わると、「やること」の札と赤い ▼ が、足りない材料の所 → 家の前の作業台 の順に案内します。魚や虫に 何度も逃げられたとき、持ち物が いっぱいのとき、道具が こわれたとき、町の再生が しばらく進まないときも、住民が コツを教えてくれます。</p>
+<p>自分から聞くこともできます。住民に話しかけて「おしえて」を押すと、いま することと、足りない物の とり方を答えてくれます。</p>
+<figure><img src="images/manual/help-choices.jpg" width="540" height="237" loading="lazy" alt="おしえてのボタン"><figcaption>どの住民にも「おしえて」で聞けます。</figcaption></figure>
+<figure><img src="images/manual/help-ask.jpg" width="540" height="237" loading="lazy" alt="ナギの答え"><figcaption>「おしえて」の答え。いま することと、足りない物の とり方。</figcaption></figure>
+<figure><img src="images/manual/tutorial-card.jpg" width="540" height="237" loading="lazy" alt="やることの札と矢印"><figcaption>左上の「やること」の札（2 / 8 なら 8 つのうち 2 つめ）と、行き先を指す赤い ▼。</figcaption></figure>
 
 <h2 id="gather">2. 拾う・木をゆする・釣る・虫をとる</h2>
 <h3>浜で拾う</h3>
 <p>浜には貝がら・ヒトデ・シーグラス・流木などが落ちています。近くに行くとボタンが「ひろう」になります。拾いものは日ごとに置き直されます。</p>
-<figure><img src="images/manual/beach.jpg" width="540" height="304" loading="lazy" alt="浜"><figcaption>浜。落ちている物のそばで「ひろう」。</figcaption></figure>
+<figure><img src="images/manual/beach.jpg" width="540" height="324" loading="lazy" alt="浜"><figcaption>浜。落ちている物のそばで「ひろう」。</figcaption></figure>
 <h3>木をゆする</h3>
 <p>木のそばでボタンが「ゆする」になります。ゆすると枝や、みかんの木ならみかんが落ちてきます（1 日に 1 本の木で 1 回）。木の下には枝が落ちていることもあります。</p>
-<figure><img src="images/manual/tree.jpg" width="540" height="304" loading="lazy" alt="木のそば"><figcaption>木のそば。ボタンが「ゆする」に変わります。</figcaption></figure>
+<figure><img src="images/manual/tree.jpg" width="540" height="324" loading="lazy" alt="木のそば"><figcaption>木のそば。ボタンが「ゆする」に変わります。</figcaption></figure>
 <h3>釣る</h3>
 <p>つりざおを持って、海や川のそば（桟橋の先がおすすめ）で「つる」。浮きが落ちて、魚がつつきます。<strong>浮きがぐっと沈んだときに「あげる」</strong>を押すと釣れます。早すぎても遅すぎても逃げられます。海と川で釣れる魚がちがいます。</p>
-<figure><img src="images/manual/pier.jpg" width="540" height="304" loading="lazy" alt="桟橋"><figcaption>桟橋の先。ボタンが「つる」になります。</figcaption></figure>
+<figure><img src="images/manual/pier.jpg" width="540" height="324" loading="lazy" alt="桟橋"><figcaption>桟橋の先。ボタンが「つる」になります。</figcaption></figure>
 <figure><img src="images/manual/fishing-wait.jpg" width="540" height="237" loading="lazy" alt="釣りざおと浮き"><figcaption>投げると、釣りざおの先から浮きまで糸が見えます。手前に投げたときは、浮きが見えるように画面が少し動きます。</figcaption></figure>
 <figure><img src="images/manual/fishing-reel.jpg" width="540" height="237" loading="lazy" alt="釣り上げ"><figcaption>「あげる」で釣れると、魚がしぶきを上げて手もとへ飛んできます。</figcaption></figure>
 <h3>虫をとる</h3>
@@ -99,12 +107,12 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/howto-fish.jpg" width="540" height="304" loading="lazy" alt="遊び方の魚の札"><figcaption>遊び方の「魚」の札。名前・売る値・場所・時刻・月。</figcaption></figure>
 
 <h2 id="tools">3. 道具を作る・木を切る・岩をたたく</h2>
-<p>釣りには つりざお、虫とりには あみ、畑の水やりには じょうろ がいります。はじめに この 3 つをもらえます。道具は使うたびに へっていき、使いきると こわれます。持ち物の画面で道具をえらぶと、のこりの回数が出ます。</p>
+<p>釣りには つりざお、虫とりには あみ、畑の水やりには じょうろ、木を切るには オノ、岩をたたくには スコップ がいります。どれも 自分で作ります。持たずに使おうとすると、住民が来て 作り方を教えてくれます（<a href="#help">困ったときは</a>）。道具は使うたびに へっていき、使いきると こわれます。持ち物の画面で道具をえらぶと、のこりの回数が出ます。</p>
 <figure><img src="images/manual/tools-uses.jpg" width="540" height="270" loading="lazy" alt="道具ののこりの回数"><figcaption>持ち物の画面。道具をえらぶと「のこり 〇 回」。</figcaption></figure>
-<p>道具は、家の前の作業台の「つくる」→「道具」の札で作ります。流木の道具は はじめから作れます。前の段の道具に材料を足すと、よい道具に作りかえられます。</p>
+<p>道具は、「つくる」→「道具」の札で作ります（家の前の作業台・家の中・庭で）。流木の道具は はじめから作れます。前の段の道具に材料を足すと、よい道具に作りかえられます。</p>
 <table>
 <tr><th>段</th><th>材料</th><th>使える回数</th></tr>
-<tr><td>流木</td><td>枝・流木</td><td>30</td></tr>
+<tr><td>流木</td><td>枝・流木</td><td>60</td></tr>
 <tr><td>鉄</td><td>流木の道具＋鉄のかけら</td><td>80</td></tr>
 <tr><td>貝がら細工</td><td>鉄の道具＋貝がら（ナギと仲よくなると教わる）</td><td>200</td></tr>
 </table>
@@ -123,12 +131,12 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <div class="tip">木材・石・粘土では、木材のたんす・石のとうろう・粘土のつぼも作れます。</div>
 
 <h2 id="sell">4. もちものと、屋台で売る</h2>
-<p>「もちもの」で集めた物を見られます。20 枠あり、魚と虫は 1 枠に 1 つ、ほかは 10 こまで重なります。枠をタッチすると名前と値段が出ます。</p>
+<p>「もちもの」で集めた物を見られます。20 枠あり、同じ物は 1 枠に重なります（魚と虫は 10、材料と浜の物は 50 まで）。枠をタッチすると名前と値段が出ます。</p>
 <figure><img src="images/manual/bag.jpg" width="540" height="304" loading="lazy" alt="もちもの"><figcaption>もちもの。いっぱいになったら売りましょう。</figcaption></figure>
-<p>広場のまん中のナギの屋台で「うる」→ 売る枠をえらんで「うる」で、貝がら（お金）になります。貝がらは町を直すのに使います。</p>
+<p>広場のまん中のナギの屋台で「うる」→ 売る枠をえらんで「うる」で、貝がら（お金）になります。「ぜんぶ えらぶ」を押すと、道具・家具・たねや、町を直すのに いる分を残して、まとめて えらべます。貝がらは町を直すのに使います。</p>
 
 <h2 id="talk">5. 住民と話す・てちょう・図鑑・誕生日・手紙・家を訪ねる・旅・写真</h2>
-<p>住民のそばで「はなす」。会話の枠をタッチすると次へ進みます。最後に出るボタンで、はなす・あげる（贈り物）・わたす（頼まれた物）・うる（ナギだけ）・またね をえらべます。</p>
+<p>住民のそばで「はなす」。会話の枠をタッチすると次へ進みます。最後に出るボタンで、はなす・おしえて・プレゼント（贈り物）・わたす（頼まれた物）・うる（ナギだけ）・またね をえらべます。</p>
 <figure><img src="images/manual/talk.jpg" width="540" height="304" loading="lazy" alt="会話"><figcaption>住民との会話。住民は「どうぶつ語」の声で話します。</figcaption></figure>
 <ul>
 <li>住民は、話したこと・もらった物・一緒にしたことを覚えていて、あとで「きのうの夕方……」のように思い出して話します。大きな出来事は、うわさでほかの住民にも伝わります</li>
@@ -136,7 +144,38 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>贈り物でとても喜んだ物は「好きな物」として てちょうに書かれます</li>
 </ul>
 <p>「てちょう」では、住民ごとに なかよしの段階（貝がら 5 つ）・好きな物・今日の頼みごと・聞いた話・覚えている思い出が見られます。</p>
-<figure><img src="images/manual/note.jpg" width="540" height="304" loading="lazy" alt="てちょう"><figcaption>てちょう。上の札で住民を切り替えます。</figcaption></figure>
+<figure><img src="images/manual/note.jpg" width="540" height="304" loading="lazy" alt="てちょう"><figcaption>てちょう。上の札で住民を切り替えます（9 人からは 2 段になります）。</figcaption></figure>
+<h3 id="homes">住民の住んでいる所</h3>
+<p>住民の家は、町だけでなく 島のあちこちにあります。どの家も、その人の仕事や くらしに合った所です。町の北の道が、それぞれの家まで つづいています。まだ来ていない人の家は、窓と戸に板が打ってあります。</p>
+<table>
+<tr><th>住む所</th><th>住民</th></tr>
+<tr><td>森の中・森の入り口</td><td>モク（木彫り職人）・ソヨ（薬草つみ）</td></tr>
+<tr><td>山のふもと・泉のそば</td><td>ガンテツ（山の案内人）・リリコ（歌い手）</td></tr>
+<tr><td>上流の橋・川ぞい・花の野</td><td>ツムギ（染めと織り）・ダイチ（農家）・メル（養蜂家）</td></tr>
+<tr><td>東の野原・島のまん中</td><td>ホクト（星を見る人）・カケル（郵便屋）</td></tr>
+<tr><td>桟橋の近くの浜・西の岬・資料館のとなり</td><td>サブ（見習い漁師）・ルイ（絵かき）・アンモ（化石の学者）</td></tr>
+<tr><td>町の中</td><td>ナギ・ミオ・コハク・ユキノ・グレン・ハサミン・ポロ・トワ</td></tr>
+</table>
+<figure><img src="images/manual/folk-forest.jpg" width="540" height="324" loading="lazy" alt="森の中のモクの家"><figcaption>森の中のモクの家。家のまわりに、木彫りの材料と作りかけの柱があります。</figcaption></figure>
+<figure><img src="images/manual/folk-homes.jpg" width="540" height="324" loading="lazy" alt="上流のツムギの家"><figcaption>上流の橋のそばのツムギの家。染めた布が ほしてあります。</figcaption></figure>
+<h3 id="episodes">住民の出来事</h3>
+<p>仲よくなると、住民が いま気にかけていることを話しはじめます（1 人に 2 つ）。何日かかけて、つぎの 3 つを組み合わせて進みます。</p>
+<ul>
+<li><b>とどける</b>：頼まれた品を持って話しかけると、ボタンに「とどける」が出ます</li>
+<li><b>見に行く</b>：頼まれた場所に近づくと、見えたことが上に出ます。「夜の灯台」のように 時間が決まっていることもあります。見たら、本人に話しかけます</li>
+<li><b>聞いてくる</b>：別の住民に話しかけると、そのことを教えてくれます。聞いたら、本人に話しかけます</li>
+</ul>
+<p>いまの目あては「てちょう」のその住民のページに出ます。同時に進むのは 4 つまでです。1 つ目が終わると、お礼の家具をもらえます。終わった出来事は思い出に残り、あとで話に出てきます。</p>
+<figure><img src="images/manual/folk-episode.jpg" width="540" height="324" loading="lazy" alt="てちょうの出来事"><figcaption>てちょうに、いま進んでいる出来事の目あてが出ます。</figcaption></figure>
+<h3 id="meets">週の集まり</h3>
+<table>
+<tr><th>いつ</th><th>集まり</th><th>場所</th></tr>
+<tr><td>水曜 16〜19 時</td><td>釣り談義</td><td>桟橋</td></tr>
+<tr><td>金曜 18〜22 時</td><td>歌の夕べ</td><td>泉のそば</td></tr>
+<tr><td>土曜 19〜24 時</td><td>星見会</td><td>東の野原</td></tr>
+<tr><td>日曜 7〜11 時</td><td>朝市</td><td>市場の広場</td></tr>
+</table>
+<p>町の再生が進んで、集まる住民がそろうと始まります。その時だけの話が聞けます。</p>
 <h3 id="zukan">図鑑</h3>
 <p>てちょうの「図鑑」を押すと、図鑑が開きます。札は 魚・虫・浜・野菜・花・料理 の 6 つ。釣った・拾った・とった・作った物は、持ち物に入ったときに自動で図鑑に のります（はじめての物は「図鑑に のった」と出ます）。</p>
 <figure><img src="images/manual/zukan-new.jpg" width="540" height="237" loading="lazy" alt="図鑑に のった"><figcaption>はじめて釣った魚は、上に「図鑑に のった：イワシ」と出ます。</figcaption></figure>
@@ -151,10 +190,10 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/life-mailbox.jpg" width="540" height="237" loading="lazy" alt="家の相談のてがみ"><figcaption>「家の相談」の右上の「てがみ（1）」。</figcaption></figure>
 <figure><img src="images/manual/life-letter.jpg" width="540" height="237" loading="lazy" alt="手紙"><figcaption>左が届いた手紙（● はまだ読んでいない）、右が手紙の中身。下に同封の品。</figcaption></figure>
 <h3>住民の家を訪ねる</h3>
-<p>住民は それぞれ町の家に住んでいます。家の戸の前に立つと、ボタンが「たずねる」になります。仲よくなった住民なら、9〜20 時に中に入れてくれます（まだ仲よくないとき・時間の外・その住民が町にいないときは、わけが出ます）。</p>
+<p>住民は それぞれ自分の家に住んでいます（町の中のほか、森や山のふもと、泉のそばなど）。家の戸の前に立つと、ボタンが「たずねる」になります。仲よくなった住民なら、9〜20 時に中に入れてくれます（まだ仲よくないとき・時間の外・その住民が町にいないときは、わけが出ます）。</p>
 <p>部屋は住民ごとに色も家具もちがいます。まん中で待っている住民に話しかけると「いらっしゃい」と出むかえてくれ、その日はじめての訪問は仲よくなるうえ、住民の思い出にも残ります。戸口で「でる」を押すと、家の前に戻ります。</p>
 <figure><img src="images/manual/visit-door.jpg" width="540" height="237" loading="lazy" alt="たずねる"><figcaption>住民の家の戸の前。ボタンが「たずねる」になります。</figcaption></figure>
-<figure><img src="images/manual/visit-room.jpg" width="540" height="237" loading="lazy" alt="コハクの部屋"><figcaption>コハクの部屋。話しかけると出むかえてくれます。</figcaption></figure>
+<figure><img src="images/manual/visit-room.jpg" width="540" height="324" loading="lazy" alt="コハクの部屋"><figcaption>コハクの部屋。話しかけると出むかえてくれます。</figcaption></figure>
 <h3>住民の旅</h3>
 <p>とても仲よくなった住民は、ときどき 数日 旅に出ます（ナギは屋台があるので出かけません）。出る前の日や 2 日前に話すと「あしたから ○○へ 旅に出る」と教えてくれます。旅の間は町にいなくて、家を訪ねても「いま ○○へ 旅に出ている」と出ます。ほかの住民が うわさしたり、旅先から手紙が届いたりします。</p>
 <p>帰ってきた日は「○○が 旅から帰ってきた！」と出ます。話しかけると、旅先の おみやげ（家に置ける置き物。お店には出ません）をくれます。おみやげは住民の思い出にも残ります。</p>
@@ -173,10 +212,55 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/camera-show.jpg" width="540" height="237" loading="lazy" alt="写真を見せた"><figcaption>自分が写った写真を見せると、ユキノは よろこびます。</figcaption></figure>
 
 <h2 id="craft">6. 家具をつくる（DIY）と自分の家</h2>
-<p>自分の家（広場の西）の前の作業台で「つくる」。流木・枝・浜の拾いもの・みかんで家具を作れます。作り方は、はじめから 6 つ、残りは住民と仲よくなると教えてもらえます。右下の「つくる」ボタンからは、作り方を見るだけできます。</p>
-<figure><img src="images/manual/craft.jpg" width="540" height="304" loading="lazy" alt="つくる"><figcaption>つくる。左で家具をえらび、材料がそろっていれば「つくる」。</figcaption></figure>
+<p>自分の家（広場の西）の前の作業台か、家の中・庭で「つくる」。小さな材料の物は「×5」で まとめて作れます。流木・枝・浜の拾いもの・みかんで家具を作れます。作り方は、はじめから 6 つ、残りは住民と仲よくなると教えてもらえます。ほかの場所では、右下の「つくる」ボタンから 作り方を見られます。</p>
+<figure><img src="images/manual/craft.jpg" width="540" height="324" loading="lazy" alt="つくる"><figcaption>つくる。左で家具をえらび、材料がそろっていれば「つくる」。</figcaption></figure>
+<h3 id="fancy">こだわりの家具</h3>
+<p>「つくる」の上の札で「こだわり」をえらぶと、小物まで作りこんだ家具 16 種を作れます。はじめから作れるのは、パラソルのティーテーブル・花かざりのベンチ・港の街灯・花の皿の食器棚・ひなたのゆりいす・船長の書きもの机の 6 つ。残りの 10 は、住民と仲よくなると教えてもらえます（まだのものは「？」）。</p>
+<p>材料は、木を切ると出る木材、岩をたたくと出る石・粘土・鉄のかけら、浜の貝やシーグラス、育てた花などです。オノとスコップを用意してから集めましょう。天がいつきのベッドでは眠ることもできます。</p>
+<figure><img src="images/manual/craft-fancy.jpg" width="540" height="324" loading="lazy" alt="こだわりの札"><figcaption>「こだわり」の札。えらぶと、いる材料と大きさが右に出ます。</figcaption></figure>
+<figure><img src="images/manual/fancy-all.jpg" width="720" height="720" loading="lazy" alt="こだわりの家具 16 種"><figcaption>こだわりの家具 16 種。</figcaption></figure>
+<h3 id="room">へやの家具と、庭のかざり</h3>
+<p>「へや」の札では、机・いす・棚・ついたて・ラグなど 24 種、「庭」の札では、柵 8 種・柱 4 種・門・花だん・ふんすい・ブランコなど 21 種を作れます。柵・柱・飛び石は、1 回でまとめて何こもできます。1 ページに入らない分は、左下の矢印で送ります。</p>
+<figure><img src="images/manual/room-all.jpg" width="720" height="480" loading="lazy" alt="へやの家具 24 種"><figcaption>へやの家具 24 種。</figcaption></figure>
+<figure><img src="images/manual/garden-all.jpg" width="720" height="309" loading="lazy" alt="庭のかざり 21 種"><figcaption>庭のかざり 21 種。</figcaption></figure>
+<h3 id="deco">壁に掛ける物と、机の上の小物</h3>
+<p>「かざり」の札では、時計・鏡・リース・旗などの壁に掛ける物 14 種と、花びん・ケーキ・ぬいぐるみなどの小物 12 種を作れます。掛け方・置き方は「<a href="#wall">壁に掛ける・机にのせる</a>」へ。</p>
+<figure><img src="images/manual/craft-deco.jpg" width="720" height="294" loading="lazy" alt="かざりの札"><figcaption>「かざり」の札。左下の矢印で次のページへ。</figcaption></figure>
+<figure><img src="images/manual/wall-all.jpg" width="720" height="205" loading="lazy" alt="壁に掛ける物 14 種"><figcaption>壁に掛ける物 14 種。</figcaption></figure>
+<figure><img src="images/manual/small-all.jpg" width="720" height="240" loading="lazy" alt="机の上の小物 12 種"><figcaption>机の上の小物 12 種。</figcaption></figure>
+<p>色を変えられる家具は、「いろ」を押すと、木の色 10 と、布・ペンキの色 12 からえらんで作れます。</p>
+<figure><img src="images/manual/craft-color.jpg" width="540" height="324" loading="lazy" alt="作るときに色をえらぶ"><figcaption>「いろ」を押したところ。右の絵が、えらんだ色に変わります。</figcaption></figure>
+<h3>家の中</h3>
 <p>家の戸の前で「はいる」と、家の中に入れます。もちものから家具をえらんで「おく」と置け、家具の前で「しまう」と持ち物に戻ります。家の中の「もようがえ」では、家具をタッチしてドラッグで動かしたり、まわしたりできます。</p>
-<figure><img src="images/manual/home.jpg" width="540" height="304" loading="lazy" alt="家の中"><figcaption>自分の家の中。戸口で「でる」と町へ。</figcaption></figure>
+<figure><img src="images/manual/home.jpg" width="540" height="324" loading="lazy" alt="家の中"><figcaption>自分の家の中に、こだわりの家具を並べたところ。戸口で「でる」と町へ。</figcaption></figure>
+
+<h3 id="remodel">もようがえ：家具の色・床・壁紙</h3>
+<p>「もようがえ」の右のボタンでできること：</p>
+<ul>
+<li><b>おく</b>：持ち物の家具をえらんで、床の置きたい所をタッチします。柵などは、なぞると続けて置けます。</li>
+<li><b>いろ</b>：家具をタッチしてから押すと、木の色と、布・ペンキの色を変えられます。何度でも ただです。</li>
+<li><b>かべ・ゆか</b>：床 18・壁紙 21・腰板 10・カーテン 11 からえらべます。2 階は別のもようにできます。</li>
+<li><b>まわす</b>・<b>しまう</b>：えらんだ家具の向きを変える・持ち物に戻す。</li>
+</ul>
+<figure><img src="images/manual/remodel-color.jpg" width="540" height="324" loading="lazy" alt="家具の色を変える"><figcaption>いすをタッチして「いろ」。押した色に すぐ変わります。</figcaption></figure>
+<p>数字のついた もようは、はじめて使うときだけ貝がらを払います。1 度タッチすると ためしに見られ、もう 1 度タッチすると使えるようになります。買わずに「おわる」と、もとに戻ります。</p>
+<figure><img src="images/manual/remodel-skin.jpg" width="540" height="324" loading="lazy" alt="床をためしに見る"><figcaption>寄せ木の床を ためしに見ているところ。</figcaption></figure>
+<figure><img src="images/manual/room-cute.jpg" width="540" height="237" loading="lazy" alt="ピンクの部屋"><figcaption>色をそろえた部屋の例：ピンクと白。</figcaption></figure>
+<figure><img src="images/manual/room-sea.jpg" width="540" height="237" loading="lazy" alt="海の部屋"><figcaption>色をそろえた部屋の例：青と木。</figcaption></figure>
+<h3 id="wall">壁に掛ける・机にのせる</h3>
+<ol>
+<li>家の中で「もようがえ」→「おく」を押し、持ち物からえらびます。</li>
+<li>壁に掛ける物は、壁の掛けたい所をタッチします。だいだい色のわくの中が掛けられる所です（奥・左・右の壁。窓の所には掛けられません）。</li>
+<li>小物は、机やテーブルの上をタッチするとのります。床にも置けます。</li>
+</ol>
+<figure><img src="images/manual/wall-hang.jpg" width="720" height="335" loading="lazy" alt="壁に掛ける"><figcaption>「おく」で地図をえらんだところ。だいだい色のわくの中をタッチすると掛かります。</figcaption></figure>
+<p>掛けた物はドラッグで動かせ、となりの壁へも移せます。小物をのせた机を動かしたり しまったりすると、上の小物もいっしょです。小物をのせると、机にはじめから付いている飾りは消えます。土曜の古物商から買った絵も、壁に掛けられます。</p>
+<figure><img src="images/manual/wall-room.jpg" width="720" height="448" loading="lazy" alt="壁と机をかざった部屋"><figcaption>壁と机の上をかざった部屋。</figcaption></figure>
+<h3 id="yard">庭をつくる（にわづくり）</h3>
+<p>自分の家のまわりに立つと、右下に「にわづくり」が出ます。上から見た画面で、柵・花だん・ベンチなどを置けます（220 こまで）。使い方は「もようがえ」と同じです。左の矢印か、2 本の指でなぞると、見る所が動きます。</p>
+<figure><img src="images/manual/yard-edit.jpg" width="540" height="324" loading="lazy" alt="にわづくり"><figcaption>明るい ます目が、置ける所です。道・川・畑・木・戸の前には置けません。</figcaption></figure>
+<figure><img src="images/manual/yard.jpg" width="540" height="324" loading="lazy" alt="庭のある家"><figcaption>柵で囲んだ庭。門は、まん中を歩いて通れます。</figcaption></figure>
+<p>「家のいろ」では、家の屋根・外かべ・とびらの色を変えられます（ただ）。広場の近くの家は庭がせまめです。大きな家に引っ越すと広い庭を作れます。引っ越すときは、庭の物も新しい家のまわりへ移ります。</p>
 
 <h2 id="farm">7. 畑で野菜を育てる</h2>
 <p>市場の広場の東に「はたけ」があります。たねを植えて、水をやって、育ったら とります。とった野菜は屋台で売れます。</p>
@@ -204,9 +288,9 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/howto-farm.jpg" width="540" height="270" loading="lazy" alt="遊び方の畑の札"><figcaption>遊び方の「畑と料理」の札。「つぎへ」で のこりの野菜を見られます。</figcaption></figure>
 
 <h2 id="cook">8. 料理を作って、住民にあげる</h2>
-<p>作業台の前で「つくる」を開き、上の札で「料理」をえらびます。畑の野菜・魚・みかんなどで、17 種類の料理が作れます。はじめから 6 つ作れて、残りは住民と仲よくなると作り方を教えてもらえます（まだのものは「？」）。</p>
+<p>作業台の前で「つくる」を開き、上の札で「料理」をえらびます。畑の野菜・魚・みかんなどで、29 種類の料理が作れます。はじめから 6 つ作れて、残りは住民と仲よくなると作り方を教えてもらえます（まだのものは「？」）。</p>
 <figure><img src="images/manual/cook.jpg" width="540" height="270" loading="lazy" alt="料理の札"><figcaption>「つくる」の「料理」の札。材料がそろっていれば「つくる」。</figcaption></figure>
-<p>料理は材料のまま売るより高く売れます。でも、いちばんのおすすめは住民にあげること。会話の「あげる」で料理をえらぶと、住民は手料理をとてもよろこび、ふつうの贈り物より仲よくなります。そして「あのときの○○、また食べたいな」と、あとで思い出して話してくれます。ほかの住民にも、うわさが広がります。</p>
+<p>料理は材料のまま売るより高く売れます。でも、いちばんのおすすめは住民にあげること。会話の「プレゼント」で料理をえらぶと、住民は手料理をとてもよろこび、ふつうの贈り物より仲よくなります。そして「あのときの○○、また食べたいな」と、あとで思い出して話してくれます。ほかの住民にも、うわさが広がります。</p>
 <figure><img src="images/manual/cook-gift.jpg" width="540" height="270" loading="lazy" alt="手料理をあげる"><figcaption>ミオに大好物のいちごジャムをあげたところ。</figcaption></figure>
 <p>住民ごとに大好物の料理が 1 つあります。苦手な物が材料に入っていると、よろこび方は ふつうです。料理ごとの材料と、だれから教わるかは、設定の「遊び方」の「畑と料理」の札で見られます。</p>
 <figure><img src="images/manual/howto-cook.jpg" width="540" height="270" loading="lazy" alt="遊び方の料理"><figcaption>遊び方の「畑と料理」の札（「つぎへ」で料理のページへ）。</figcaption></figure>
@@ -226,7 +310,7 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <p>ローンは「1 万貝 かえす」か「ぜんぶかえす」で、貝がらを払って返します。ぜんぶ返し終えると、次の段に広げられます。</p>
 <figure><img src="images/manual/home-loan.jpg" width="540" height="270" loading="lazy" alt="ローンを返す"><figcaption>広げたあと。ローンの残りと、返すボタン。</figcaption></figure>
 <p>部屋は左右と奥に広がります。置いてある家具は、戸口から見て同じ場所にとどまります。</p>
-<figure><img src="images/manual/home-big.jpg" width="540" height="270" loading="lazy" alt="いちばん広い部屋"><figcaption>いちばん広い部屋（12 × 8 m）。</figcaption></figure>
+<figure><img src="images/manual/home-big.jpg" width="540" height="324" loading="lazy" alt="いちばん広い部屋"><figcaption>いちばん広い部屋（12 × 8 m）。</figcaption></figure>
 
 <h3>大きな家に引っ越す</h3>
 <p>いちばん広い部屋（12 × 8 m）にして、ローンを返し終えると、「家の相談」のボタンが「ひっこす」になります。島の北の陸（川の東）にある、戸に板を打った 2 階建ての空き家に引っ越せます（引っ越しのローンは 25 万貝）。</p>
@@ -248,13 +332,15 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/revival.jpg" width="540" height="304" loading="lazy" alt="町の掲示板"><figcaption>町の掲示板。上の丸が、直した段階です。</figcaption></figure>
 <table>
 <tr><th>段階</th><th>直す所</th><th>次の日に戻る住民</th></tr>
-<tr><td>1</td><td>市場の屋台</td><td>ユキノ</td></tr>
-<tr><td>2</td><td>桟橋</td><td>グレン</td></tr>
-<tr><td>3</td><td>喫茶店</td><td>ハサミン</td></tr>
-<tr><td>4</td><td>広場の花だん</td><td>ポロ</td></tr>
-<tr><td>5</td><td>灯台の灯り</td><td>トワ</td></tr>
-<tr><td>6</td><td>港祭り</td><td>—</td></tr>
+<tr><td>はじめから</td><td>—</td><td>ナギ・ミオ・コハク・モク（森）・ガンテツ（山のふもと）</td></tr>
+<tr><td>1</td><td>市場の屋台</td><td>ユキノ・メル</td></tr>
+<tr><td>2</td><td>桟橋</td><td>グレン・サブ</td></tr>
+<tr><td>3</td><td>喫茶店</td><td>ハサミン・リリコ</td></tr>
+<tr><td>4</td><td>広場の花だん</td><td>ポロ・ツムギ</td></tr>
+<tr><td>5</td><td>灯台の灯り</td><td>トワ・ホクト</td></tr>
+<tr><td>6</td><td>港祭り</td><td>カケル・ソヨ。そのあと 1 週間ほどで ルイ・ダイチ・アンモ</td></tr>
 </table>
+<p>住民は 全部で 20 人です。前から遊んでいる町では、もう直した所の分が 1 日に 2 人ずつ やって来ます。</p>
 <p>直すたびに、町のあせた色が少しずつ元に戻り、直した所ににぎわいが足されます。戻ってきた住民も、話しかけると自己紹介をしてくれます。</p>
 
 <h3>町の評価</h3>
@@ -378,8 +464,8 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <figure><img src="images/manual/islet-arrive.jpg" width="540" height="237" loading="lazy" alt="小島に着いたところ"><figcaption>小島の桟橋に着いたところ。浜には 貝がらなどが毎日 流れつきます。</figcaption></figure>
 <h3>なくした物と昔話</h3>
 <p>小島の浜には、ときどき（2 日に 1 度ほど）住民が昔なくした物が流れつきます。拾うと「だれの物だろう？」と出ます。なくした物は売れません。</p>
-<p>持ち主の住民に 会話の「あげる」で わたすと、その物にまつわる 町と小島の昔話を聞かせてくれます。仲がぐっと深まり、てちょうの思い出にも のります。持ち主でない住民に わたそうとすると「○○の物じゃないかな」と教えてくれます（物は手もとに残ります）。なくした物は 住民 1 人に 1 つずつあります。</p>
-<figure><img src="images/manual/islet-give.jpg" width="540" height="237" loading="lazy" alt="なくした物をわたす"><figcaption>「あげる」の画面。はじめの 8 つが 小島で見つけた物です（鈴・旗・石・ガラス…）。</figcaption></figure>
+<p>持ち主の住民に 会話の「プレゼント」で わたすと、その物にまつわる 町と小島の昔話を聞かせてくれます。仲がぐっと深まり、てちょうの思い出にも のります。持ち主でない住民に わたそうとすると「○○の物じゃないかな」と教えてくれます（物は手もとに残ります）。なくした物は 住民 1 人に 1 つずつあります。</p>
+<figure><img src="images/manual/islet-give.jpg" width="540" height="237" loading="lazy" alt="なくした物をわたす"><figcaption>「プレゼント」の画面。はじめの 8 つが 小島で見つけた物です（鈴・旗・石・ガラス…）。</figcaption></figure>
 <figure><img src="images/manual/islet-story.jpg" width="540" height="237" loading="lazy" alt="ナギの昔話"><figcaption>ナギに よびこみの鈴をわたすと、港祭りの日の話をしてくれます。</figcaption></figure>
 
 <h3 id="dive">素もぐり（海の幸）</h3>
@@ -395,9 +481,9 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li><b>うみねこ山</b>：なだらかで 歩いて のぼれる山です。山の岩を たたくと 石が とれます。夏には 山だけの チョウ オオムラサキが 飛びます。いただきには 見晴らし台と ベンチがあります。</li>
 <li><b>川の上流</b>：町の川を さかのぼると、山のふもとの 泉に着きます。上流だけで イワナ・ニジマスが 釣れます。途中に 森へ わたる橋があります。</li>
 </ul>
-<figure><img src="images/manual/wilds-forest.jpg" width="540" height="237" loading="lazy" alt="ふかい森"><figcaption>ふかい森。とんがった針葉樹と 丸い木が しげっています。</figcaption></figure>
-<figure><img src="images/manual/wilds-mountain.jpg" width="540" height="237" loading="lazy" alt="うみねこ山のいただき"><figcaption>うみねこ山の いただきの見晴らし台。はじめて来ると ナギが教えてくれます。</figcaption></figure>
-<figure><img src="images/manual/wilds-upstream.jpg" width="540" height="237" loading="lazy" alt="川の上流の橋"><figcaption>川の上流と 森へ わたる橋。川べりで「つる」を押すと 上流の魚が かかります。</figcaption></figure>
+<figure><img src="images/manual/wilds-forest.jpg" width="540" height="324" loading="lazy" alt="ふかい森"><figcaption>ふかい森。とんがった針葉樹と 丸い木が しげっています。</figcaption></figure>
+<figure><img src="images/manual/wilds-mountain.jpg" width="540" height="324" loading="lazy" alt="うみねこ山のいただき"><figcaption>うみねこ山の いただきの見晴らし台。はじめて来ると ナギが教えてくれます。</figcaption></figure>
+<figure><img src="images/manual/wilds-upstream.jpg" width="540" height="324" loading="lazy" alt="川の上流の橋"><figcaption>川の上流と 森へ わたる橋。川べりで「つる」を押すと 上流の魚が かかります。</figcaption></figure>
 
 <h3 id="wilds-play">山と川の遊び（やまびこ・雲海・水きり・七夕流し）</h3>
 <ul>
@@ -442,9 +528,9 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <tr><td>収穫祭</td><td>10月24日〜31日</td><td>かぼちゃの灯り</td></tr>
 <tr><td>冬の灯り</td><td>12月20日〜25日</td><td>星の灯り</td></tr>
 </table>
-<figure><img src="images/manual/hanabi.jpg" width="540" height="304" loading="lazy" alt="花火の夜"><figcaption>花火の夜の広場。ちょうちんと旗が飾られます。</figcaption></figure>
+<figure><img src="images/manual/hanabi.jpg" width="540" height="324" loading="lazy" alt="花火の夜"><figcaption>花火の夜の広場。ちょうちんと旗が飾られます。</figcaption></figure>
 <figure><img src="images/manual/hotaru.jpg" width="540" height="237" loading="lazy" alt="ほたるの夜"><figcaption>ほたるの夜。夜になると川の近くで ほたるが光ります。</figcaption></figure>
-<figure><img src="images/manual/fuyunohi.jpg" width="540" height="237" loading="lazy" alt="冬の灯り"><figcaption>冬の灯り。広場の奥に 灯りの木が立ちます。</figcaption></figure>
+<figure><img src="images/manual/fuyunohi.jpg" width="540" height="324" loading="lazy" alt="冬の灯り"><figcaption>冬の灯り。広場の奥に 灯りの木が立ちます。</figcaption></figure>
 
 <h3 id="contest">釣り大会・虫とり大会・野菜の品評会</h3>
 <p>大会の日は、町に降りると案内が出ます。9〜18 時に ナギに話して「大会に出る」（品評会は「品評会に出す」）を押すと出られます。大会は 1 日 1 回です。</p>
@@ -478,11 +564,23 @@ table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding
 <li>「帰る」で自分の町へ戻ります。町をひらいた人が「町をとじる」と、みんな帰ります</li>
 </ol>
 <ul>
-<li>遊びに行った町では、釣り・虫とり・売ることはできますが、拾う・ゆする・話す・家に入る・きふ はできません</li>
+<li>遊びに行った町では、釣り・虫とり・売ることはできますが、拾う・ゆする・話す・作る・きふ はできません</li>
 <li>遊びに行っている間に「思い出に残す」を押し、町をひらいた人が「いいよ」と答えると、その町の写しが「思い出の町」に残ります（4 つまで）。あとから一人で歩いて見に行けます</li>
 <li>直接つなぐときだけ、「付近のデバイス」の許可をたずねます。断っても Wi-Fi では遊べます</li>
 <li>友達に見える名前は、設定の「名前」で変えられます。アプリの版がちがう人とはつながりません</li>
+<li>町が見つかるのに入れないときは、2 台の Wi-Fi を一度切って入れ直すか、「付近のデバイス」を許可してください（Wi-Fi の機器によっては、スマホどうしの通信が届かないことがあります）</li>
 </ul>
+<h3 id="friend-home">友達の家と庭を見に行く</h3>
+<p>友達の町では、友達の家の外の色・庭・家の中を そのまま見られます。庭は歩いて回れます。戸の前で「はいる」を押すと家の中へ、階段の前で「のぼる」を押すと 2 階へ行けます。見るだけなので、家具が動いたり なくなったりはしません。</p>
+<figure><img src="images/manual/friend-yard.jpg" width="540" height="243" loading="lazy" alt="友達の庭"><figcaption>友達の庭。戸の前で「はいる」。</figcaption></figure>
+<figure><img src="images/manual/friend-room.jpg" width="540" height="243" loading="lazy" alt="友達の家の中"><figcaption>友達の家の中で いっしょに。名前が出ているのが友達です。</figcaption></figure>
+<ul>
+<li>町をひらいた人が模様がえをすると、数秒で 友達の画面も変わります</li>
+<li>リアクションは おたがいに見えます</li>
+<li>家の中を見せたくないときは、町をひらいた人が「ともだち」の画面で「庭だけ見せる」を押します。もう一度押すと 家の中も見せます</li>
+<li>「思い出に残す」と、思い出の町にも友達の家と庭が残り、あとから一人で見に行けます（この版より前に残した思い出には、家の中は入っていません）</li>
+</ul>
+<figure><img src="images/manual/friend-panel.jpg" width="540" height="243" loading="lazy" alt="家の中を見せていない画面"><figcaption>「庭だけ見せる」を押したあとの、町をひらいた人の画面。「家の中も見せる」で戻せます。</figcaption></figure>
 
 <h2 id="playtime">20. 遊べる時間と「広告なしで遊び放題」</h2>
 <p>はじめて遊んだ日から 30 日間は、時間を気にせず遊べます。そのあとは、時計の下に「あそべる時間」が出ます。時間が減るのは、自分の町と家を歩いている間だけです（画面を開いている間・友達の町・思い出の町では減りません）。</p>

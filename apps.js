@@ -4,6 +4,7 @@
  * shots：トップページの札に並べる画面の画像 [名前, 日本語の説明, 英語の説明]（4 枚まで）。画像は <フォルダ>/images/thumbs/<ja か en>/<名前>.jpg（幅 240px の JPEG）。
  * enShots：英語の画像（thumbs/en/）があれば true。
  * play：Google Play で配信を始めたら、パッケージ名を書く（トップページの札が「配信中」とストアへのリンクになる）。
+ * privacy：プライバシーポリシーがこのサイトの外にあるとき、その URL を書く（ふだんは書かない。<フォルダ>/privacy.html へリンクする）。
  * アプリを足すときは、下の APPS に 1 件足すだけでよい（テンプレート template-android の docs/public-pages-guide.md「アプリの一覧」）。
  *
  * 使い方（ページの側）：
@@ -116,12 +117,30 @@
       }
     },
     {
+      id: 'irochogo', category: 'tool', icon: true, manual: true,
+      shots: [['1', '混ぜた色のめやす', 'Preview the mixed color'], ['2', '作りたい色の分解', 'Recipe for a target color'], ['5', '写真の中で塗り替える', 'Repaint part of a photo'], ['6', '54 社の塗料の色見本', 'Paint swatches from 54 brands']], enShots: true,
+      name: { ja: '色調合', en: 'Color Mixer' },
+      desc: {
+        ja: '絵の具や塗料を混ぜる前に、色のめやすがわかる。作りたい色の分解や、近い塗料探しも。',
+        en: 'Preview paint mixes, get recipes for any color, and find similar brand paints.'
+      }
+    },
+    {
       id: 'family-map', category: 'tool', icon: true, manual: true,
       shots: [['01-map', '家族の位置と地点の地図', 'Family and places on the map'], ['04-places', '登録した地点', 'Saved places'], ['03-history', '1 日の移動経路', 'Daily route'], ['02-notices', '家族からのお知らせ', 'Family alerts']], enShots: false,
       name: { ja: 'かぞくマップ', en: 'Family Map' },
       desc: {
         ja: '家族の居場所を地図で確認。自宅や学校への到着・出発を知らせます。位置は各自のドライブに暗号化。',
         en: 'See where your family is and get arrival alerts. Locations are encrypted in each member\'s own Drive.'
+      }
+    },
+    {
+      id: 'closed-test', category: 'tool', icon: true, manual: true, privacy: 'https://dngg-closed-test.web.app/privacy',
+      shots: [['1', 'アプリの最初の画面', 'First screen'], ['2', '不具合のレポートの見本', 'Sample issue report'], ['3', '14 日間の進み具合', 'Progress over the 14 days'], ['5', '申請の回答のたたき台', 'Draft answers for the application']], enShots: true,
+      name: { ja: 'クローズドテスト代行', en: 'Closed Test by DNGG STUDIO' },
+      desc: {
+        ja: 'アプリ開発者の方へ。Google Play の 14 日間のクローズドテストをお手伝い。Web 版から申し込めます。',
+        en: 'For app developers: we help with the 14-day closed test on Google Play. Apply on the web (Japanese only).'
       }
     },
     {
@@ -197,7 +216,7 @@
       }
     },
     {
-      id: 'irodori-survivor', category: 'game', icon: true, manual: false,
+      id: 'irodori-survivor', category: 'game', icon: true, manual: true,
       shots: [['1', 'タイトル', 'Title'], ['2', 'プレイ画面', 'Gameplay'], ['4', '仲間を選ぶ', 'Choose a buddy'], ['5', 'ステージを選ぶ', 'Choose a stage']], enShots: true,
       name: { ja: 'いろどり冒険サバイバー', en: 'IRODORI SURVIVOR' },
       desc: {
@@ -234,7 +253,7 @@
     },
     {
       id: 'tilt-drift', category: 'game', icon: true, manual: true,
-      shots: [['1', 'ドリフト', 'Drifting'], ['2', 'ターボとトリック', 'Turbo and tricks'], ['3', 'グランプリの結果', 'Grand Prix results'], ['4', 'タイトル', 'Title']], enShots: true,
+      shots: [['1', '坂の街と路面電車', 'Tram town'], ['2', '大ジャンプ', 'Big jump'], ['3', '火山のコース', 'Volcano course'], ['4', '旗取りバトル', 'Flag Battle']], enShots: true,
       name: { ja: 'ジャイロカート', en: 'GYRO KART' },
       desc: {
         ja: 'スマホを傾けてハンドル、2 つのボタンで加速とドリフト。CPU 8 台と競う 3D カートレース。',
@@ -266,6 +285,15 @@
       desc: {
         ja: '敵の頭上の言葉をフリック入力で打って倒す、主人公視点のアクション。声を奪われた街で妹を探す全 7 章。',
         en: 'Defeat enemies by flick-typing the words above their heads in a 7-chapter first-person action story.'
+      }
+    },
+    {
+      id: 'quiz-zukan', category: 'study', icon: true, manual: true,
+      shots: [['1', '13のジャンル', '13 genres'], ['2', '4択の問題', 'Four-choice question'], ['3', '答えの根拠と説明', 'Answer with explanation'], ['6', '図鑑', 'Card collection']], enShots: false,
+      name: { ja: 'なるほど！クイズ大図鑑', en: 'Quiz Zukan' },
+      desc: {
+        ja: '歴史・科学・乗り物からなぞなぞまで13ジャンル。答えの根拠と背景まで読める4択クイズ。',
+        en: 'A Japanese trivia quiz in 13 genres, with the reason and background for every answer.'
       }
     },
     {
@@ -369,10 +397,10 @@
       var links = el('span', 'dngg-app-links');
       var items = [[t.about, app.id + '/']];
       if (app.manual) items.push([t.manual, app.id + '/manual.html']);
-      items.push([t.privacy, app.id + '/privacy.html']);
+      items.push([t.privacy, app.privacy || app.id + '/privacy.html']);
       items.forEach(function (it) {
         var a = el('a', '', it[0]);
-        a.href = base + it[1];
+        a.href = /^https:/.test(it[1]) ? it[1] : base + it[1];
         links.appendChild(a);
       });
       body.appendChild(links);
