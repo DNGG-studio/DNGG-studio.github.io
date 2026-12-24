@@ -28,7 +28,7 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <h1>なるほど！クイズ大図鑑 の遊び方</h1>
 <p>13のジャンルから出る4択クイズです。答えのあとに、根拠と背景まで読めます。正解した問題は、図鑑のカードになってたまります。</p>
 <p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
-<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月24日）。画面はこれから変わることがあります。画像の記録は見本です。</p>
+<p class="note">この説明は バージョン 0.1.0 の画面に合わせています（2026年12月25日）。画面はこれから変わることがあります。画像の記録は見本です。</p>
 
 <ol class="toc">
 <li><a href="#start">はじめに：ホームの画面</a></li>
@@ -65,22 +65,53 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <li>「スタート」を押します</li>
 </ol>
 <div class="figs">
-<figure><img src="images/manual/genre.jpg" width="540" height="1049" loading="lazy" alt="日本史の画面。時代の一覧とスタートのボタン"><figcaption><span class="n">1</span>時代や分野をえらぶ <span class="n">2</span>スタート</figcaption></figure>
+<figure><img src="images/manual/genre.jpg" width="540" height="1170" loading="lazy" alt="日本史の画面。時代の一覧とスタートのボタン"><figcaption><span class="n">1</span>時代や分野をえらぶ <span class="n">2</span>スタート</figcaption></figure>
 <figure><img src="images/manual/types.jpg" width="540" height="1049" loading="lazy" alt="乗り物の画面。問題の形をえらぶボタン"><figcaption><span class="n">1</span>問題の形をえらぶ（ジャンルによって、出る形がちがいます） <span class="n">2</span>スタート</figcaption></figure>
 <figure><img src="images/manual/movie.jpg" width="540" height="1049" loading="lazy" alt="オープニング映像。時をさかのぼる演出"><figcaption>始まる前に短い映像が流れます。画面を押すととばせます</figcaption></figure>
 </div>
 <p>まだ正解していない問題から先に出ます。</p>
 
-<h2 id="answer">3. 問題の答え方とヒント</h2>
-<p>1問30秒、1回10問です。4つの中から、答えを1つ押します。</p>
+<h3 id="add">全部の問題を遊べるようにする</h3>
+<p>どのジャンルも、決まった50問は無料です。ジャンルを追加すると、そのジャンルの全部の問題が、ずっと遊べます（1回だけの買い切り。月ごとの料金はありません）。</p>
+<ol>
+<li>ジャンルの画面で「全部の問題を追加する」を押します</li>
+<li>内容と値段を確かめて「買う」を押します。このあと Google Play の支払いの画面が出ます</li>
+<li>終わるとすぐに、全部の問題が出るようになります。絵は、Wi-Fi のときに裏でダウンロードします。待たずに遊べます</li>
+</ol>
 <div class="figs">
-<figure><img src="images/manual/quiz.jpg" width="540" height="1049" loading="lazy" alt="問題の画面。4つの選択肢と残り時間"><figcaption><span class="n">1</span>答えを押す <span class="n">2</span>残り時間 <span class="n">3</span>ヒント <span class="n">4</span>やめる <span class="n">5</span>声で答える <span class="n">6</span>読み上げ</figcaption></figure>
-<figure><img src="images/manual/hint.jpg" width="540" height="1049" loading="lazy" alt="ヒントを使ったあとの画面。まちがいの2つがうすくなっている"><figcaption><span class="n">1</span>ヒントを使うと、まちがいが2つ消えます。1回の挑戦で2回まで使えます</figcaption></figure>
-<figure><img src="images/manual/quit.jpg" width="540" height="1049" loading="lazy" alt="クイズをやめるかを聞く画面"><figcaption>とちゅうでやめても、答えた分は残ります。この画面が出ている間、時間は止まります</figcaption></figure>
+<figure><img src="images/manual/add.jpg" width="540" height="1170" loading="lazy" alt="ジャンルの画面。全部の問題を追加するボタン"><figcaption><span class="n">1</span>全部の問題を追加する</figcaption></figure>
+<figure><img src="images/manual/add-dialog.jpg" width="540" height="1170" loading="lazy" alt="追加の内容と値段を確かめる画面"><figcaption><span class="n">1</span>内容と値段 <span class="n">2</span>買う（Google Play の画面へ進みます）</figcaption></figure>
+<figure><img src="images/manual/add-progress.jpg" width="540" height="1170" loading="lazy" alt="追加したジャンルの画面。絵をダウンロードしている数"><figcaption><span class="n">1</span>絵のダウンロードの進み具合。全部そろうと消えます</figcaption></figure>
+</div>
+<ul>
+<li>まだ届いていない絵は、分野の絵が代わりに出ます</li>
+<li>機種変更やアプリを入れ直したあとは、設定の「買ったジャンルを読み直す」で戻せます（同じ Google アカウントのとき）</li>
+</ul>
+
+<h2 id="answer">3. 問題の答え方とヒント</h2>
+<p>1問30秒、1回10問です。4つの中から、答えを1つ押します（なぞなぞだけは、<a href="#riddle">答え方がちがいます</a>）。</p>
+<div class="figs">
+<figure><img src="images/manual/quiz.jpg" width="540" height="1170" loading="lazy" alt="問題の画面。4つの選択肢と残り時間"><figcaption><span class="n">1</span>答えを押す <span class="n">2</span>残り時間 <span class="n">3</span>ヒント <span class="n">4</span>やめる <span class="n">5</span>声で答える <span class="n">6</span>読み上げ</figcaption></figure>
+<figure><img src="images/manual/hint.jpg" width="540" height="1170" loading="lazy" alt="ヒントを使ったあとの画面。まちがいの2つがうすくなっている"><figcaption><span class="n">1</span>ヒントを使うと、まちがいが2つ消えます。1回の挑戦で2回まで使えます</figcaption></figure>
+<figure><img src="images/manual/quit.jpg" width="540" height="1170" loading="lazy" alt="クイズをやめるかを聞く画面"><figcaption>とちゅうでやめても、答えた分は残ります。この画面が出ている間、時間は止まります</figcaption></figure>
 </div>
 <ul>
 <li>時間がなくなると、まちがいとして数えます</li>
 <li>問題の右上の星は、むずかしさです（1〜3）</li>
+</ul>
+
+<h3 id="riddle">なぞなぞの答え方</h3>
+<p>先に4択を見ると答えがわかってしまうので、なぞなぞは問題だけを出します。じっくり考えられるように、持ち時間は60秒です。</p>
+<div class="figs">
+<figure><img src="images/manual/riddle.jpg" width="540" height="1140" loading="lazy" alt="なぞなぞの画面。答えを見るボタンとヒントを見るボタン"><figcaption><span class="n">1</span>答えを見る <span class="n">2</span>ヒントを見る</figcaption></figure>
+<figure><img src="images/manual/riddle-hint.jpg" width="540" height="1140" loading="lazy" alt="ヒントを見て、4択が出た画面"><figcaption>ヒントを見ると4択が出ます。<span class="n">1</span>えらんで答えるか、<span class="n">2</span>答えを見ます</figcaption></figure>
+<figure><img src="images/manual/riddle-answer.jpg" width="540" height="1140" loading="lazy" alt="なぞなぞの答えの画面。わからなかった、わかったのボタン"><figcaption>答えを見たら、<span class="n">1</span>「わからなかった」か <span class="n">2</span>「わかった！」を自分でつけます</figcaption></figure>
+</div>
+<ul>
+<li>「わかった！」は正解として図鑑に入り、「わからなかった」はまちがいノートに入ります</li>
+<li>ヒントは何回でも使えます。ヒントを見たなぞなぞは、点が半分になります</li>
+<li>残り時間のおまけの点はありません。時間がなくなると、答えが出ます</li>
+<li>60秒チャレンジでは、なぞなぞも4択で出ます</li>
 </ul>
 
 <h2 id="read">4. 問題と答えを読み上げる</h2>
@@ -92,19 +123,20 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <li>読み終えると、3 秒数えて自動で次の問題へ進みます</li>
 </ol>
 <div class="figs">
-<figure><img src="images/manual/read.jpg" width="540" height="1049" loading="lazy" alt="読み上げをオンにした問題の画面"><figcaption><span class="n">1</span>読み上げのオン・オフ <span class="n">2</span>読んでいる間、残り時間は止まります</figcaption></figure>
-<figure><img src="images/manual/read-settings.jpg" width="540" height="1049" loading="lazy" alt="設定の画面の読み上げの欄"><figcaption><span class="n">1</span>オン・オフ <span class="n">2</span>声の大きさ <span class="n">3</span>自動で次の問題へ進む <span class="n">4</span>Wi-Fi のときだけダウンロード</figcaption></figure>
-<figure><img src="images/manual/read-next.jpg" width="540" height="1049" loading="lazy" alt="解説を読み終えて、次の問題へ進むまでの秒数が出ている画面"><figcaption><span class="n">1</span>解説にふれると、自動で進むのを止めます <span class="n">2</span>進むまでの秒数。押すとすぐ進みます</figcaption></figure>
+<figure><img src="images/manual/read.jpg" width="540" height="1170" loading="lazy" alt="読み上げをオンにした問題の画面"><figcaption><span class="n">1</span>読み上げのオン・オフ <span class="n">2</span>読んでいる間、残り時間は止まります</figcaption></figure>
+<figure><img src="images/manual/read-settings.jpg" width="540" height="1049" loading="lazy" alt="設定の画面の読み上げの欄"><figcaption><span class="n">1</span>オン・オフ <span class="n">2</span>声の大きさ <span class="n">3</span>自動で次の問題へ進む</figcaption></figure>
+<figure><img src="images/manual/read-next.jpg" width="540" height="1170" loading="lazy" alt="解説を読み終えて、次の問題へ進むまでの秒数が出ている画面"><figcaption><span class="n">1</span>解説にふれると、自動で進むのを止めます <span class="n">2</span>進むまでの秒数。押すとすぐ進みます</figcaption></figure>
 </div>
 <ul>
 <li>音声は、クイズを始めるときに 10 問分（約1MB）をまとめてダウンロードします。一度取った音声は端末に残り、次からは通信なしで読みます</li>
 <li>通信がないときや、音声がまだ用意できていない問題では、読まずにそのまま進みます</li>
 <li>読み終わる前に答えてもかまいません</li>
+<li>なぞなぞは、はじめは問題文だけを読み、ヒントを見ると4択を読みます。自動で次へ進んだときは「わからなかった」になります</li>
 <li>もっとくわしい説明を読みたいときは、解説にふれると、その問題では自動で進みません。いつも自分で進めたいときは、設定の「自動で次の問題へ進む」をオフにします</li>
 <li>音声がなくて解説を読めなかった問題では、自動で進みません</li>
 <li>60秒チャレンジでは読み上げません</li>
 <li>「声で答える」もオンのときは、読み終わってから声を聞きます</li>
-<li>取ってある音声は、設定の「取ってある音声を消す」で消せます。多くなると、古いものから自動で消えます</li>
+<li>取ってある音声は、設定の「取ってある絵と音声を消す」で消せます。多くなると、古いものから自動で消えます</li>
 </ul>
 <p class="note">声は音声合成で作ったもので、実在の人の声ではありません。読みまちがいを見つけたら、お問い合わせ先までお知らせください。</p>
 
@@ -116,14 +148,16 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <li>ボタンが「声：オン」に変わったら、そのまま話します。もう一度押すとオフになります</li>
 </ol>
 <div class="figs">
-<figure><img src="images/manual/voice.jpg" width="540" height="1049" loading="lazy" alt="声で答えるをオンにした問題の画面"><figcaption><span class="n">1</span>オン・オフのボタン <span class="n">2</span>話せる言葉の案内。話すと、聞こえた言葉が出ます</figcaption></figure>
-<figure><img src="images/manual/voice-next.jpg" width="540" height="1049" loading="lazy" alt="解説の画面。次へと話すと進めるという案内が出ている"><figcaption><span class="n">1</span>解説では「次へ」と話すと、次の問題へ進みます</figcaption></figure>
+<figure><img src="images/manual/voice.jpg" width="540" height="1170" loading="lazy" alt="声で答えるをオンにした問題の画面"><figcaption><span class="n">1</span>オン・オフのボタン <span class="n">2</span>話せる言葉の案内。話すと、聞こえた言葉が出ます</figcaption></figure>
+<figure><img src="images/manual/voice-next.jpg" width="540" height="1170" loading="lazy" alt="解説の画面。次へと話すと進めるという案内が出ている"><figcaption><span class="n">1</span>解説では「次へ」と話すと、次の問題へ進みます</figcaption></figure>
 </div>
 <table border="1" cellpadding="6" style="border-collapse:collapse">
 <tr><th>話す言葉</th><th>できること</th></tr>
 <tr><td>「1番」「2番」「3番」「4番」</td><td>その番号の答えをえらび、答え合わせをします</td></tr>
 <tr><td>「わからない」「正解は」「正解へ」「答えは」「答え」</td><td>答えと解説を見ます。まちがいとして数え、まちがいノートに入ります</td></tr>
 <tr><td>「次へ」「次の問題」</td><td>解説から次の問題へ進みます。最後の問題では結果へ進みます</td></tr>
+<tr><td>「ヒント」</td><td>なぞなぞで、4択を出します</td></tr>
+<tr><td>「わかった」「わからなかった」</td><td>なぞなぞの答えを見たあと、そのとおりにつけて次へ進みます</td></tr>
 </table>
 <ul>
 <li>「答えは2番」のように続けて話しても、2番と受け取ります</li>
@@ -135,7 +169,7 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <h2 id="explain">6. 解説を読む</h2>
 <p>答えると、正解・まちがいにかかわらず解説が出ます。画面を上下に動かして読めます。解説を読んでいる間、時間は進みません。</p>
 <div class="figs">
-<figure><img src="images/manual/explain.jpg" width="540" height="1049" loading="lazy" alt="解説の画面。答えの根拠、しくみの説明、確かめた出典"><figcaption><span class="n">1</span>答えの根拠 <span class="n">2</span>背景やしくみのくわしい説明 <span class="n">3</span>確かめた出典（押すと Web ページが開きます） <span class="n">4</span>次の問題へ</figcaption></figure>
+<figure><img src="images/manual/explain.jpg" width="540" height="1170" loading="lazy" alt="解説の画面。答えの根拠、しくみの説明、確かめた出典"><figcaption><span class="n">1</span>答えの根拠 <span class="n">2</span>背景やしくみのくわしい説明 <span class="n">3</span>確かめた出典（押すと Web ページが開きます） <span class="n">4</span>次の問題へ</figcaption></figure>
 </div>
 <ul>
 <li>知識の問題は、2つ以上の出典で確かめて作っています</li>
@@ -159,7 +193,7 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <h2 id="rush">9. 60秒チャレンジ</h2>
 <p>60秒の間に、何問正解できるかに挑戦します。解説はその場では出ず、終わったあとの一覧から読めます。</p>
 <div class="figs">
-<figure><img src="images/manual/rush.jpg" width="540" height="1049" loading="lazy" alt="60秒チャレンジの画面"><figcaption><span class="n">1</span>正解した数 <span class="n">2</span>残り時間（全体で60秒）</figcaption></figure>
+<figure><img src="images/manual/rush.jpg" width="540" height="1170" loading="lazy" alt="60秒チャレンジの画面"><figcaption><span class="n">1</span>正解した数 <span class="n">2</span>残り時間（全体で60秒）</figcaption></figure>
 </div>
 
 <h2 id="review">10. まちがいノートで復習する</h2>
@@ -169,10 +203,10 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 </div>
 
 <h2 id="zukan">11. 図鑑を集める</h2>
-<p>正解した問題が、図鑑のカードになります。まだの問題は「？」で出ます。</p>
+<p>正解した問題が、図鑑のカードになります。まだの問題は「？」で出ます。追加していないジャンルでは、無料の50問のカードを集められます。</p>
 <div class="figs">
-<figure><img src="images/manual/zukan.jpg" width="540" height="1049" loading="lazy" alt="図鑑の画面。正解した問題のカードが並ぶ"><figcaption><span class="n">1</span>ジャンルをえらぶ（横に動かせます） <span class="n">2</span>カードを押すと解説が開きます</figcaption></figure>
-<figure><img src="images/manual/card.jpg" width="540" height="1049" loading="lazy" alt="カードを開いた画面。問題と年表と解説"><figcaption>問題・答え・解説を、いつでも読み返せます</figcaption></figure>
+<figure><img src="images/manual/zukan.jpg" width="540" height="1170" loading="lazy" alt="図鑑の画面。正解した問題のカードが並ぶ"><figcaption><span class="n">1</span>ジャンルをえらぶ（横に動かせます） <span class="n">2</span>カードを押すと解説が開きます</figcaption></figure>
+<figure><img src="images/manual/card.jpg" width="540" height="1170" loading="lazy" alt="カードを開いた画面。問題と年表と解説"><figcaption>問題・答え・解説を、いつでも読み返せます</figcaption></figure>
 </div>
 <p>同じ問題に3回正解すると、金のカードになります。</p>
 
@@ -180,20 +214,23 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <p>ホームの右上の歯車を押します。</p>
 <div class="figs">
 <figure><img src="images/manual/settings.jpg" width="540" height="1049" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span>効果音・音楽の大きさと振動 <span class="n">2</span>読み上げ（この下に、声の操作などがあります）</figcaption></figure>
+<figure><img src="images/manual/download.jpg" width="540" height="1049" loading="lazy" alt="設定の画面のダウンロードの欄"><figcaption><span class="n">1</span>追加したジャンルを先に取っておく <span class="n">2</span>Wi-Fi のときだけダウンロード <span class="n">3</span>取ってある絵と音声を消す</figcaption></figure>
 <figure><img src="images/manual/dark.jpg" width="540" height="1049" loading="lazy" alt="ダークモードの設定画面"><figcaption>ダークモードにすると、暗い色の画面になります</figcaption></figure>
 <figure><img src="images/manual/settings2.jpg" width="540" height="1049" loading="lazy" alt="設定の画面の下のほう"><figcaption><span class="n">1</span>お知らせ <span class="n">2</span>遊び方・ほかのアプリ・プライバシーポリシー（Web ページ） <span class="n">3</span>記録をすべて消す</figcaption></figure>
 </div>
 <ul>
 <li>音の大きさを 0% にすると、鳴らなくなります</li>
+<li>「追加したジャンルを先に取っておく」は、追加したジャンルの絵（読み上げがオンなら音声も）を、Wi-Fi のときに裏でダウンロードします。1ジャンルで絵が約20MB、音声が約40MBです</li>
+<li>「Wi-Fi のときだけダウンロード」をオンにすると、モバイル通信では絵も音声も取りません</li>
 <li>「しばらく開かないときのお知らせ」は、10日ほど開かなかったときに1回だけ出ます。いらないときは切ってください</li>
 </ul>
 <div class="warn">「記録をすべて消す」を押して「消す」をえらぶと、図鑑・点・まちがいノート・続けた日数が消え、元に戻せません。</div>
 
 <h2 id="faq">13. よくある質問</h2>
 <h3>通信はいりますか？</h3>
-<p>クイズは通信なしで遊べます。出典や遊び方のページを開くときは、通信が必要です。「声で答える」は端末によって、読み上げは音声を初めて取るときに、通信が必要です。</p>
+<p>無料の50問は、絵も入っているので通信なしで遊べます。追加した問題も通信なしで遊べますが、まだ取っていない絵は、分野の絵が代わりに出ます。出典や遊び方のページを開くときは、通信が必要です。「声で答える」は端末によって、読み上げは音声を初めて取るときに、通信が必要です。</p>
 <h3>お金はかかりますか？</h3>
-<p>いまは、すべてのジャンルを無料で遊べます。広告もありません。</p>
+<p>どのジャンルも50問ずつ、あわせて650問は無料です。それより多く遊びたいジャンルだけ、1回だけの買い切りで<a href="#add">追加</a>できます。広告はありません。</p>
 <h3>記録はどこに保存されますか？</h3>
 <p>お使いの端末の中です。運営者に送られることはありません。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
 <h3>声で答えられません</h3>
