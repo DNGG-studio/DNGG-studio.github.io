@@ -117,6 +117,15 @@
       }
     },
     {
+      id: 'irochogo', category: 'tool', icon: true, manual: true,
+      shots: [['1', '混ぜた色のめやす', 'Preview the mixed color'], ['2', '作りたい色の分解', 'Recipe for a target color'], ['5', '写真の中で塗り替える', 'Repaint part of a photo'], ['6', '54 社の塗料の色見本', 'Paint swatches from 54 brands']], enShots: true,
+      name: { ja: '色調合', en: 'Color Mixer' },
+      desc: {
+        ja: '絵の具や塗料を混ぜる前に、色のめやすがわかる。作りたい色の分解や、近い塗料探しも。',
+        en: 'Preview paint mixes, get recipes for any color, and find similar brand paints.'
+      }
+    },
+    {
       id: 'family-map', category: 'tool', icon: true, manual: true,
       shots: [['01-map', '家族の位置と地点の地図', 'Family and places on the map'], ['04-places', '登録した地点', 'Saved places'], ['03-history', '1 日の移動経路', 'Daily route'], ['02-notices', '家族からのお知らせ', 'Family alerts']], enShots: false,
       name: { ja: 'かぞくマップ', en: 'Family Map' },
