@@ -298,11 +298,11 @@
     },
     {
       id: 'flashcard', category: 'study', icon: true, manual: true,
-      shots: [['1', '大きな絵とひらがな', 'Big picture and name'], ['2', '12のカテゴリ', '12 categories'], ['3', '名前を読み上げ', 'Names read aloud'], ['4', '速さと枚数を選ぶ', 'Choose speed and count']], enShots: false,
-      name: { ja: 'はじめてのフラッシュカード', en: 'My First Flashcards' },
+      shots: [['1', '動画の合間に絵カード', 'Cards between videos'], ['2', '動画→カード→動画', 'Video, cards, video'], ['3', '時間とジャンルを選ぶ', 'Choose time and categories'], ['4', 'カードだけでも', 'Cards on their own']], enShots: false,
+      name: { ja: '動画の合間にフラッシュカード', en: 'Flashcards Between Videos' },
       desc: {
-        ja: '絵カードがテンポよくめくれて、名前を読み上げる幼児向けアプリ。テストも広告もなし。',
-        en: 'Japanese picture cards read aloud for toddlers. No tests, no ads.'
+        ja: '動画を決めた時間だけ見たら、動画を止めて絵カードを1セット。終わると動画に戻る幼児向けアプリ。広告なし。',
+        en: 'Pauses videos after a set time for a set of Japanese picture cards. No ads.'
       }
     },
     {
