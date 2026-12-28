@@ -110,12 +110,15 @@
   </url>
   <url>
     <loc>https://dngg-studio.com/flashcard/</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://dngg-studio.com/flashcard/manual.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://dngg-studio.com/flashcard/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://dngg-studio.com/flick-fishing/</loc>
@@ -267,7 +270,7 @@
   </url>
   <url>
     <loc>https://dngg-studio.com/photoframe-clock/manual.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://dngg-studio.com/photoframe-clock/privacy.html</loc>
@@ -278,12 +281,18 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://dngg-studio.com/quiz-zukan/legal.html</loc>
+  </url>
+  <url>
     <loc>https://dngg-studio.com/quiz-zukan/manual.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://dngg-studio.com/quiz-zukan/privacy.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://dngg-studio.com/quiz-zukan/terms.html</loc>
   </url>
   <url>
     <loc>https://dngg-studio.com/reversi/</loc>
@@ -335,11 +344,11 @@
   </url>
   <url>
     <loc>https://dngg-studio.com/tabi-log/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://dngg-studio.com/tabi-log/manual.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://dngg-studio.com/tabi-log/privacy.html</loc>
