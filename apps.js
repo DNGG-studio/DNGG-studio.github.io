@@ -155,7 +155,7 @@
     {
       id: 'kumiki', category: 'game', icon: true, manual: true, play: 'jp.dngg.kumiki.puzzle',
       shots: [['1', 'タイトル画面', 'Title screen'], ['2', 'プレイ画面', 'Gameplay'], ['karakuri', 'からくり屋敷のステージ', 'Karakuri house stage'], ['4', '銀河のステージ', 'Galaxy stage']], enShots: true,
-      name: { ja: 'Block KUMIKI', en: 'Block KUMIKI' },
+      name: { ja: 'Block KUMIKI', en: 'KUMIKI: Wooden Block Puzzle' },
       desc: {
         ja: '木のブロックパズル。10ステージの仕掛けと、詰め組木50問。列をそろえて消そう。',
         en: 'Wooden block puzzle: 10 gimmick stages and 50 KUMIKI Puzzles. Clear the lines!'
