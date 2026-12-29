@@ -297,6 +297,15 @@
       }
     },
     {
+      id: 'kamishibai', category: 'study', icon: true, manual: true,
+      shots: [['1', '花がさく場面', 'Trees in bloom'], ['2', 'お話をえらぶ', 'Pick a story'], ['3', 'かぐやひめ', 'Kaguya-hime'], ['4', 'うらしまたろう', 'Urashima Taro']], enShots: false,
+      name: { ja: '動く！語る！お話絵本', en: 'Moving Storybook' },
+      desc: {
+        ja: '昔話や童話の絵が動き、声で語る読み聞かせの絵本。はじめから20話。広告なし。',
+        en: 'Read-aloud Japanese folk tales with moving pictures. No ads.'
+      }
+    },
+    {
       id: 'flashcard', category: 'study', icon: true, manual: true,
       shots: [['1', '動画の合間に絵カード', 'Cards between videos'], ['2', '動画→カード→動画', 'Video, cards, video'], ['3', '時間とジャンルを選ぶ', 'Choose time and categories'], ['4', 'カードだけでも', 'Cards on their own']], enShots: false,
       name: { ja: '動画の合間にフラッシュカード', en: 'Flashcards Between Videos' },
