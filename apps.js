@@ -40,8 +40,8 @@
       shots: [['1', '次の再生と予定の一覧', 'Next playback and schedules'], ['2', '再生の画面に重ねる時計と天気', 'Clock and weather over the player'], ['3', 'NAS のフォルダの情報源', 'A NAS folder as a source'], ['4', '時計と天気の設定', 'Clock and weather settings']], enShots: true,
       name: { ja: 'おはようニュースタイマー', en: 'Good Morning News Timer' },
       desc: {
-        ja: '決めた時刻に、ニュースの再生を自動で開始。URL の追加や NAS の動画にも対応。',
-        en: 'Starts playing the news at the time you set. Supports your own URLs and NAS.'
+        ja: '決めた時刻に、ニュースの再生を自動で開始。だめなら次の情報源へ。URL や NAS にも対応。',
+        en: 'Plays the news at your set time, trying the next source if one fails. NAS too.'
       }
     },
     {
@@ -49,8 +49,8 @@
       shots: [['1', '写真の上に時計と 1 週間の天気', 'Clock and weekly weather over your photos'], ['2', '写真・動画の場所と再生の設定', 'Photo locations and playback settings'], ['3', '時計と天気の配置を自由に変える', 'Move and resize the clock and weather'], ['4', '決めた時刻に自動で始めるスケジュール', 'Schedule to start automatically']], enShots: true,
       name: { ja: 'SOLMADO フォトフレーム', en: 'SOLMADO Photo Frame' },
       desc: {
-        ja: 'NAS やクラウドの写真・動画を流すフォトフレーム。時計と 1 週間の天気も表示。',
-        en: 'A photo frame for NAS and cloud photos and videos, with a clock and weekly weather.'
+        ja: 'NAS やクラウドの写真・動画を、撮影日と場所つきで流すフォトフレーム。時計と 1 週間の天気も表示。',
+        en: 'A photo frame for NAS and cloud photos and videos, with date and place, a clock and weekly weather.'
       }
     },
     {
@@ -94,8 +94,8 @@
       shots: [['1', '経路と写真の地図', 'Route and photos on a map'], ['2', '旅のスライドショー', 'Trip slideshow'], ['3', 'その日の移動の全体', 'The day at a glance'], ['4', '立ち寄りと滞在時間', 'Stops and length of stay']], enShots: true,
       name: { ja: 'たびログ', en: 'TabiLog' },
       desc: {
-        ja: '歩いた道・立ち寄った場所・写真を記録。旅を地図とスライドショーで振り返り、動画にも。',
-        en: 'Record your route, stops and photos, then relive the trip as a slideshow or video.'
+        ja: '出かけると自動で記録、帰ると振り返り動画が自動でできる。旅の道のりと写真・動画を 1 本の動画に。',
+        en: 'Records when you head out, and your trip video is ready when you get home.'
       }
     },
     {
@@ -148,8 +148,8 @@
       shots: [['1', 'タイトル', 'Title'], ['2', '板を滑らせて影をそろえる', 'Slide boards to match the shadow'], ['3', '影がそろった', 'Shadow complete'], ['4', '面を選ぶ', 'Levels']], enShots: true,
       name: { ja: '影絵スライド', en: 'Shadow Slide' },
       desc: {
-        ja: '机の上の板を縦横に滑らせ、壁に映る影を見本の形にそろえるパズル。',
-        en: 'Slide wooden boards so their shadows on the wall match the picture.'
+        ja: '机の上の板を縦横に滑らせ、壁に映る影を見本の形にそろえるパズル。1 手先を読んで、少ない手数でそろえよう。',
+        en: 'Slide wooden boards so their shadows on the wall match the picture. Think ahead and solve it in fewer moves.'
       }
     },
     {
@@ -157,8 +157,8 @@
       shots: [['1', 'タイトル画面', 'Title screen'], ['2', 'プレイ画面', 'Gameplay'], ['karakuri', 'からくり屋敷のステージ', 'Karakuri house stage'], ['4', '銀河のステージ', 'Galaxy stage']], enShots: true,
       name: { ja: 'Block KUMIKI', en: 'Block KUMIKI' },
       desc: {
-        ja: '木のブロックパズル。ピースを置いて、縦か横の列をそろえて消そう。',
-        en: 'Wooden block puzzle: place pieces, fill rows or columns, and clear the lines!'
+        ja: '木のブロックパズル。10ステージの仕掛けと、詰め組木50問。列をそろえて消そう。',
+        en: 'Wooden block puzzle: 10 gimmick stages and 50 KUMIKI Puzzles. Clear the lines!'
       }
     },
     {
@@ -281,7 +281,7 @@
     {
       id: 'flick-spell', category: 'game', icon: true, manual: true,
       shots: [], enShots: false,
-      name: { ja: 'FLICK SPELL 〜言霊の門〜', en: 'FLICK SPELL: Gate of Kotodama' },
+      name: { ja: 'FLICK SPELL 〜言霊の門〜', en: 'FLICK SPELL: Word Flick Battle' },
       desc: {
         ja: '敵の頭上の言葉をフリック入力で打って倒す、主人公視点のアクション。声を奪われた街で妹を探す全 7 章。',
         en: 'Defeat enemies by flick-typing the words above their heads in a 7-chapter first-person action story.'
@@ -319,8 +319,8 @@
       shots: [['1', 'ホーム', 'Home'], ['2', '問題', 'Question'], ['3', '解説', 'Explanation'], ['5', '学習範囲', 'Study range']], enShots: true,
       name: { ja: '電工二種 過去問ドリル', en: 'Denko2 Drill' },
       desc: {
-        ja: '第二種電気工事士の学科試験・技能試験の対策アプリ。',
-        en: 'Past questions and wiring practice for Japan\'s Class 2 Electrician exams.'
+        ja: '第二種電気工事士の対策アプリ。令和5〜8年度の学科400問と技能の複線図88問、すべて解説つき。',
+        en: '400 past written questions and 88 wiring questions for Japan\'s Class 2 Electrician exams, all explained.'
       }
     }
   ];
