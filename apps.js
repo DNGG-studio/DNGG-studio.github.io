@@ -256,8 +256,8 @@
       shots: [['1', '坂の街と路面電車', 'Tram town'], ['2', '大ジャンプ', 'Big jump'], ['3', '火山のコース', 'Volcano course'], ['4', '旗取りバトル', 'Flag Battle']], enShots: true,
       name: { ja: 'ジャイロカート', en: 'GYRO KART' },
       desc: {
-        ja: 'スマホを傾けてハンドル、2 つのボタンで加速とドリフト。CPU 8 台と競う 3D カートレース。',
-        en: 'Tilt your phone to steer and use two buttons to accelerate and drift in a 3D kart race against 8 CPUs.'
+        ja: 'スマホを傾けてハンドル、2 つのボタンでドリフト。10 カップ・40 コース、近くの友達と 8 人まで対戦できる 3D カートレース。',
+        en: 'Tilt to steer and use two buttons to drift. A 3D kart race with 40 courses and up to 8-player local versus.'
       }
     },
     {
@@ -292,8 +292,8 @@
       shots: [['1', '13のジャンル', '13 genres'], ['2', '4択の問題', 'Four-choice question'], ['3', '答えの根拠と説明', 'Answer with explanation'], ['6', '図鑑', 'Card collection']], enShots: false,
       name: { ja: 'なるほど！クイズ大図鑑', en: 'Quiz Zukan' },
       desc: {
-        ja: '歴史・科学・乗り物からなぞなぞまで13ジャンル。答えの根拠と背景まで読める4択クイズ。',
-        en: 'A Japanese trivia quiz in 13 genres, with the reason and background for every answer.'
+        ja: '歴史・科学・乗り物からなぞなぞまで13ジャンル・約6,800問（650問は無料）。答えの根拠と背景まで読める4択クイズ。',
+        en: 'A Japanese trivia quiz with about 6,800 questions in 13 genres (650 free), with the reason and background for every answer.'
       }
     },
     {
@@ -302,7 +302,7 @@
       name: { ja: '動画の合間にフラッシュカード', en: 'Flashcards Between Videos' },
       desc: {
         ja: '動画を決めた時間だけ見たら、動画を止めて絵カードを1セット。終わると動画に戻る幼児向けアプリ。広告なし。',
-        en: 'Pauses videos after a set time for a set of Japanese picture cards. No ads.'
+        en: 'Pauses videos after a set time for a set of picture cards. No ads.'
       }
     },
     {
