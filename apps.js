@@ -72,6 +72,15 @@
       }
     },
     {
+      id: 'fast-file-sync', category: 'tool', icon: true, manual: true,
+      shots: [['1', 'タスクの一覧とまとめて同期', 'Task list and Sync all'], ['2', '転送の速さと進み具合', 'Speed and progress'], ['3', '撮影日でのフォルダ分け', 'Folders by date taken'], ['4', '4 つの方式', 'Four sync modes']], enShots: true,
+      name: { ja: '高速ファイル同期', en: 'Fast File Sync' },
+      desc: {
+        ja: 'スマホの写真やファイルを、家の PC・NAS へ。移動も、コピーも、ミラーも。',
+        en: 'Move, copy or mirror photos and files from your phone to your PC or NAS.'
+      }
+    },
+    {
       id: 'photo-privacy-share', category: 'tool', icon: true, manual: true, play: 'jp.dngg.photoprivacy',
       shots: [['1', 'はじめの画面', 'Home'], ['2', '位置情報のある写真に赤い札', 'Red badges on photos with location'], ['3', '入っている情報を危ない順に', 'Hidden info, most sensitive first'], ['4', '消した項目にチェック', 'Checks for removed info']], enShots: true,
       name: { ja: '写真の撮影情報削除', en: 'Photo Info Remover' },
@@ -249,6 +258,15 @@
       desc: {
         ja: 'スマホを向けて・傾けて海を走る・潜る。教官といっしょに、水上バイク・ダイビング・サーフィン・ウィンドサーフィン・潜水艦で海のライセンスを取る 3D ゲーム。',
         en: 'Point and tilt your phone to ride, surf and dive, and earn marine licenses with your instructors on a jet ski, scuba, surfboard, windsurfer and submarine.'
+      }
+    },
+    {
+      id: 'orbit-lancer', category: 'game', icon: true, manual: true,
+      shots: [['1', '軌道クレーンとの戦い', 'The Orbital Crane'], ['2', '小惑星帯', 'Asteroid Belt'], ['3', '嵐の海', 'Storm Sea'], ['4', '地底都市の守護像', 'Guardian of the Sunken City']], enShots: true,
+      name: { ja: 'オービットランサー', en: 'ORBIT LANCER' },
+      desc: {
+        ja: 'スマホを傾けて奥へ飛び込む 3D シューティング。相棒の玉で守り、ためた光の槍で貫く。6 つの面と声つきの物語。',
+        en: 'Tilt to fly into the screen in this 3D shooter. Shield with your orb, charge the lance and pierce the enemy.'
       }
     },
     {
