@@ -19,6 +19,7 @@
 <li>撮影日でフォルダを分ける設定のとき、写真・動画の中に書かれた撮影日時を読みます。撮影場所は使いません</li>
 <li>利用者が入力した、つなぎ先の情報（サーバーの名前やアドレス、共有名、ユーザー名、パスワードなど）を、つなぐためだけに使います。つなぐのは、同期のとき、利用者がつなぎ先を選ぶ・試す・測るときと、「開いたら先に調べる」がオン（初めの設定）でアプリを開いたときです</li>
 <li>「サーバーを探す」を押したとき、同じネットワークの中の機器に、共有フォルダがあるかとその名前を問い合わせます。このとき、ユーザー名とパスワードは送りません</li>
+<li>「近くの端末と共有」の画面を開いている間、近くの端末をさがし、この端末の機種名と 2 けたの番号を近くの端末に知らせます。位置は調べません</li>
 </ul>
 
 <h2>2. 端末の中に保存する情報</h2>
@@ -32,12 +33,15 @@
 <h2>3. 外への送信と第三者への提供</h2>
 <p>本アプリがファイルを送る先は、利用者が自分で設定した共有フォルダ・フォルダ・ZIP ファイルだけです。運営者や、そのほかの第三者には送りません。送った先での扱いは、その機器やサービスの管理によります。</p>
 <p>利用者が「記録を文字で共有」や設定の書き出しを使ったときは、利用者が選んだアプリや場所に、その内容が渡ります。記録にはファイルの名前が含まれます。</p>
+<p>「近くの端末と共有」では、両方の端末で番号を確かめて「同じ番号です」を押したあとに、タスクと予定の設定（つなぎ先のアドレスや共有名、フォルダの名前など）を、相手の端末へ直接渡します。つなぎ先などのユーザー名とパスワードは、利用者がスイッチをオンにしたときだけ渡します。運営者は受け取りません。</p>
+<p>この機能には Google の Nearby Connections を使います。Google の説明によると、つながるまでの時間や速さなどの性能の情報と、端末の機種・国・OS のビルド番号・本アプリのパッケージ名が、改善のために Google に集められることがあります。端末の設定の「Google」→「使用状況と診断情報」で止められます。Google での扱いは <a href="https://policies.google.com/privacy?hl=ja">Google のプライバシーポリシー</a>をご覧ください。</p>
 
 <h2>4. データの保護</h2>
 <ul>
 <li>設定は、端末の Android Keystore の鍵を使い、AES-256-GCM で暗号化します</li>
 <li>共有フォルダとの通信は、初めの設定では暗号化を必須にしています（SMB3）。利用者が「通信の暗号化を必須にする」をオフにすると、対応していない相手とは暗号化せずに通信します</li>
 <li>設定の書き出しは、利用者が決めたパスワードで必ず暗号化します。つなぎ先などのパスワードは、利用者が選んだときだけ含めます</li>
+<li>「近くの端末と共有」の通信は暗号化されます</li>
 </ul>
 
 <h2>5. 権限</h2>
@@ -47,10 +51,12 @@
 <tr><td>通知</td><td>同期の進み具合と結果を知らせるため</td></tr>
 <tr><td>フォアグラウンド サービス（データの同期）</td><td>画面を閉じても同期を続けるため</td></tr>
 <tr><td>起動時の実行</td><td>再起動のあとも、予定した同期を続けるため</td></tr>
+<tr><td>付近のデバイス（Bluetooth・Wi-Fi）</td><td>「近くの端末と共有」で、近くの端末とつなぐため。その画面で「許可する」を押したときだけたずねます</td></tr>
+<tr><td>位置情報（Android 12 まで）</td><td>「近くの端末と共有」で近くの端末をさがすのに、Android の決まりで要るため。位置は調べず、保存も送信もしません</td></tr>
 </table>
 
 <h2>6. 広告・分析</h2>
-<p>本アプリは広告を表示せず、利用の分析のためのサービスも使いません。入れるときは、このポリシーを改定します。</p>
+<p>本アプリは広告を表示せず、利用の分析のためのサービスも入れていません（「近くの端末と共有」で Google が集める情報は 3 のとおりです）。入れるときは、このポリシーを改定します。</p>
 
 <h2>7. 情報の消し方</h2>
 <ul>
@@ -77,6 +83,7 @@
 <li>If you sort by date taken, the app reads the date and time stored inside photos and videos. It does not use their location</li>
 <li>Connection details you enter (server name or address, share name, user name, password and so on) are used only to connect</li>
 <li>When you tap "Find servers", the app asks devices on the same network whether they have shared folders, and their names. No user name or password is sent</li>
+<li>While the "Share with a nearby device" screen is open, the app looks for nearby devices and shows them this device's model name and a two-digit number. It does not look up your location</li>
 </ul>
 
 <h2>2. Information stored on your device</h2>
@@ -90,12 +97,15 @@
 <h2>3. Sending and third parties</h2>
 <p>The app sends files only to the shared folders, folders and ZIP files you set up yourself. Nothing is sent to us or to other third parties. What happens to files at the destination depends on how that device or service is managed.</p>
 <p>If you share a history record as text or export your settings, the contents go to the app or place you choose. History records include file names.</p>
+<p>With "Share with a nearby device", after both devices confirm that their numbers match, your task and schedule settings (such as server addresses, share names and folder names) are sent directly to the other device. User names and passwords are sent only if you turn on the switch for them. We receive nothing.</p>
+<p>This feature uses Google's Nearby Connections. According to Google, performance metrics (such as connection latency and throughput) together with the device model, country, build version and this app's package name may be collected by Google to improve the service. You can turn this off in the device settings under Google &gt; Usage &amp; diagnostics. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
 
 <h2>4. Data protection</h2>
 <ul>
 <li>Settings are encrypted with AES-256-GCM using a key held in Android Keystore</li>
 <li>By default, connections to shared folders must be encrypted (SMB3). If you turn that requirement off, the app communicates without encryption with devices that do not support it</li>
 <li>Exported settings are always encrypted with a password you choose. Connection passwords are included only if you choose to include them</li>
+<li>Communication in "Share with a nearby device" is encrypted</li>
 </ul>
 
 <h2>5. Permissions</h2>
@@ -105,10 +115,12 @@
 <tr><td>Notifications</td><td>To show sync progress and results</td></tr>
 <tr><td>Foreground service (data sync)</td><td>To keep syncing after you leave the app</td></tr>
 <tr><td>Run at startup</td><td>To keep scheduled syncs after a restart</td></tr>
+<tr><td>Nearby devices (Bluetooth and Wi-Fi)</td><td>To connect in "Share with a nearby device". Requested only when you tap "Allow" on that screen</td></tr>
+<tr><td>Location (Android 12 and earlier)</td><td>Android requires it to find nearby devices in "Share with a nearby device". Your location is not looked up, stored or sent</td></tr>
 </table>
 
 <h2>6. Ads and analytics</h2>
-<p>The app shows no ads and uses no analytics services. We will update this policy if that changes.</p>
+<p>The app shows no ads and includes no analytics services of its own (see section 3 for what Google may collect in "Share with a nearby device"). We will update this policy if that changes.</p>
 
 <h2>7. Deleting information</h2>
 <ul>
