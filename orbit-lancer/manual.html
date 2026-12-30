@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遊び方 - オービットランサー</title>
+<meta name="description" content="オービットランサーの遊び方。傾け方、ランスとオービットの使い方、当たる弾の見分け方、武器の色、6 つの面とボス、設定を、画面の画像つきで説明します。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}h2{font-size:1.15em;margin-top:2.4em;padding-bottom:.2em;border-bottom:1px solid #ddd}h3{font-size:1em;margin-top:1.6em}
+img{max-width:100%;height:auto}
+.toc{background:#f5f5f5;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eef5ff;border-left:4px solid #4285f4;padding:8px 12px;margin:12px 0}
+.warn{background:#fff6e5;border-left:4px solid #f29900;padding:8px 12px;margin:12px 0}
+ol li,ul li{margin:.2em 0}
+figure{margin:12px 0}
+figure img{display:block;width:100%;max-width:540px;border:1px solid #ddd;border-radius:10px}
+.figs{display:flex;flex-wrap:wrap;gap:12px}.figs figure{width:250px;margin:0}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+table{border-collapse:collapse;margin:12px 0}th,td{border:1px solid #ddd;padding:4px 10px;text-align:left}th{background:#f5f5f5}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
+<p><a href="./">オービットランサー の紹介ページへ戻る</a> ・ <a href="../">DNGG-studio のアプリ一覧</a></p>
+<h1>オービットランサー の遊び方</h1>
+<p>スマホを傾けて機体を動かし、「ランス」と「オービット」の 2 つのボタンで戦う 3D シューティングです。アカウントの登録はいりません。インターネットにつながなくても遊べます。</p>
+<p>画像の<span class="n">1</span>のような赤い番号は、押すところや見るところと、説明の番号です。</p>
+<p class="note">この説明は バージョン 0.10.0 の画面に合わせています（2026年12月30日）。画面はこれから変わることがあります。</p>
+<ol class="toc">
+<li><a href="#start">はじめに</a></li>
+<li><a href="#control">操作</a></li>
+<li><a href="#screen">遊ぶ画面の見方</a></li>
+<li><a href="#lance">ランスとオービット</a></li>
+<li><a href="#item">クリスタルとアイテム</a></li>
+<li><a href="#stage">6 つの面とボス</a></li>
+<li><a href="#miss">やられたときと、点</a></li>
+<li><a href="#settings">設定・広告・購入</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">1. はじめに</h2>
+<figure>
+<img src="images/manual/title.jpg" width="540" height="304" loading="lazy" alt="タイトルの画面">
+<figcaption><span class="n">1</span>はじめる <span class="n">2</span>続きの面から <span class="n">3</span>面をえらぶ <span class="n">4</span>遊び方 <span class="n">5</span>設定</figcaption>
+</figure>
+<ol>
+<li><span class="n">1</span>「はじめる」で、1 面から始まります</li>
+<li><span class="n">2</span>「続きの面から」で、いちばん先までたどり着いた面から始めます（1 面をクリアすると出ます）</li>
+<li><span class="n">3</span>「面をえらぶ」で、たどり着いた面の中から選んで始めます</li>
+<li><span class="n">4</span>「遊び方」で、操作・武器・敵の説明を見ます</li>
+<li><span class="n">5</span>「設定」で、傾きの感度などを変えます（<a href="#settings">8. 設定</a>）</li>
+</ol>
+<figure>
+<img src="images/manual/story.jpg" width="540" height="304" loading="lazy" alt="物語の画面">
+<figcaption>面の前の会話。画面を押すと次へ進みます</figcaption>
+</figure>
+<p>面の前に、短い会話があります。画面を押すと次の文へ、「とばす」を押すとすぐに面が始まります。</p>
+
+<h2 id="control">2. 操作</h2>
+<table>
+<tr><th>動かし方</th><th>どうなるか</th></tr>
+<tr><td>左右に傾ける</td><td>傾けた分だけ、左右へ動きます</td></tr>
+<tr><td>奥へ倒す・手前へ起こす</td><td>下へ・上へ動きます（設定で逆にできます）</td></tr>
+<tr><td>「正面」</td><td>押したときの持ち方が、真ん中になります。面の始めにも自動で合わせます</td></tr>
+<tr><td>「ランス」を押してため、離す</td><td>光の槍を撃ちます</td></tr>
+<tr><td>「オービット」を押す</td><td>撃ち出します。もう一度押すと呼び戻します</td></tr>
+<tr><td>「オービット」を長押し</td><td>前と後ろを付けかえます</td></tr>
+<tr><td>「視点」</td><td>後ろから見るか、操縦席から見るかを切り替えます</td></tr>
+</table>
+<p>ふつうの弾は、いつも自動で前へ撃ちます。</p>
+<div class="tip">思ったほうへ飛ばないときは、いちばん楽な持ち方で「正面」を押してください。寝ころんでも遊べます。</div>
+
+<h2 id="screen">3. 遊ぶ画面の見方</h2>
+<figure>
+<img src="images/manual/play.jpg" width="540" height="304" loading="lazy" alt="遊ぶ画面">
+<figcaption><span class="n">1</span>オービット <span class="n">2</span>ランス <span class="n">3</span>正面 <span class="n">4</span>一時停止</figcaption>
+</figure>
+<ul>
+<li><b>赤い弾</b>：このままだと当たる弾です。赤い弧は、弾が来る方向です。弧の反対へ動くと、弾が灰色に変わり、もう当たりません</li>
+<li><b>だいだいの影</b>：ぶつかりそうな岩や柱が通る所です。外の枠が縮んで重なるまでに、影の外へ出ます</li>
+<li>敵は、撃つ少し前に光ります</li>
+</ul>
+
+<h2 id="lance">4. ランスとオービット</h2>
+<figure>
+<img src="images/manual/lance.jpg" width="540" height="304" loading="lazy" alt="ランスを撃つところ">
+<figcaption>ランスは、ためた長さで 3 段に強くなります</figcaption>
+</figure>
+<table>
+<tr><th>ランスの段</th><th>ためる長さ</th><th>できること</th></tr>
+<tr><td>段 1</td><td>0.35 秒</td><td>敵の弾を消す。大きな岩は 2 発で砕ける</td></tr>
+<tr><td>段 2</td><td>1 秒</td><td>大きな岩を 1 発で砕く</td></tr>
+<tr><td>段 3</td><td>1.8 秒</td><td>すべて貫く。ボスの閉じた核もこじ開ける</td></tr>
+</table>
+<p>ためている間は、ふつうの弾が止まります。</p>
+<p>オービットは、最初のクリスタルを取ると手に入る、こわれない玉です。</p>
+<ul>
+<li><b>前に付ける</b>：前から来る弾を消す盾になります</li>
+<li><b>後ろに付ける</b>：後ろへ弾を撃ちます。後ろから追い越してくる敵に役立ちます</li>
+<li><b>撃ち出す</b>：前で止まり、ひとりで撃ちます。硬い敵に押し当てると強い</li>
+</ul>
+<div class="tip">撃ち出したオービットにランスを通すと、武器の色に合わせて広がります。赤は爆発、青は跳ねる光、緑は追う光、黄は稲妻です。</div>
+
+<h2 id="item">5. クリスタルとアイテム</h2>
+<table>
+<tr><th>色</th><th>武器</th></tr>
+<tr><td>赤</td><td>火炎放射：近くへ炎を吹き、敵を貫く。群れに強い</td></tr>
+<tr><td>青</td><td>レーザー：まっすぐ伸び、並んだ敵をまとめて削る</td></tr>
+<tr><td>緑</td><td>ホーミング：近くの敵を追う光</td></tr>
+<tr><td>黄</td><td>稲妻：前の敵に落ち、近くの敵へ飛び移る</td></tr>
+<tr><td>銀</td><td>味方ボット：横を飛んで撃つ味方がふえる（2 機まで）</td></tr>
+</table>
+<ul>
+<li>同じ色を続けて取ると、段が上がります（3 段まで）</li>
+<li>運び屋が横に並んで来たら、ほしい色のほうを取ります</li>
+<li>「M」は追うミサイル、「1UP」は残りが 1 つ増えます</li>
+</ul>
+
+<h2 id="stage">6. 6 つの面とボス</h2>
+<figure>
+<img src="images/manual/boss.jpg" width="540" height="304" loading="lazy" alt="ボスとの戦い">
+<figcaption>ボスは、花びらが開いている間に核をねらいます</figcaption>
+</figure>
+<table>
+<tr><th>面</th><th>場所</th><th>気をつけること</th></tr>
+<tr><td>1</td><td>燃える首都</td><td>ドローンと戦車。止まった所をねらう</td></tr>
+<tr><td>2</td><td>小惑星帯</td><td>大きな岩はランスで砕く。岩に化けた敵は、近づくと開く。赤い線が出たら掘削機が突っこんでくる</td></tr>
+<tr><td>3</td><td>前線基地</td><td>床や壁の砲台</td></tr>
+<tr><td>4</td><td>嵐の海 ネレイア</td><td>大きなうねりは上を越えるか、切れ目を抜ける。だいだいの輪から水柱が上がる</td></tr>
+<tr><td>5</td><td>地底都市 アガルタ</td><td>つらら石は、ゆれてから落ちる</td></tr>
+<tr><td>6</td><td>侵食核</td><td>胞子がゆっくり追ってくる。最後は、ランスでとどめ</td></tr>
+</table>
+<p>ボスの核は、開いている間だけ弾が効きます。閉じていても、段 3 のランスならこじ開けられます。</p>
+
+<h2 id="miss">7. やられたときと、点</h2>
+<ul>
+<li>残りは 3 機から始まります。やられると、その場で復活します。武器の段が 1 つ下がり、ミサイルを失います</li>
+<li>残りがなくなっても、「この面からやりなおす」で続けられます</li>
+<li>壁にふれても、やられません（押し戻されます）。敵・敵の弾・柱・大きな岩に当たると、やられます</li>
+<li>続けて倒すと、点の倍率が上がります。150,000 点ごとに 1 機増えます</li>
+</ul>
+
+<h2 id="settings">8. 設定・広告・購入</h2>
+<figure>
+<img src="images/manual/settings.jpg" width="540" height="304" loading="lazy" alt="設定の画面">
+<figcaption>上のタブで切り替えます</figcaption>
+</figure>
+<ul>
+<li><b>操作</b>：傾きの感度・上下の逆・左右の曲がり方（横に傾ける／横へ向ける／両方）・振動</li>
+<li><b>音</b>：効果音・音楽・声</li>
+<li><b>画面</b>：視点・画質（きれい／軽い）・画面のモード（通常／ダーク）。動きがなめらかでないときは、画質を「軽い」にしてください</li>
+<li><b>言語</b>：12 言語から選べます。ふだんは端末の言語に合わせます</li>
+<li><b>その他</b>：広告をなくす・購入をもどす・お知らせ・このページ・プライバシーポリシー</li>
+</ul>
+<h3>広告と「広告をなくす」</h3>
+<p>面と面の間に、ときどき全画面の広告が出ます。飛んでいる間は出ません。遊び始めてからしばらくも出ません。</p>
+<p>設定の「その他」にある「広告をなくす」を 1 回買うと、全画面の広告がずっと出なくなります。端末を変えたときは、買ったときと同じ Google アカウントで「購入をもどす」を押してください。</p>
+
+<h2 id="faq">9. よくある質問</h2>
+<dl>
+<dt><b>機体が勝手に片方へ寄っていく</b></dt><dd>「正面」を押して、いまの持ち方を真ん中にしてください。</dd>
+<dt><b>傾けても、動きが遅い・速すぎる</b></dt><dd>設定の「操作」で、傾きの感度を変えられます。</dd>
+<dt><b>音が出ない</b></dt><dd>端末の音量（メディア）と、設定の「音」を確かめてください。</dd>
+<dt><b>ボスに弾が効かない</b></dt><dd>核が閉じている間は効きません。開くのを待つか、ランスをいっぱいまでためて撃ってください。</dd>
+<dt><b>記録は、ほかの端末に移せますか</b></dt><dd>移せません。たどり着いた面と最高点は端末の中だけに保存し、アプリを消すと消えます。</dd>
+</dl>
+<p>わからないことは <a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a> へどうぞ。</p>
+
+<hr>
+<!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
+<div lang="en">
+<h1>How to play ORBIT LANCER</h1>
+<p>Tilt your phone to move, and fight with two buttons: LANCE and ORBIT. No account is needed, and the game works offline.</p>
+<h2>Controls</h2>
+<ul>
+<li><b>Tilt left or right</b>: the ship moves by as much as you tilt</li>
+<li><b>Tip away or toward you</b>: down or up (you can invert this in Settings)</li>
+<li><b>CENTER</b>: makes the way you hold the phone now the middle position. It is also set at the start of each stage</li>
+<li><b>LANCE</b>: hold to charge, release to fire</li>
+<li><b>ORBIT</b>: tap to launch, tap again to recall, hold to switch between front and back</li>
+<li>Normal shots fire on their own</li>
+</ul>
+<h2>Reading the screen</h2>
+<ul>
+<li><b>Red bullets</b> will hit you if you stay on course. The red arc shows where they come from. Move the other way and they turn grey</li>
+<li><b>Orange shadows</b> show where a rock or pillar will pass. Leave the shadow before the outer frame closes in</li>
+</ul>
+<h2>Lance and Orbit</h2>
+<ul>
+<li>Level 1 (0.35 s): erases bullets. Level 2 (1 s): shatters big rocks. Level 3 (1.8 s): pierces everything and pries open a closed boss core</li>
+<li>In front, the orb is a shield. Behind, it fires backward. Launched, it fights on its own</li>
+<li>Fire the lance through the launched orb for a burst that depends on your weapon color</li>
+</ul>
+<h2>Crystals and items</h2>
+<ul>
+<li>Red: flamethrower. Blue: laser. Green: homing. Yellow: lightning. Silver: a wingman bot (up to 2)</li>
+<li>Collect the same color again to raise its level (up to 3)</li>
+<li>M: homing missiles. 1UP: one extra ship</li>
+</ul>
+<h2>Bosses</h2>
+<p>A boss core takes damage only while it is open. A level 3 lance can pry it open.</p>
+<h2>Losing a ship</h2>
+<p>You start with 3 ships and come back on the spot. When you run out, you can retry from the same stage. Once you reach a stage, you can start from it at any time.</p>
+<h2>Ads and purchase</h2>
+<p>A full-screen ad appears now and then between stages, never while flying. "Remove ads" under Other in Settings is a one-time purchase that removes them for good. On a new device, use "Restore purchase" with the same Google account.</p>
+<p>Questions: <a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+</div>
+<!-- lang-switch --><script>(function(){if(location.hash)return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^ja/i.test(l))return;var e=document.getElementById("en");if(!e)return;e.scrollIntoView();history.replaceState(null,"","#en");addEventListener("load",function(){if(location.hash==="#en")e.scrollIntoView();});})();</script><!-- /lang-switch -->
+</body>
+</html>
