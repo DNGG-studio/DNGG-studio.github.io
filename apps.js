@@ -252,6 +252,15 @@
       }
     },
     {
+      id: 'orbit-lancer', category: 'game', icon: true, manual: true,
+      shots: [['1', '軌道クレーンとの戦い', 'The Orbital Crane'], ['2', '小惑星帯', 'Asteroid Belt'], ['3', '嵐の海', 'Storm Sea'], ['4', '地底都市の守護像', 'Guardian of the Sunken City']], enShots: true,
+      name: { ja: 'オービットランサー', en: 'ORBIT LANCER' },
+      desc: {
+        ja: 'スマホを傾けて奥へ飛び込む 3D シューティング。相棒の玉で守り、ためた光の槍で貫く。6 つの面と声つきの物語。',
+        en: 'Tilt to fly into the screen in this 3D shooter. Shield with your orb, charge the lance and pierce the enemy.'
+      }
+    },
+    {
       id: 'tilt-drift', category: 'game', icon: true, manual: true,
       shots: [['1', '坂の街と路面電車', 'Tram town'], ['2', '大ジャンプ', 'Big jump'], ['3', '火山のコース', 'Volcano course'], ['4', '旗取りバトル', 'Flag Battle']], enShots: true,
       name: { ja: 'ジャイロカート', en: 'GYRO KART' },
