@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方 - 高速ファイル同期（Fast File Sync）</title>
+<meta name="description" content="高速ファイル同期（Fast File Sync）の使い方。スマホの写真やファイルを PC・NAS にコピー・移動・ミラーする手順、日付のフォルダ分け、自動の同期。">
+<link rel="icon" href="images/icon.png">
+<style>
+body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.7;color:#222}
+h1{font-size:1.4em}
+h2{font-size:1.15em;margin-top:2.2em;padding-bottom:.2em;border-bottom:1px solid #ddd}
+h3{font-size:1em;margin-top:1.5em}
+img{max-width:100%;height:auto}
+.toc{background:#eaf2fd;border-radius:8px;padding:12px 16px 12px 36px}
+.note{font-size:.9em;color:#555}
+.tip{background:#eaf2fd;border-left:4px solid #1f4fd1;padding:8px 12px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:.95em}
+th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#eaf2fd}
+ol li,ul li{margin:.2em 0}
+.figs{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 4px}
+figure{margin:0;width:250px;max-width:100%}
+figure img{display:block;width:100%;border:1px solid #ddd;border-radius:10px}
+figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
+.n{display:inline-block;min-width:1.35em;height:1.35em;line-height:1.35em;border-radius:50%;background:#e53935;color:#fff;font-size:.8em;font-weight:bold;text-align:center;margin-right:2px}
+td:first-child,th:first-child{min-width:5.2em}
+</style>
+</head>
+<body>
+<!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
+<p><a href="./">紹介ページへ戻る</a></p>
+<h1>高速ファイル同期の使い方</h1>
+<p class="note">バージョン 0.1.0 の画面に合わせています（2026年12月30日）。画像の写真・サーバーの名前・アドレスは見本です。</p>
+<ol class="toc">
+<li><a href="#start">はじめに</a></li>
+<li><a href="#make">タスクを作る（写真を NAS に残す例）</a></li>
+<li><a href="#date">写真を日付のフォルダに分ける</a></li>
+<li><a href="#mode">方式：コピー・移動・ミラー・アーカイブ</a></li>
+<li><a href="#test">消える前に確かめる（お試し）</a></li>
+<li><a href="#auto">決まった時刻に自動で同期する</a></li>
+<li><a href="#files">写すファイルを選ぶ</a></li>
+<li><a href="#speed">もっと速く送る</a></li>
+<li><a href="#history">結果を見る</a></li>
+<li><a href="#more">タスクの複製・並べ替え・ZIP</a></li>
+<li><a href="#settings">設定</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+
+<h2 id="start">はじめに</h2>
+<p>「高速ファイル同期」は、スマホのフォルダと、家の PC・NAS の共有フォルダなどの間で、ファイルをコピー・移動・同期するアプリです。「どこから・どこへ・どうやって」を 1 組にしたものを<strong>タスク</strong>と呼びます。一度作れば、次からはボタン 1 つで動きます。</p><p>用意するもの：</p><ul>
+<li>共有フォルダのある PC か NAS（SMB2 か SMB3 に対応したもの。最近の Windows や NAS は対応しています）</li>
+<li>その共有フォルダを開ける<strong>ユーザー名とパスワード</strong></li>
+<li>スマホを、PC・NAS と同じ家の Wi-Fi につないでおく</li>
+</ul><p>はじめて開くと、通知の許可を聞かれます。同期の進み具合と結果を知らせるために使います。「許可しない」を選んでも同期はできます。</p>
+
+<h2 id="make">タスクを作る（写真を NAS に残す例）</h2>
+<h3>1. 近い使い方を選ぶ</h3><ol>
+<li><span class="n">1</span> 「写真と動画を PC・NAS に残す」を押します。初めの設定が入ります</li>
+<li>次の画面で、<span class="n">1</span> 「元（どこから）」と <span class="n">2</span> 「先（どこへ）」を順に決めます</li>
+</ol><div class="figs">
+<figure><img src="images/manual/start.jpg" width="540" height="1162" loading="lazy" alt="「写真と動画を PC・NAS に残す」を押す"><figcaption><span class="n">1</span> 「写真と動画を PC・NAS に残す」を押す</figcaption></figure>
+<figure><img src="images/manual/task.jpg" width="540" height="1162" loading="lazy" alt="「元（どこから）」、「先（どこへ）」を決めて、最後に 「保存」"><figcaption><span class="n">1</span> 「元（どこから）」、<span class="n">2</span> 「先（どこへ）」を決めて、最後に <span class="n">3</span> 「保存」</figcaption></figure>
+</div><p>2 つ目からは、タスクの画面の「追加」を押すと同じ画面が出ます。</p><h3>2. 元のフォルダを選ぶ</h3><ol>
+<li>「元（どこから）」を押し、「端末のフォルダ・SD・USB」が選ばれているのを確かめて「フォルダを選ぶ」を押します</li>
+<li>写したいフォルダを開き、下の「このフォルダを使用」を押します。カメラの写真は、ふつう DCIM の中の Camera にあります</li>
+<li>「許可」を押し、アプリに戻ったら「決定」を押します</li>
+</ol><div class="figs">
+<figure><img src="images/manual/source.jpg" width="540" height="1162" loading="lazy" alt=" 端末のフォルダを選び、「フォルダを選ぶ」"><figcaption><span class="n">1</span>  端末のフォルダを選び、<span class="n">2</span> 「フォルダを選ぶ」</figcaption></figure>
+<figure><img src="images/manual/pick-folder.jpg" width="540" height="1162" loading="lazy" alt="フォルダを開いて 「このフォルダを使用」"><figcaption>フォルダを開いて <span class="n">1</span> 「このフォルダを使用」</figcaption></figure>
+<figure><img src="images/manual/pick-allow.jpg" width="540" height="1162" loading="lazy" alt="「許可」を押す"><figcaption><span class="n">1</span> 「許可」を押す</figcaption></figure>
+</div><p class="tip">アプリが読み書きできるのは、ここで選んだフォルダの中だけです。一番上の場所や Download は、Android の決まりで選べません。</p><h3>3. 先の PC・NAS につなぐ</h3><ol>
+<li>「先（どこへ）」を押し、「共有フォルダ（PC・NAS）」を選びます</li>
+<li>「サーバーを探す」を押し、出てきた一覧から自分の PC・NAS を選びます。出ないときは、名前か IP アドレスを自分で入れます</li>
+<li>「ユーザー名」と「パスワード」を入れます</li>
+<li>「つないで共有を選ぶ」を押し、一覧から共有フォルダを選びます</li>
+<li>「つながるか試す」を押し、「つながりました」と出れば準備完了です</li>
+</ol><div class="figs">
+<figure><img src="images/manual/server.jpg" width="540" height="1162" loading="lazy" alt="「サーバーを探す」、 ユーザー名とパスワード、「つないで共有を選ぶ」"><figcaption><span class="n">1</span> 「サーバーを探す」、<span class="n">2</span>  ユーザー名とパスワード、<span class="n">3</span> 「つないで共有を選ぶ」</figcaption></figure>
+<figure><img src="images/manual/scan.jpg" width="540" height="1162" loading="lazy" alt=" 自分の PC・NAS を選ぶ"><figcaption><span class="n">1</span>  自分の PC・NAS を選ぶ</figcaption></figure>
+<figure><img src="images/manual/shares.jpg" width="540" height="1162" loading="lazy" alt=" 使う共有フォルダを選ぶ"><figcaption><span class="n">1</span>  使う共有フォルダを選ぶ</figcaption></figure>
+<figure><img src="images/manual/test.jpg" width="540" height="1162" loading="lazy" alt="「つながるか試す」を押すと、 結果がすぐ下に出る"><figcaption><span class="n">1</span> 「つながるか試す」を押すと、<span class="n">2</span>  結果がすぐ下に出る</figcaption></figure>
+</div><p class="tip">「通信の暗号化を必須にする」は、オンのままをおすすめします。相手が暗号化（SMB3）に対応していないときだけオフにし、家の中のネットワークだけで使ってください。</p><h3>4. 保存して同期する</h3><ol>
+<li>「決定」を押して戻り、「保存」を押します</li>
+<li>タスクの一覧で「同期」を押すと始まります</li>
+</ol><div class="figs">
+<figure><img src="images/manual/task-done.jpg" width="540" height="1162" loading="lazy" alt="元と先が入ったら 「保存」"><figcaption>元と先が入ったら <span class="n">1</span> 「保存」</figcaption></figure>
+<figure><img src="images/manual/home.jpg" width="540" height="1162" loading="lazy" alt="「まとめて同期」、 このタスクだけ「同期」、 複製・削除・並べ替え"><figcaption><span class="n">1</span> 「まとめて同期」、<span class="n">2</span>  このタスクだけ「同期」、<span class="n">3</span>  複製・削除・並べ替え</figcaption></figure>
+<figure><img src="images/manual/syncing.jpg" width="540" height="1162" loading="lazy" alt=" 転送の速さと進んだ量、「止める」"><figcaption><span class="n">1</span>  転送の速さと進んだ量、<span class="n">2</span> 「止める」</figcaption></figure>
+</div><p>同期の間は、画面を閉じても続きます。2 回目からは、増えたファイルと変わったファイルだけを送ります。</p>
+
+<h2 id="date">写真を日付のフォルダに分ける</h2>
+<ol>
+<li>「先（どこへ）」の画面で、<span class="n">1</span> 「さらに日付でフォルダを分ける」をオンにします</li>
+<li><span class="n">2</span> 「日付フォルダ設定」を押します</li>
+<li>「パターンから選ぶ」から好きな形を押します。上の「できるフォルダのイメージ」で、どう分かれるかを確かめられます</li>
+<li>「決定」を押します</li>
+</ol><div class="figs">
+<figure><img src="images/manual/dated.jpg" width="540" height="1162" loading="lazy" alt=" オンにして、「日付フォルダ設定」"><figcaption><span class="n">1</span>  オンにして、<span class="n">2</span> 「日付フォルダ設定」</figcaption></figure>
+<figure><img src="images/manual/date-pattern.jpg" width="540" height="1162" loading="lazy" alt=" 形を選ぶと、 できるフォルダがすぐ変わる"><figcaption><span class="n">1</span>  形を選ぶと、<span class="n">2</span>  できるフォルダがすぐ変わる</figcaption></figure>
+<figure><img src="images/manual/date-build.jpg" width="540" height="1162" loading="lazy" alt="自分で作るときは  部品を押した順に足し、 つなぎ方を選ぶ"><figcaption>自分で作るときは <span class="n">1</span>  部品を押した順に足し、<span class="n">2</span>  つなぎ方を選ぶ</figcaption></figure>
+</div><p>「撮影した日付で分ける」がオンなら、写真と動画は<strong>撮影した日</strong>のフォルダに入ります。撮影日の記録がないものは、ファイルの更新日で分けます。オフにすると、同期した日のフォルダに入ります。ミラーでは撮影日で分けられません。</p>
+
+<h2 id="mode">方式：コピー・移動・ミラー・アーカイブ</h2>
+<p>タスクの設定の「方式」で選びます。</p><table>
+<tr><th>方式</th><th>先（写す先）</th><th>元（スマホ側など）</th><th>向いている使い方</th></tr>
+<tr><td>コピー</td><td>新しいファイルと変わったファイルが増える</td><td>そのまま残る</td><td>写真や書類の控えを取る</td></tr>
+<tr><td>移動</td><td>ファイルが増える</td><td><strong>消える</strong>（先の中身が同じと確かめてから）</td><td>スマホの空きを増やす</td></tr>
+<tr><td>ミラー</td><td>元と同じになる。<strong>元にないファイルは消える</strong></td><td>そのまま残る</td><td>いつも同じ中身にそろえる</td></tr>
+<tr><td>アーカイブ</td><td>撮影日の古い写真と動画が増える</td><td>移した分は<strong>消える</strong></td><td>古い写真だけを NAS に移す</td></tr>
+</table><div class="figs">
+<figure><img src="images/manual/mode.jpg" width="540" height="1162" loading="lazy" alt="方式を選んで「決定」"><figcaption>方式を選んで「決定」</figcaption></figure>
+</div><p class="tip">どの方式も、元から先への一方向です。両方の変更を合わせる「双方向の同期」はありません。NAS からスマホへ写したいときは、タスクの設定の「元と先を入れ替える」を使います。</p>
+
+<h2 id="test">消える前に確かめる（お試し）</h2>
+<p>ミラーと移動は、ファイルを消すことがあります。初めは「お試し」で、何が起きるかを確かめてください。</p><ol>
+<li>タスクを押して設定を開き、一番下の「お試しにする」をオンにして「保存」を押します</li>
+<li>一覧で「同期」を押します。書き込みも削除もされません</li>
+<li>「履歴」で、コピー・移動・削除される予定のファイルを確かめます</li>
+<li>よければ「お試しにする」をオフに戻します</li>
+</ol><div class="figs">
+<figure><img src="images/manual/test-mode.jpg" width="540" height="1162" loading="lazy" alt="「お試しにする」をオンにして 「保存」"><figcaption><span class="n">1</span> 「お試しにする」をオンにして <span class="n">2</span> 「保存」</figcaption></figure>
+<figure><img src="images/manual/test-log.jpg" width="540" height="1162" loading="lazy" alt="履歴に、起きるはずのことが並ぶ"><figcaption>履歴に、起きるはずのことが並ぶ</figcaption></figure>
+</div><p>ほかにも、次のときは先のファイルを消しません：元のフォルダが空のとき、一覧を読むのに失敗したとき。</p>
+
+<h2 id="auto">決まった時刻に自動で同期する</h2>
+<ol>
+<li>下の「予定」を開き、「新しい予定」を押します</li>
+<li><span class="n">1</span>  くり返し（毎時・毎日・毎週・毎月）と、<span class="n">2</span>  時刻を選びます</li>
+<li><span class="n">3</span>  動かすタスクを選びます。選ばなければ、「まとめて同期」に含めたタスクを全部動かします</li>
+<li><span class="n">4</span> 「保存」を押します</li>
+</ol><div class="figs">
+<figure><img src="images/manual/plan.jpg" width="540" height="1162" loading="lazy" alt=" くり返し、 時刻、 動かすタスク、「保存」"><figcaption><span class="n">1</span>  くり返し、<span class="n">2</span>  時刻、<span class="n">3</span>  動かすタスク、<span class="n">4</span> 「保存」</figcaption></figure>
+<figure><img src="images/manual/conditions.jpg" width="540" height="1162" loading="lazy" alt="タスクの設定の「始める条件」"><figcaption>タスクの設定の「始める条件」</figcaption></figure>
+</div><p>「始める条件」では、Wi-Fi のときだけ・充電中だけなどを決められます。端末の省電力で、始まりが遅れることがあります。</p>
+
+<h2 id="files">写すファイルを選ぶ</h2>
+<p>タスクの設定の「選ぶファイル」で、画像・動画・音楽だけに絞れます。何も選ばなければ、すべてのファイルを扱います。名前（例：*.pdf）・フォルダ・大きさ・更新日でも絞れます。</p><div class="figs">
+<figure><img src="images/manual/files.jpg" width="540" height="1162" loading="lazy" alt="種類を押して選び、細かい条件は下の欄を開く"><figcaption>種類を押して選び、細かい条件は下の欄を開く</figcaption></figure>
+</div>
+
+<h2 id="speed">もっと速く送る</h2>
+<p>NAS によって、いちばん速い送り方が違います。はじめに一度測っておくと、合う値が自動で入ります。</p><ol>
+<li>「先（どこへ）」の画面の一番下の「この NAS の速さを測る」を押します</li>
+<li><span class="n">1</span> 「測る」を押します。見本を約 360 MB 送るので、数分かかることがあります。見本は最後に消します</li>
+</ol><div class="figs">
+<figure><img src="images/manual/speed.jpg" width="540" height="1162" loading="lazy" alt="「測る」を押して待つ"><figcaption><span class="n">1</span> 「測る」を押して待つ</figcaption></figure>
+</div><p>速さは、Wi-Fi の電波と NAS の性能でも大きく変わります。遅いときは、Wi-Fi の親機の近くで、5 GHz の Wi-Fi につないで試してください。</p>
+
+<h2 id="history">結果を見る</h2>
+<ol>
+<li>下の「履歴」を開き、見たい回を押します</li>
+<li>コピー・移動・削除などの数と、ファイルごとの結果が出ます</li>
+<li><span class="n">1</span>  右上のボタンで、記録を文字で渡せます</li>
+</ol><div class="figs">
+<figure><img src="images/manual/history.jpg" width="540" height="1162" loading="lazy" alt=" 見たい回を押す"><figcaption><span class="n">1</span>  見たい回を押す</figcaption></figure>
+<figure><img src="images/manual/history-detail.jpg" width="540" height="1162" loading="lazy" alt="数とファイルの一覧。 文字で共有"><figcaption>数とファイルの一覧。<span class="n">1</span>  文字で共有</figcaption></figure>
+</div><p>文字で共有する記録には、ファイルとフォルダの名前が入っています。渡す相手を確かめてください。</p>
+
+<h2 id="more">タスクの複製・並べ替え・ZIP</h2>
+<h3>複製・削除・並べ替え</h3><p>タスクの右上の <span class="n">1</span> 「⋮」から、<span class="n">2</span> 「複製」や削除ができます。タスクを長押しして上下に動かすと、並べ替えられます。</p><div class="figs">
+<figure><img src="images/manual/menu.jpg" width="540" height="1162" loading="lazy" alt="「⋮」を押して 「複製」"><figcaption><span class="n">1</span> 「⋮」を押して <span class="n">2</span> 「複製」</figcaption></figure>
+</div><h3>ZIP にまとめる</h3><p>「追加」から「フォルダを ZIP で控える」を選ぶと、パスワード付きの 1 つのファイルにまとめられます。中身は AES-256 で暗号化しますが、<strong>ファイルの名前は暗号化されません</strong>。</p>
+
+<h2 id="settings">設定</h2>
+<div class="figs">
+<figure><img src="images/manual/settings-1.jpg" width="540" height="1162" loading="lazy" alt="上のほう"><figcaption>上のほう</figcaption></figure>
+<figure><img src="images/manual/settings-2.jpg" width="540" height="1162" loading="lazy" alt="下のほう。 このページ、 プライバシーポリシー"><figcaption>下のほう。<span class="n">1</span>  このページ、<span class="n">2</span>  プライバシーポリシー</figcaption></figure>
+<figure><img src="images/manual/backup.jpg" width="540" height="1162" loading="lazy" alt="設定の書き出しと読み込み"><figcaption>設定の書き出しと読み込み</figcaption></figure>
+</div><table>
+<tr><th>項目</th><th>できること</th></tr>
+<tr><td>画面のモード</td><td>通常モードとダークモードの切り替え</td></tr>
+<tr><td>言語</td><td>日本語・英語の切り替え</td></tr>
+<tr><td>終わったときのお知らせ</td><td>いつも・うまくいかなかったときだけ・出さない</td></tr>
+<tr><td>アプリを開くときに、端末の画面ロックで確かめる</td><td>ほかの人に開かれないようにする</td></tr>
+<tr><td>ほかのアプリからの開始を許す</td><td>Tasker などから、合言葉を付けて同期を始める。ふつうはオフのまま</td></tr>
+<tr><td>設定の書き出しと読み込み</td><td>機種変更のときなどに、タスクを移す。ファイルは必ずパスワード（8 文字以上）で暗号化</td></tr>
+<tr><td>ホーム画面にショートカットを置く</td><td>ホーム画面から「まとめて同期」を始める</td></tr>
+</table>
+
+<h2 id="faq">よくある質問</h2>
+<h3>「サーバーを探す」で出てきません</h3><p>スマホが PC・NAS と同じ Wi-Fi につながっているか確かめてください。来客用（ゲスト）の Wi-Fi では見つかりません。PC は、共有フォルダの設定と、ネットワークの種類が「プライベート」になっているかも確かめてください。IP アドレスを自分で入れてもつながります。</p><h3>「ログインできません」と出ます</h3><p>NAS なら NAS のユーザー名とパスワード、Windows ならその PC のユーザー名とパスワードを入れます。Windows の PIN は使えません。</p><h3>「相手が暗号化（SMB3）に対応していない…」と出ます</h3><p>NAS の設定で SMB3 を使えるようにしてください。対応していない古い機器なら「通信の暗号化を必須にする」をオフにするとつながることがあります。安全のため、とても古い方式（SMB1）には対応していません。</p><h3>ファイルが運営者に送られることはありますか？</h3><p>ありません。ファイルは、利用者が設定した先にだけ送ります。パスワードを含む設定は、暗号化してスマホの中だけに保存します。</p><h3>アプリを消すとどうなりますか？</h3><p>タスク・予定・履歴はすべて消えます。写したファイルは、そのまま残ります。残したいときは、先に設定を書き出してください。</p><h3>データの扱いを詳しく知りたい</h3><p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>お問い合わせ</h2>
+<p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
+<p class="note">Windows は Microsoft グループの企業の商標です。Android は Google LLC の商標です。Tasker など、そのほかの名前も各社・各作者のものです。本アプリは、これらの会社や作者とは関係ありません。</p>
+<p><a href="./">紹介ページへ戻る</a></p>
+
+<section class="dngg-apps" data-mode="others" data-current="fast-file-sync" data-lang="ja">
+<p><a href="../">DNGG-studio のアプリ一覧</a></p>
+</section>
+<script src="../apps.js" defer></script>
+</body>
+</html>
