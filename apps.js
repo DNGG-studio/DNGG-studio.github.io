@@ -270,6 +270,15 @@
       }
     },
     {
+      id: 'strike-rescue', category: 'game', icon: true, manual: true,
+      shots: [['1', '投げる前のボウリングの画面', 'Getting ready to bowl'], ['2', '会心の一投でピンが吹きとぶ', 'A perfect throw'], ['3', 'もえるビルの救助', 'Burning Building'], ['6', '巨大ロボとの対決', 'Giant Robot']], enShots: true,
+      name: { ja: 'ストライク・レスキュー', en: 'STRIKE RESCUE' },
+      desc: {
+        ja: '指の一振りで投げるボウリング。同じ投げ方で人を助ける救助モードも。',
+        en: 'Swipe bowling, plus rescue missions that use the very same throw.'
+      }
+    },
+    {
       id: 'colonia', category: 'game', icon: true, manual: true,
       shots: [['1', '行列と餌', 'Trails and food'], ['2', '巣の断面', 'Nest cross-section'], ['3', '庭のマップ', 'Garden map'], ['4', 'タイトル', 'Title']], enShots: true,
       name: { ja: 'コロニア', en: 'Colonia' },
