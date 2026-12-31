@@ -153,6 +153,15 @@
       }
     },
     {
+      id: 'machigai', category: 'game', icon: true, manual: true,
+      shots: [['1', 'まちがいを見つける', 'Find the differences'], ['2', '絵をえらぶ', 'Pick a picture'], ['3', 'ヒント', 'Hints'], ['5', 'ぜんぶ見つけた', 'All found']], enShots: false,
+      name: { ja: '絵本のまちがい探し', en: 'Picture Book Spot the Difference' },
+      desc: {
+        ja: '昔話の絵をくらべて、ちがう所を見つけるまちがい探し。30問が無料。ヒントは何回でも、広告なし。',
+        en: 'Spot the difference in picture-book scenes. 30 free puzzles. No ads.'
+      }
+    },
+    {
       id: 'silhouette-slide', category: 'game', icon: true, manual: true,
       shots: [['1', 'タイトル', 'Title'], ['2', '板を滑らせて影をそろえる', 'Slide boards to match the shadow'], ['3', '影がそろった', 'Shadow complete'], ['4', '面を選ぶ', 'Levels']], enShots: true,
       name: { ja: '影絵スライド', en: 'Shadow Slide' },
