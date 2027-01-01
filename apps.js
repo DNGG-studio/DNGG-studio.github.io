@@ -324,6 +324,15 @@
       }
     },
     {
+      id: 'seiza', category: 'study', icon: true, manual: true,
+      shots: [['1', '向けた方向の星空', 'The sky where you point'], ['2', '矢印で惑星を探す', 'Arrow guide to planets'], ['3', '星座の神話と科学', 'Myths and science'], ['4', '惑星と衛星の写真', 'Planets and moons']], enShots: true,
+      name: { ja: '星座と科学と神話の図鑑', en: 'Stars, Science & Myths' },
+      desc: {
+        ja: 'スマホを空に向けると星座がわかる。88 星座の神話と科学、惑星の写真、星のクイズつき。',
+        en: 'Point your phone at the sky to find constellations. Myths, science, planets and quizzes.'
+      }
+    },
+    {
       id: 'quiz-zukan', category: 'study', icon: true, manual: true,
       shots: [['1', '13のジャンル', '13 genres'], ['2', '4択の問題', 'Four-choice question'], ['3', '答えの根拠と説明', 'Answer with explanation'], ['6', '図鑑', 'Card collection']], enShots: false,
       name: { ja: 'なるほど！クイズ大図鑑', en: 'Quiz Zukan' },
