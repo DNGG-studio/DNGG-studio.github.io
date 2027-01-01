@@ -11,7 +11,7 @@
 <!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="#en" lang="en">English ↓</a></nav><!-- /lang-switch -->
 <p><a href="./">しゃべる時計</a></p>
 <h1>しゃべる時計 プライバシーポリシー</h1>
-<p>制定日：2026年11月19日<br>改定日：2026年11月24日（確認つきリマインダーを追加）<br>改定日：2026年11月25日（天気・直近の予定を追加）<br>改定日：2026年11月27日（バージョン 1.1.0 からの広告を追加）</p>
+<p>制定日：2026年11月19日<br>改定日：2026年11月24日（確認つきリマインダーを追加）<br>改定日：2026年11月25日（天気・直近の予定を追加）<br>改定日：2026年11月27日（バージョン 1.1.0 からの広告を追加）<br>改定日：2027年1月1日（世界の都市の天気を追加）</p>
 <p>DNGG-studio（以下「運営者」）は、Android アプリ「しゃべる時計」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。本アプリは時刻を表示し、時報やお知らせを声で知らせ、利用者が望むときは Google カレンダーの今日の予定を読み上げる時計のアプリです。<strong>運営者はサーバーを持たず、利用者の情報を運営者のもとに集めることはありません。</strong></p>
 
 <h2>1. Google アカウントから受け取る情報と使い方</h2>
@@ -36,7 +36,7 @@
 <h2>3. 端末の中に保存する情報</h2>
 <p>次の情報を利用者の端末の中だけに保存します。本アプリの外へ自動で送信されることはなく、アプリを削除すると消えます。</p>
 <ul>
-<li>設定（時報の時間帯・間隔・曜日、着せ替え、文字盤、時刻の大きさ、声の速さと高さ・種類、あいさつ、充電中だけしゃべる、表示、言語、予定を読む時刻、確認つきリマインダーのくり返しの回数と間隔、天気の場所、天気と予定の欄の配置）と、読み込んだ天気予報</li>
+<li>設定（時報の時間帯・間隔・曜日、着せ替え、文字盤、時刻の大きさ、声の速さと高さ・種類、あいさつ、充電中だけしゃべる、表示、言語、予定を読む時刻、確認つきリマインダーのくり返しの回数と間隔、天気の場所（日本の地域、または選んだ都市の名前と緯度・経度）、天気と予定の欄の配置）と、読み込んだ天気予報</li>
 <li>お知らせの一覧（時刻・曜日・読み上げる文と声の種類、または利用者が選んだ音声ファイルの場所と名前）</li>
 <li>確認つきリマインダーの一覧（名前・時刻・曜日）と、まだ「済んだ」を押していないリマインダーの時刻</li>
 <li>つないだ Google アカウントのメールアドレス</li>
@@ -68,6 +68,8 @@
 <tr><td>Google（Google Calendar API・Google Play 開発者サービス）</td><td>1. の情報を受け取るための要求と、ログインのための情報（Google カレンダーをつないだときだけ）</td><td>今日の予定を読むため。Google での扱いは <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>に従います</td></tr>
 <tr><td>Unsplash（images.unsplash.com）</td><td>選んだ写真の URL（写真の ID と大きさ）。通信のしくみ上、端末の IP アドレスなどが送信先に伝わります</td><td>写真の着せ替えを選んだときに、その写真をダウンロードするため。アカウントは使わず、利用者の情報は送りません。Unsplash での扱いは <a href="https://unsplash.com/privacy">Unsplash のプライバシーポリシー</a>に従います</td></tr>
 <tr><td>気象庁（www.jma.go.jp）</td><td>利用者が選んだ地域の番号。通信のしくみ上、端末の IP アドレスなどが送信先に伝わります</td><td>天気を出す設定にしたときに、天気予報を読むため。位置情報・アカウントは使わず、ほかの情報は送りません</td></tr>
+<tr><td><a href="https://docs.api.met.no/doc/TermsOfService">MET Norway</a>（ノルウェー気象研究所。api.met.no）</td><td>利用者が選んだ世界の都市の緯度・経度（小数 2 桁に丸めたもの）と、本アプリの名前・バージョン。通信のしくみ上、端末の IP アドレスなどが送信先に伝わります</td><td>世界の都市の天気を出す設定にしたときに、天気予報を読むため。端末の位置情報は使いません</td></tr>
+<tr><td>端末の地名検索（多くの端末では Google）</td><td>利用者が入力した都市の名前と、言語</td><td>天気の都市を探すため（「探す」を押したときだけ）</td></tr>
 </table>
 <p>時刻・予定・お知らせの文の読み上げには、端末に入っているテキスト読み上げ（Android の TextToSpeech）を使います。読み上げの処理は、利用者が端末で選んでいる読み上げエンジンが行い、その扱いはエンジンを提供する会社のポリシーに従います。</p>
 
@@ -97,7 +99,7 @@
 <!-- lang-switch --><nav class="lang-switch" id="en" aria-label="Language"><a href="#lang-top" lang="ja">日本語 ↑</a><span lang="en" aria-current="true">English</span></nav><!-- /lang-switch -->
 <div lang="en">
 <h1>Talking Clock Privacy Policy</h1>
-<p>Effective: November 19, 2026<br>Updated: November 24, 2026 (added check-off reminders)<br>Updated: November 25, 2026 (added weather and upcoming events)<br>Updated: November 27, 2026 (added ads from version 1.1.0)</p>
+<p>Effective: November 19, 2026<br>Updated: November 24, 2026 (added check-off reminders)<br>Updated: November 25, 2026 (added weather and upcoming events)<br>Updated: November 27, 2026 (added ads from version 1.1.0)<br>Updated: January 1, 2027 (added weather for cities worldwide)</p>
 <p>This policy explains how DNGG-studio ("we") handles your information in the Android app "Talking Clock" ("the app"). The app shows the time, announces the time and your custom alerts out loud, and, if you choose, reads today's events from your Google Calendar. <strong>We run no servers, and we never collect your information.</strong></p>
 
 <h2>1. Information from your Google Account and how we use it</h2>
@@ -122,7 +124,7 @@
 <h2>3. Information stored on your device</h2>
 <p>The following is stored only on your device. It is never sent anywhere automatically and is deleted when you uninstall the app.</p>
 <ul>
-<li>Settings (chime hours, interval and days, theme, clock face, clock size, voice speed, pitch and type, greeting, speak only while charging, display, language, time to read events, check-off reminder repeat count and interval, weather location, place and size of the weather and events panels) and the downloaded forecast</li>
+<li>Settings (chime hours, interval and days, theme, clock face, clock size, voice speed, pitch and type, greeting, speak only while charging, display, language, time to read events, check-off reminder repeat count and interval, weather location (a region in Japan, or the name and coordinates of the city you chose), place and size of the weather and events panels) and the downloaded forecast</li>
 <li>Your alerts (time, days, the text to read and its voice, or the location and name of the audio file you chose)</li>
 <li>Your check-off reminders (name, time and days) and the times of reminders not yet marked as done</li>
 <li>The email address of the connected Google Account</li>
@@ -154,6 +156,8 @@
 <tr><td>Google (Google Calendar API, Google Play services)</td><td>Requests for the information in section 1, and sign-in information (only when you connect Google Calendar)</td><td>To read today's events. Google handles it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
 <tr><td>Unsplash (images.unsplash.com)</td><td>The URL of the chosen photo (photo ID and size). As with any connection, your device's IP address and similar information reach the server</td><td>To download the photo when you choose a photo theme. No account is used and none of your information is sent. Unsplash handles it under the <a href="https://unsplash.com/privacy">Unsplash Privacy Policy</a></td></tr>
 <tr><td>Japan Meteorological Agency (www.jma.go.jp)</td><td>The code of the area you chose. As with any connection, your device's IP address and similar information reach the server</td><td>To read the weather forecast when you turn weather on. No location data or account is used and nothing else is sent</td></tr>
+<tr><td><a href="https://docs.api.met.no/doc/TermsOfService">MET Norway</a> (Norwegian Meteorological Institute, api.met.no)</td><td>The coordinates of the city you chose, rounded to two decimals, and the app's name and version. As with any connection, your device's IP address and similar information reach the server</td><td>To read the forecast when you show the weather of a city outside Japan. Your device's location is not used</td></tr>
+<tr><td>Your device's place search (Google on most devices)</td><td>The city name you typed and the language</td><td>To find the city for the weather (only when you tap Search)</td></tr>
 </table>
 <p>The time, events and alert text are read out with your device's text-to-speech (Android TextToSpeech). Speech is produced by the text-to-speech engine selected on your device, under the policy of the company that provides it.</p>
 
