@@ -18,7 +18,7 @@
 (function () {
   var APPS = [
     {
-      id: 'calendar-plus', category: 'tool', icon: true, manual: true, play: 'jp.dngg.calendarplus',
+      id: 'calendar-plus', video: 'dm8i9lDrosg', category: 'tool', icon: true, manual: true, play: 'jp.dngg.calendarplus',
       shots: [['1', '天気が予定の横に並ぶ 3 週の表示', '3-week view with weather'], ['3', '画像と添付ファイルの付いた予定', 'Event with images and files'], ['4', 'やることと予定のウィジェット', 'Widget with to-dos'], ['5', '天気の詳しい予報', 'Detailed forecast']], enShots: false,
       name: { ja: 'カレンダープラスα', en: 'Calendar Plus α' },
       desc: {
@@ -144,7 +144,7 @@
       }
     },
     {
-      id: 'closed-test', category: 'tool', icon: true, manual: true, privacy: 'https://dngg-closed-test.web.app/privacy',
+      id: 'closed-test', video: 'E6fRc964uB8', category: 'tool', icon: true, manual: true, privacy: 'https://dngg-closed-test.web.app/privacy',
       shots: [['1', 'アプリの最初の画面', 'First screen'], ['2', '不具合のレポートの見本', 'Sample issue report'], ['3', '14 日間の進み具合', 'Progress over the 14 days'], ['5', '申請の回答のたたき台', 'Draft answers for the application']], enShots: true,
       name: { ja: 'クローズドテスト代行', en: 'Closed Test by DNGG STUDIO' },
       desc: {
@@ -180,7 +180,7 @@
       }
     },
     {
-      id: 'biribiri-course', category: 'game', icon: true, manual: true, play: 'jp.dngg.biribiri',
+      id: 'biribiri-course', video: 'FYNiXVxoVFk', category: 'game', icon: true, manual: true, play: 'jp.dngg.biribiri',
       shots: [['1', '鉄に触れずに運べ', 'Don\'t touch the metal'], ['2', '道が下をくぐる立体交差', 'Paths that pass under themselves'], ['3', '動く仕掛け', 'Moving traps'], ['4', '2 つの遊び方', 'Two ways to play']], enShots: true,
       name: { ja: '電流ハラハライライラ棒', en: 'Buzz Path' },
       desc: {
@@ -198,7 +198,7 @@
       }
     },
     {
-      id: 'dice-roguelike-5min', category: 'game', icon: true, manual: true,
+      id: 'dice-roguelike-5min', video: '5x8azlnHcc0', category: 'game', icon: true, manual: true,
       shots: [['1', '役を作って攻撃', 'Strike with combos'], ['2', '次の敵を選ぶ道', 'Choose your path'], ['3', 'サイコロの面を書き換える', 'Rewrite your dice'], ['4', '8 戦目の賽の魔王', 'The Dice Overlord']], enShots: true,
       name: { ja: 'ダイス・ローグ5', en: 'Dice Rogue 5' },
       desc: {
@@ -216,7 +216,7 @@
       }
     },
     {
-      id: 'flick-fishing', category: 'game', icon: true, manual: true,
+      id: 'flick-fishing', video: 'uoRGyqNHf_M', category: 'game', icon: true, manual: true,
       shots: [['1', 'フリックで打って巻く', 'Flick-type to reel in'], ['2', '魚が休んだら一気に', 'Reel when the fish rests'], ['3', '30 種類の魚', '30 kinds of fish'], ['4', '5 つの釣り場で大会', 'Contests at 5 spots']], enShots: true,
       name: { ja: 'フリックつり', en: 'Flick Fishing' },
       desc: {
@@ -297,7 +297,7 @@
       }
     },
     {
-      id: 'colonia', category: 'game', icon: true, manual: true,
+      id: 'colonia', video: 'hxYDDNB9WS8', category: 'game', icon: true, manual: true,
       shots: [['1', '行列と餌', 'Trails and food'], ['2', '巣の断面', 'Nest cross-section'], ['3', '庭のマップ', 'Garden map'], ['4', 'タイトル', 'Title']], enShots: true,
       name: { ja: 'コロニア', en: 'Colonia' },
       desc: {
@@ -315,7 +315,7 @@
       }
     },
     {
-      id: 'flick-spell', category: 'game', icon: true, manual: true,
+      id: 'flick-spell', video: '3zPA0pmmj24', category: 'game', icon: true, manual: true,
       shots: [], enShots: false,
       name: { ja: 'FLICK SPELL 〜言霊の門〜', en: 'FLICK SPELL: Word Flick Battle' },
       desc: {
@@ -351,7 +351,7 @@
       }
     },
     {
-      id: 'eiken', category: 'study', icon: true, manual: true, play: 'jp.dngg.eiken.trainer',
+      id: 'eiken', video: 'I1hObTsgKpY', category: 'study', icon: true, manual: true, play: 'jp.dngg.eiken.trainer',
       shots: [['1', 'ホーム', 'Home'], ['2', '単語', 'Vocabulary'], ['3', '筆記と解説', 'Reading and explanations'], ['4', 'リスニング', 'Listening']], enShots: true,
       name: { ja: '英検トレーナー', en: 'Eiken Trainer' },
       desc: {
@@ -360,7 +360,7 @@
       }
     },
     {
-      id: 'denko2', category: 'study', icon: true, manual: true, play: 'jp.dngg.denko2.trainer',
+      id: 'denko2', video: 'dx_LBcCWXCk', category: 'study', icon: true, manual: true, play: 'jp.dngg.denko2.trainer',
       shots: [['1', 'ホーム', 'Home'], ['2', '問題', 'Question'], ['3', '解説', 'Explanation'], ['5', '学習範囲', 'Study range']], enShots: true,
       name: { ja: '電工二種 過去問ドリル', en: 'Denko2 Drill' },
       desc: {
@@ -378,11 +378,11 @@
 
   var TEXT = {
     ja: {
-      others: 'DNGG-studio のほかのアプリ', all: 'すべてのアプリを見る', about: '紹介', manual: '使い方',
+      others: 'DNGG-studio のほかのアプリ', all: 'すべてのアプリを見る', about: '紹介', video: '紹介動画', manual: '使い方',
       privacy: 'プライバシーポリシー', status: 'Google Play で配信準備中', onPlay: 'Google Play で配信中'
     },
     en: {
-      others: 'More apps from DNGG-studio', all: 'See all apps', about: 'About', manual: 'User guide (Japanese)',
+      others: 'More apps from DNGG-studio', all: 'See all apps', about: 'About', video: 'Promo video', manual: 'User guide (Japanese)',
       privacy: 'Privacy Policy', status: 'Coming soon to Google Play', onPlay: 'Get it on Google Play'
     }
   };
@@ -450,11 +450,13 @@
     if (full) {
       var links = el('span', 'dngg-app-links');
       var items = [[t.about, app.id + '/']];
+      if (app.video) items.push([t.video, 'https://www.youtube.com/watch?v=' + app.video]);
       if (app.manual) items.push([t.manual, app.id + '/manual.html']);
       items.push([t.privacy, app.privacy || app.id + '/privacy.html']);
       items.forEach(function (it) {
         var a = el('a', '', it[0]);
         a.href = /^https:/.test(it[1]) ? it[1] : base + it[1];
+        if (/youtube\.com/.test(it[1])) { a.target = '_blank'; a.rel = 'noopener'; }
         links.appendChild(a);
       });
       body.appendChild(links);
