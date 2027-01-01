@@ -31,7 +31,7 @@ td:first-child,th:first-child{min-width:5.2em}
 <!-- lang-switch --><style>.lang-switch{display:flex;justify-content:center;gap:10px;margin:0 0 20px;font-size:1.15em;font-weight:bold}.lang-switch a,.lang-switch span{display:inline-block;min-width:7em;padding:8px 18px;border-radius:24px;border:2px solid #1a73e8;text-align:center;text-decoration:none;line-height:1.4}.lang-switch a{color:#1a73e8;background:#fff}.lang-switch span{color:#fff;background:#1a73e8}.lang-switch small{display:block;font-size:.7em;font-weight:normal}</style><nav class="lang-switch" id="lang-top" aria-label="Language"><span lang="ja" aria-current="true">日本語</span><a href="./#en" lang="en">English<small>App info in English</small></a></nav><!-- /lang-switch -->
 <p><a href="./">紹介ページへ戻る</a></p>
 <h1>高速ファイル同期の使い方</h1>
-<p class="note">バージョン 0.1.0 の画面に合わせています（2026年12月31日）。画像の写真・サーバーの名前・アドレスは見本です。</p>
+<p class="note">バージョン 0.1.1 の画面に合わせています（2027年1月1日）。画像の写真・サーバーの名前・アドレスは見本です。</p>
 <ol class="toc">
 <li><a href="#start">はじめに</a></li>
 <li><a href="#make">タスクを作る（写真を NAS に残す例）</a></li>
@@ -76,7 +76,7 @@ td:first-child,th:first-child{min-width:5.2em}
 <li>「サーバーを探す」を押し、出てきた一覧から自分の PC・NAS を選びます。出ないときは、名前か IP アドレスを自分で入れます</li>
 <li>「ユーザー名」と「パスワード」を入れます</li>
 <li>「つないで共有を選ぶ」を押し、一覧から共有フォルダを選びます</li>
-<li>「つながるか試す」を押し、「つながりました」と出れば準備完了です</li>
+<li>「つながるか試す」を押し、「つながりました」と出れば準備完了です。共有を選ばずに「決定」すると、タスクの設定に「共有がまだ選ばれていません」と出ます</li>
 </ol><div class="figs">
 <figure><img src="images/manual/server.jpg" width="540" height="1162" loading="lazy" alt="「サーバーを探す」、 ユーザー名とパスワード、「つないで共有を選ぶ」"><figcaption><span class="n">1</span> 「サーバーを探す」、<span class="n">2</span>  ユーザー名とパスワード、<span class="n">3</span> 「つないで共有を選ぶ」</figcaption></figure>
 <figure><img src="images/manual/scan.jpg" width="540" height="1162" loading="lazy" alt=" 自分の PC・NAS を選ぶ"><figcaption><span class="n">1</span>  自分の PC・NAS を選ぶ</figcaption></figure>
@@ -209,7 +209,7 @@ td:first-child,th:first-child{min-width:5.2em}
 </table>
 
 <h2 id="faq">よくある質問</h2>
-<h3>「サーバーを探す」で出てきません</h3><p>スマホが PC・NAS と同じ Wi-Fi につながっているか確かめてください。来客用（ゲスト）の Wi-Fi では見つかりません。PC は、共有フォルダの設定と、ネットワークの種類が「プライベート」になっているかも確かめてください。IP アドレスを自分で入れてもつながります。</p><h3>「ログインできません」と出ます</h3><p>NAS なら NAS のユーザー名とパスワード、Windows ならその PC のユーザー名とパスワードを入れます。Windows の PIN は使えません。</p><h3>「相手が暗号化（SMB3）に対応していない…」と出ます</h3><p>NAS の設定で SMB3 を使えるようにしてください。対応していない古い機器なら「通信の暗号化を必須にする」をオフにするとつながることがあります。安全のため、とても古い方式（SMB1）には対応していません。</p><h3>ファイルが運営者に送られることはありますか？</h3><p>ありません。ファイルは、利用者が設定した先にだけ送ります。パスワードを含む設定は、暗号化してスマホの中だけに保存します。</p><h3>アプリを消すとどうなりますか？</h3><p>タスク・予定・履歴はすべて消えます。写したファイルは、そのまま残ります。残したいときは、先に設定を書き出してください。</p><h3>データの扱いを詳しく知りたい</h3><p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<h3>「サーバーを探す」で出てきません</h3><p>スマホが PC・NAS と同じ Wi-Fi につながっているか確かめてください。来客用（ゲスト）の Wi-Fi では見つかりません。PC は、共有フォルダの設定と、ネットワークの種類が「プライベート」になっているかも確かめてください。IP アドレスを自分で入れてもつながります。</p><h3>「○ 秒後にやり直します」と出ます</h3><p>PC・NAS につながらなかったときの表示です。理由と、あと何秒でやり直すかが出ます。やり直しは 3 回までで、その間につながれば、そのまま続きます。待たずにやめるときは「止める」を押します。PC・NAS の電源と、スマホの Wi-Fi を確かめてください。</p><h3>「ログインできません」と出ます</h3><p>NAS なら NAS のユーザー名とパスワード、Windows ならその PC のユーザー名とパスワードを入れます。Windows の PIN は使えません。</p><h3>「相手が暗号化（SMB3）に対応していない…」と出ます</h3><p>NAS の設定で SMB3 を使えるようにしてください。対応していない古い機器なら「通信の暗号化を必須にする」をオフにするとつながることがあります。安全のため、とても古い方式（SMB1）には対応していません。</p><h3>ファイルが運営者に送られることはありますか？</h3><p>ありません。ファイルは、利用者が設定した先にだけ送ります。パスワードを含む設定は、暗号化してスマホの中だけに保存します。</p><h3>アプリを消すとどうなりますか？</h3><p>タスク・予定・履歴はすべて消えます。写したファイルは、そのまま残ります。残したいときは、先に設定を書き出してください。</p><h3>データの扱いを詳しく知りたい</h3><p><a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
 
 <h2>お問い合わせ</h2>
 <p>DNGG-studio：<a href="mailto:dngg.studio@gmail.com">dngg.studio@gmail.com</a></p>
