@@ -41,6 +41,7 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <li><a href="#paints">塗料の一覧と手持ち</a></li>
 <li><a href="#photo">写真の色を調べる</a></li>
 <li><a href="#repaint">写真の一部を塗り替える</a></li>
+<li><a href="#ar">カメラの映像に色を塗る（AR モード）</a></li>
 <li><a href="#saved">色と調合を保存する</a></li>
 <li><a href="#settings">設定</a></li>
 <li><a href="#faq">よくある質問</a></li>
@@ -151,13 +152,13 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 
 <h2 id="photo">9. 写真の色を調べる</h2>
 <ol>
-<li>「写真」の画面で「写真を選ぶ」か「カメラで撮る」を押します</li>
+<li>「写真」の画面で「写真を選ぶ」か「カメラで撮る」を押します。「カメラで撮る」を初めて押したときは、カメラの許可を聞かれます</li>
 <li>調べたい所を指で押すと、その色が出ます。2 本の指で広げると拡大できます</li>
 <li>「この色で新しく混ぜる」か「いまの調合に足す」で、別の色と混ぜられます</li>
 </ol>
 <div class="figs">
-<figure><img src="images/manual/photo0.jpg" width="540" height="1032" loading="lazy" alt="写真を選ぶ前の画面"><figcaption><span class="n">1</span> カメラで撮る <span class="n">2</span> 写真を選ぶ</figcaption></figure>
-<figure><img src="images/manual/inspect.jpg" width="540" height="1032" loading="lazy" alt="写真の色を調べる画面"><figcaption><span class="n">1</span> 押した所の色が出ます <span class="n">2</span> 調合に入れます <span class="n">3</span> 照明で黄色っぽい写真は「白を合わせる」を押して、写真の中の白い所を押します</figcaption></figure>
+<figure><img src="images/manual/photo0.jpg" width="540" height="1032" loading="lazy" alt="写真を選ぶ前の画面"><figcaption><span class="n">1</span> カメラで撮る <span class="n">2</span> 写真を選ぶ <span class="n">3</span> AR モード（<a href="#ar">11.</a>）</figcaption></figure>
+<figure><img src="images/manual/inspect.jpg" width="540" height="1032" loading="lazy" alt="写真の色を調べる画面"><figcaption><span class="n">1</span> 押した所の色が出ます <span class="n">2</span> 調合に入れます <span class="n">3</span> 照明で黄色っぽい写真は「白を合わせる」を押して、写真の中の白い所を押します <span class="n">4</span> AR モードを開きます（<a href="#ar">11.</a>）</figcaption></figure>
 </div>
 
 <h2 id="repaint">10. 写真の一部を塗り替える</h2>
@@ -172,13 +173,27 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 </div>
 <p>保存した写真は、写真のアプリの Pictures/IroChogo に入ります（Android 9 以前は、保存する場所を選びます）。</p>
 
-<h2 id="saved">11. 色と調合を保存する</h2>
+<h2 id="ar">11. カメラの映像に色を塗る（AR モード）</h2>
+<p>カメラに映した物に、その場で色を塗って見られます。塗料を買う前や塗る前に、色を見比べるのに使えます（バージョン 0.1.7 から）。</p>
+<ol>
+<li>「写真」の画面で「AR モード」を押します。初めてのときは「カメラを許可する」を押して、カメラを使うことを許可します</li>
+<li>カメラを物に向けて、色を変えたい所を押します。似た色の所が、選んだ色に変わります。カメラを動かしても、色はついていきます</li>
+<li>色の丸を押すと、塗る色が切り替わります。「いまの調合」を押すと、混ぜた色で塗れます。保存した色も並びます</li>
+<li>まわりまで塗られるときは「似た色の範囲」をせまく、塗り残すときは広くします</li>
+<li>「止めて仕上げる」を押すと、その場面が写真になります。ブラシと消しゴムで直して、保存できます（<a href="#repaint">10.</a> と同じ画面です）</li>
+</ol>
+<div class="figs">
+<figure><img src="images/manual/live.jpg" width="540" height="1032" loading="lazy" alt="AR モードで車に色を塗った画面"><figcaption><span class="n">1</span> 色を変えたい所を押します <span class="n">2</span> 塗る色 <span class="n">3</span> 似た色の範囲 <span class="n">4</span> 押している間だけ、元の色を見せます <span class="n">5</span> 止めて、写真として仕上げます</figcaption></figure>
+</div>
+<p>色の違いで見分けるので、白い壁と白い天井のように、似た色がとなり合う所は分けられません。照明やカメラの自動調整でも色は変わるので、めやすとして使ってください。映像は端末の中だけで処理し、外へ送りません。</p>
+
+<h2 id="saved">12. 色と調合を保存する</h2>
 <p>「調合」の「保存」や、写真の画面の「色を保存」で、名前をつけて残せます。「保存した色」から、いつでも調合を開いたり、作りたい色にしたりできます。</p>
 <div class="figs">
 <figure><img src="images/manual/saved.jpg" width="540" height="1032" loading="lazy" alt="保存した色の画面"><figcaption><span class="n">1</span> 保存した調合を開く <span class="n">2</span> 「保存した色」の画面</figcaption></figure>
 </div>
 
-<h2 id="settings">12. 設定</h2>
+<h2 id="settings">13. 設定</h2>
 <p>右上の印から、言語（12 言語）・通常モードとダークモードの切り替え・広告をなくす買い切り・練習・使い方・プライバシーポリシー・塗料データの出どころを開けます。</p>
 <div class="figs">
 <figure><img src="images/manual/settings.jpg" width="540" height="1032" loading="lazy" alt="設定の画面"><figcaption><span class="n">1</span> 画面のモード <span class="n">2</span> 広告をなくす（買い切り） <span class="n">3</span> 練習（やりたいことから覚える）</figcaption></figure>
@@ -192,7 +207,7 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <li>機種を変えたときは、同じ Google アカウントで「購入を復元」を押すと、もう一度払わずに戻せます</li>
 </ol>
 
-<h2 id="faq">13. よくある質問</h2>
+<h2 id="faq">14. よくある質問</h2>
 <h3>出てきた色と、本物の色が違います</h3>
 <p>表示される色はめやすです。塗料の種類・乾いた後の変化・画面・明かりで変わります。塗る前に試し塗りをしてください。</p>
 <h3>塗料の一覧の色は正確ですか</h3>
