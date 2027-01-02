@@ -127,11 +127,11 @@
     },
     {
       id: 'irochogo', category: 'tool', icon: true, manual: true,
-      shots: [['1', '混ぜた色のめやす', 'Preview the mixed color'], ['2', '作りたい色の分解', 'Recipe for a target color'], ['5', '写真の中で塗り替える', 'Repaint part of a photo'], ['6', '54 社の塗料の色見本', 'Paint swatches from 54 brands']], enShots: true,
-      name: { ja: '色調合', en: 'Color Mixer' },
+      shots: [['1', 'カメラの前でAR試し塗り', 'Try your color in AR'], ['2', '点を足すほど仕上がりに近づく', 'More points, more real'], ['3', '混ぜた色のめやす', 'Preview the mixed color'], ['7', '54 社の塗料の色見本', 'Paint swatches from 54 brands']], enShots: true,
+      name: { ja: '色調合＆AR試し塗り', en: 'Color Mixer & AR Paint Preview' },
       desc: {
-        ja: '絵の具や塗料を混ぜる前に、色のめやすがわかる。作りたい色の分解や、近い塗料探しも。',
-        en: 'Preview paint mixes, get recipes for any color, and find similar brand paints.'
+        ja: '作った色を、カメラに映した物へその場で試し塗り。点を足すほど仕上がりに近づく。混色の計算や近い塗料探しも。',
+        en: 'Try your color on real things in AR, point by point. Mix recipes and similar paints too.'
       }
     },
     {
