@@ -164,12 +164,13 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <h2 id="repaint">10. 写真の一部を塗り替える</h2>
 <ol>
 <li>「塗り替える」を押し、塗る色を選びます。「いまの調合」を押すと、混ぜた色で塗れます</li>
-<li>塗り替えたい所を押すと、似た色の所が変わります。残った所は、続けて押すと足されます</li>
+<li>塗り替えたい所を押すと点が付き、そこから似た色でつながっている所が変わります。別の色が挟まった先は変わりません</li>
+<li>明るい面や影の面が残ったときは、そこも押して点を足します。付けた点を押すと選べて、「似た色の範囲」をその点だけ変えたり、「この点を消す」で消したりできます（バージョン 0.1.8 から）</li>
 <li>はみ出した所は「消しゴム」、足りない所は「ブラシ」で直します</li>
 <li>別の所を別の色にするときは「決定して次の所へ」、終わったら「写真を保存」を押します</li>
 </ol>
 <div class="figs">
-<figure><img src="images/manual/repaint.jpg" width="540" height="1032" loading="lazy" alt="写真の車を塗り替えた画面"><figcaption><span class="n">1</span> 塗り替える <span class="n">2</span> いまの調合の色で塗る <span class="n">3</span> 自動・ブラシ・消しゴム <span class="n">4</span> 写真を保存</figcaption></figure>
+<figure><img src="images/manual/repaint.jpg" width="540" height="1032" loading="lazy" alt="写真の車を塗り替えた画面"><figcaption><span class="n">1</span> 塗り替える <span class="n">2</span> いまの調合の色で塗る <span class="n">3</span> 足した点（白い丸が、選んでいる点） <span class="n">4</span> 自動・ブラシ・消しゴム <span class="n">5</span> 選んでいる点を消す <span class="n">6</span> 写真を保存</figcaption></figure>
 </div>
 <p>保存した写真は、写真のアプリの Pictures/IroChogo に入ります（Android 9 以前は、保存する場所を選びます）。</p>
 
@@ -177,15 +178,16 @@ figcaption{font-size:.88em;color:#444;margin-top:6px;line-height:1.55}
 <p>カメラに映した物に、その場で色を塗って見られます。塗料を買う前や塗る前に、色を見比べるのに使えます（バージョン 0.1.7 から）。</p>
 <ol>
 <li>「写真」の画面で「AR モード」を押します。初めてのときは「カメラを許可する」を押して、カメラを使うことを許可します</li>
-<li>カメラを物に向けて、色を変えたい所を押します。似た色の所が、選んだ色に変わります。カメラを動かしても、色はついていきます</li>
+<li>カメラを物に向けて、色を変えたい所を押します。点が付き、そこから似た色でつながっている所が、選んだ色に変わります。別の色が挟まった先は変わりません。カメラを動かしても、点と色はついていきます</li>
+<li>明るい面や影の面が残ったときは、そこも押して点を足します（8 個まで）。付けた点を押すと選べて、範囲を変えたり、「この点を消す」で消したりできます（バージョン 0.1.8 から）</li>
 <li>色の丸を押すと、塗る色が切り替わります。「いまの調合」を押すと、混ぜた色で塗れます。保存した色も並びます</li>
-<li>まわりまで塗られるときは「似た色の範囲」をせまく、塗り残すときは広くします</li>
+<li>まわりまで塗られるときは「似た色の範囲」をせまく、塗り残すときは広くします。選んでいる点だけが変わります</li>
 <li>「止めて仕上げる」を押すと、その場面が写真になります。ブラシと消しゴムで直して、保存できます（<a href="#repaint">10.</a> と同じ画面です）</li>
 </ol>
 <div class="figs">
-<figure><img src="images/manual/live.jpg" width="540" height="1032" loading="lazy" alt="AR モードで車に色を塗った画面"><figcaption><span class="n">1</span> 色を変えたい所を押します <span class="n">2</span> 塗る色 <span class="n">3</span> 似た色の範囲 <span class="n">4</span> 押している間だけ、元の色を見せます <span class="n">5</span> 止めて、写真として仕上げます</figcaption></figure>
+<figure><img src="images/manual/live.jpg" width="540" height="1032" loading="lazy" alt="AR モードで車に色を塗った画面"><figcaption><span class="n">1</span> 色を変えたい所を押します <span class="n">2</span> 足した点（白い丸が、選んでいる点） <span class="n">3</span> 選んでいる点を消します <span class="n">4</span> 塗る色 <span class="n">5</span> 似た色の範囲 <span class="n">6</span> 押している間だけ、元の色を見せます <span class="n">7</span> 止めて、写真として仕上げます</figcaption></figure>
 </div>
-<p>色の違いで見分けるので、白い壁と白い天井のように、似た色がとなり合う所は分けられません。照明やカメラの自動調整でも色は変わるので、めやすとして使ってください。映像は端末の中だけで処理し、外へ送りません。</p>
+<p>色の違いで見分けるので、白い壁と白い天井のように、境目のはっきりしない似た色は分けられません。照明やカメラの自動調整でも色は変わるので、めやすとして使ってください。映像は端末の中だけで処理し、外へ送りません。</p>
 
 <h2 id="saved">12. 色と調合を保存する</h2>
 <p>「調合」の「保存」や、写真の画面の「色を保存」で、名前をつけて残せます。「保存した色」から、いつでも調合を開いたり、作りたい色にしたりできます。</p>
