@@ -149,7 +149,7 @@
       name: { ja: 'クローズドテスト代行', en: 'Closed Test by DNGG STUDIO' },
       desc: {
         ja: 'アプリ開発者の方へ。Google Play の 14 日間のクローズドテストをお手伝い。Web 版から申し込めます。',
-        en: 'For app developers: we help with the 14-day closed test on Google Play. Apply on the web (Japanese only).'
+        en: 'For app developers: we help with the 14-day closed test on Google Play. Apply on the web, in 12 languages.'
       }
     },
     {
