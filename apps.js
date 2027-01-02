@@ -324,6 +324,15 @@
       }
     },
     {
+      id: 'kotowaza', category: 'study', icon: true, manual: true,
+      shots: [['1', '動く絵と語り', 'Moving pictures'], ['2', '猫に小判', 'A cat and gold coins'], ['4', '意味から探す', 'Search by meaning'], ['5', '使いどころのクイズ', 'When-to-use quiz']], enShots: false,
+      name: { ja: '動く！語る！ことわざ図鑑', en: 'Moving Proverbs' },
+      desc: {
+        ja: 'ことわざを、動く絵と声の語りで楽しむ図鑑。意味からの検索、使いどころのクイズ、今日のことわざつき。',
+        en: 'Japanese proverbs with moving pictures and narration, search by meaning, and quizzes. Japanese only.'
+      }
+    },
+    {
       id: 'seiza', category: 'study', icon: true, manual: true,
       shots: [['1', '向けた方向の星空', 'The sky where you point'], ['2', '矢印で惑星を探す', 'Arrow guide to planets'], ['3', '星座の神話と科学', 'Myths and science'], ['4', '惑星と衛星の写真', 'Planets and moons']], enShots: true,
       name: { ja: '星座と科学と神話の図鑑', en: 'Stars, Science & Myths' },
