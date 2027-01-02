@@ -162,6 +162,15 @@
       }
     },
     {
+      id: 'aha', category: 'game', icon: true, manual: true,
+      shots: [['1', '絵がゆっくり変わる', 'A slow change'], ['2', 'はじめの画面', 'Home'], ['3', '気づいたら「アハ！」', 'Found it'], ['4', '絵本だな', 'Bookshelf']], enShots: false,
+      name: { ja: 'お話絵本でアハ！', en: 'Aha! with Picture Books' },
+      desc: {
+        ja: '昔話の絵の1か所が、ゆっくり変わります。気づけたら「アハ！」。147問がすべて無料、広告なし。',
+        en: 'One spot in a picture-book scene changes slowly. Can you notice it? 147 free changes. No ads.'
+      }
+    },
+    {
       id: 'silhouette-slide', category: 'game', icon: true, manual: true,
       shots: [['1', 'タイトル', 'Title'], ['2', '板を滑らせて影をそろえる', 'Slide boards to match the shadow'], ['3', '影がそろった', 'Shadow complete'], ['4', '面を選ぶ', 'Levels']], enShots: true,
       name: { ja: '影絵スライド', en: 'Shadow Slide' },
